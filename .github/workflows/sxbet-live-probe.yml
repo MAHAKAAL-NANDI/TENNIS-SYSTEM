@@ -2,7 +2,7 @@ name: SX Bet live moneyline discovery
 on:
   workflow_dispatch:
   push:
-    branches: [sxbet-volume-candidate]
+    branches: [main, sxbet-volume-candidate]
     paths:
       - ".github/workflows/sxbet-live-probe.yml"
 jobs:
@@ -58,7 +58,7 @@ jobs:
                       p2 = str(m.get("teamTwoName") or "").strip().casefold()
                       exact_pair = bool(one and two and p1 and p2 and ((one == p1 and two == p2) or (one == p2 and two == p1)))
                       is_moneyline = typ in {"MONEY_LINE","MONEYLINE","MONEY LINE","ML"} or exact_pair
-                      if is_moneyline and exact_pair and m.get("marketHash") and m.get("hasVolume") is True:
+                      if is_moneyline and exact_pair and m.get("marketHash"):
                           candidates.append(m)
                   cursor = data.get("nextKey") or payload.get("nextKey")
                   if not cursor:
