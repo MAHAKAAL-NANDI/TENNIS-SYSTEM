@@ -2,14 +2,13 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "a20d14859b45f0505aca5e61a4200029c75a431d4d261330ea079a5f2cd1ab59",
+  "master_sha256": "85c3023c4505bd9ee68aad9e8873425e98b4c5cd9b546038eb441ea84d38eb88",
   "match_count": 36,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
       "match_ids": [
-        "7c9de68f101f284ab9e30dee0c566da304891d3ec805486d6060352deff979e9",
-        "c6f078a3b8b3a339ebf49f48eb634e2aef8ee58f9358bbcef2a155d27480071e"
+        "7c9de68f101f284ab9e30dee0c566da304891d3ec805486d6060352deff979e9"
       ]
     },
     {
@@ -38,6 +37,7 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
+        "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98",
         "479112a20f744e5ecfcbfb6d7fc5501822f0bcff308722fb791931fbff9bda82"
       ]
     },
@@ -106,37 +106,6 @@
         "competitor_names": [
           "Jan Kumstat",
           "Darwin Blanch"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "c6f078a3b8b3a339ebf49f48eb634e2aef8ee58f9358bbcef2a155d27480071e",
-      "tournament_name": "ATP Next Gen Finals 2026",
-      "tournament_group": "ATP Next Gen Finals 2026",
-      "tournament_key": "atp next gen finals 2026",
-      "competitor_a": "Martin Landaluce",
-      "competitor_b": "Rei Sakamoto",
-      "identity_key": [
-        "martin landaluce",
-        "rei sakamoto"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "ATP Next Gen Finals 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Martin Landaluce",
-          "Rei Sakamoto"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -540,6 +509,37 @@
         "competitor_names": [
           "Yanaki Milev",
           "Rocco Piatti"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Lucas Andrade Da Silva",
+      "competitor_b": "Luciano Emanuel Ambrogi",
+      "identity_key": [
+        "lucas andrade da silva",
+        "luciano emanuel ambrogi"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Lucas Andrade Da Silva",
+          "Luciano Emanuel Ambrogi"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true

@@ -1,6 +1,5 @@
 === ATP Next Gen Finals 2026 ===
 Jan Kumstat | Darwin Blanch
-Martin Landaluce | Rei Sakamoto
 
 === Copenhagen Challenger 2026 ===
 Arthur Cazaux | Johannus Monday
@@ -20,6 +19,7 @@ William Mirarchi | Alec Deckers
 Yanaki Milev | Rocco Piatti
 
 === La Paz Challenger 2026 ===
+Lucas Andrade Da Silva | Luciano Emanuel Ambrogi
 Mateus Alves | Luis Carlos Alvarez Val
 
 === Monastir Challenger 2026 ===
