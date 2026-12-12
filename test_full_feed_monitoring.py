@@ -94,7 +94,7 @@ class FullFeedMonitoringTests(unittest.TestCase):
                 self.assertNotIn("PLAYER VOLUMES: UNAVAILABLE", volume_message)
 
 
-    def test_existing_alert_is_edited_with_latest_volume_after_two_minutes(self):
+    def test_existing_alert_is_edited_with_latest_volume_after_two_minutes(self):  # GBP snapshot regression
         active = self.match("event-live-update", "(1) 3 - 2 (1)")
         state = {
             "schema_version": 3,
