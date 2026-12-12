@@ -49,6 +49,8 @@ jobs:
           echo "GITHUB_RUN_STARTED_AT=$(echo "$run_json" | python -c 'import json,sys; print(json.load(sys.stdin).get("run_started_at",""))')" >> "$GITHUB_ENV"
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
+      - name: Install pytest for SX Bet volume adapter tests
+        run: python -m pip install pytest
       - name: Test Skyfair deciding-set trigger and SX Bet traded-volume adapter
         run: |
           python -m py_compile skyfair247_source.py skyfair247_alert.py tennis_betfair_volume.py odds_api_tennis_volume.py sxbet_public_volume.py test_sxbet_public_volume.py test_tennis_betfair_volume.py test_odds_api_tennis_volume.py test_full_feed_monitoring.py
