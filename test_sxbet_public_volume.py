@@ -135,3 +135,52 @@ def test_live_monitor_rejects_spread_outcome_labels():
     )
     assert monitor.snapshot_for_match("Player A", "Player B") is None
     assert "No exact live SX Bet match-winner" in monitor.last_error
+
+
+
+def test_live_monitor_matches_skyfair_abbreviated_names_to_sxbet_full_names():
+    from sxbet_public_volume import SXBetTennisVolumeMonitor
+
+    market = {
+        "marketHash": HASH,
+        "type": 52,
+        "status": "ACTIVE",
+        "teamOneName": "Mateus De Carvalho Cardoso Alves",
+        "teamTwoName": "Luis Carlos Alvarez Valdes",
+        "outcomeOneName": "Mateus De Carvalho Cardoso Alves",
+        "outcomeTwoName": "Luis Carlos Alvarez Valdes",
+    }
+
+    def market_request(params):
+        if params.get("_endpoint") == "/sports":
+            return {"status": "success", "data": [{"label": "Tennis", "sportId": 6}]}
+        return {"status": "success", "data": {"markets": [market]}}
+
+    def trade_request(_params):
+        return {"status": "success", "data": {"trades": [
+            {"tradeId": "ab1", "marketHash": HASH, "isBettingOutcomeOne": True,
+             "isParlay": False, "totalStake": "132357498"},
+            {"tradeId": "ab2", "marketHash": HASH, "isBettingOutcomeOne": False,
+             "isParlay": False, "totalStake": "117680000"},
+        ]}}
+
+    monitor = SXBetTennisVolumeMonitor(
+        market_request_fn=market_request, trade_request_fn=trade_request
+    )
+    result = monitor.snapshot_for_match(
+        "Mateus Alves", "Luis Carlos Alvarez Val", "La Paz Challenger 2026"
+    )
+    assert result is not None
+    assert result["player_a_volume"] == 132.357498
+    assert result["player_b_volume"] == 117.68
+    assert result["total_match_volume"] == 250.037498
+    assert result["currency"] == "USDC"
+
+
+def test_participant_name_matching_does_not_allow_reversed_or_unrelated_names():
+    from sxbet_public_volume import _participant_name_matches
+
+    assert _participant_name_matches("Mateus Alves", "Mateus De Carvalho Cardoso Alves")
+    assert _participant_name_matches("Luis Carlos Alvarez Val", "Luis Carlos Alvarez Valdes")
+    assert not _participant_name_matches("Mateus Alves", "Alves Mateus")
+    assert not _participant_name_matches("Mateus Alves", "Mateus Silva")
