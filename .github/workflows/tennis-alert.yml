@@ -18,9 +18,6 @@ on:
       - 'source_name_aliases.json'
       - 'test_*.py'
       - '.github/workflows/tennis-alert.yml'
-  schedule:
-    # Independent five-minute recovery check if the chained monitor stops dispatching successors.
-    - cron: '*/5 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
