@@ -1,6 +1,3 @@
-=== ATP Next Gen Finals 2026 ===
-Jan Kumstat | Darwin Blanch
-
 === Copenhagen Challenger 2026 ===
 Arthur Cazaux | Johannus Monday
 
@@ -20,7 +17,6 @@ Yanaki Milev | Rocco Piatti
 
 === La Paz Challenger 2026 ===
 Lucas Andrade Da Silva | Luciano Emanuel Ambrogi
-Mateus Alves | Luis Carlos Alvarez Val
 
 === Monastir Challenger 2026 ===
 Felix Balshaw | Roberto Carballes Baena

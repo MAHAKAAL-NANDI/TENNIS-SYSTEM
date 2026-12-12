@@ -2,15 +2,9 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "85c3023c4505bd9ee68aad9e8873425e98b4c5cd9b546038eb441ea84d38eb88",
-  "match_count": 36,
+  "master_sha256": "cfddf207a65818121b47afaf54a115e5852e72453952c31cb632f61b4cfba006",
+  "match_count": 34,
   "tournament_groups": [
-    {
-      "tournament_name": "ATP Next Gen Finals 2026",
-      "match_ids": [
-        "7c9de68f101f284ab9e30dee0c566da304891d3ec805486d6060352deff979e9"
-      ]
-    },
     {
       "tournament_name": "Copenhagen Challenger 2026",
       "match_ids": [
@@ -37,8 +31,7 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
-        "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98",
-        "479112a20f744e5ecfcbfb6d7fc5501822f0bcff308722fb791931fbff9bda82"
+        "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98"
       ]
     },
     {
@@ -88,51 +81,6 @@
     }
   ],
   "matches": [
-    {
-      "match_id": "7c9de68f101f284ab9e30dee0c566da304891d3ec805486d6060352deff979e9",
-      "tournament_name": "ATP Next Gen Finals 2026",
-      "tournament_group": "ATP Next Gen Finals 2026",
-      "tournament_key": "atp next gen finals 2026",
-      "player1": "Jan Kumstat",
-      "player2": "Darwin Blanch",
-      "identity_key": [
-        "darwin blanch",
-        "jan kumstat"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "ATP Next Gen Finals 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Jan Kumstat",
-          "Darwin Blanch"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
     {
       "match_id": "4c50e69e634e47de6dcdc31add0b74023cd8607840bf663f8c6e5cb47b92a1a4",
       "tournament_name": "Copenhagen Challenger 2026",
@@ -736,51 +684,6 @@
         "player_names": [
           "Lucas Andrade Da Silva",
           "Luciano Emanuel Ambrogi"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "479112a20f744e5ecfcbfb6d7fc5501822f0bcff308722fb791931fbff9bda82",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Mateus Alves",
-      "player2": "Luis Carlos Alvarez Val",
-      "identity_key": [
-        "luis carlos alvarez val",
-        "mateus alves"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Mateus Alves",
-          "Luis Carlos Alvarez Val"
         ],
         "require_unique_match": true
       },
