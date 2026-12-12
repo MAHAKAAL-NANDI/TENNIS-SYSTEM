@@ -20,8 +20,8 @@ USDC_SCALE = Decimal("1000000")
 COINBASE_RATES_URL = "https://api.coinbase.com/v2/exchange-rates?currency=USDC"
 
 
-def _fetch_usdc_eur_rate(timeout: float = 10.0) -> Decimal:
-    """Fetch the current public Coinbase USDC-to-EUR conversion rate."""
+def _fetch_usdc_gbp_rate(timeout: float = 10.0) -> Decimal:
+    """Fetch the current public Coinbase USDC-to-GBP conversion rate."""
     request = urllib.request.Request(
         COINBASE_RATES_URL,
         headers={"Accept": "application/json", "User-Agent": "market-volume-monitor/1.0"},
@@ -29,11 +29,11 @@ def _fetch_usdc_eur_rate(timeout: float = 10.0) -> Decimal:
     try:
         with urllib.request.urlopen(request, timeout=timeout) as response:
             payload = json.loads(response.read().decode("utf-8"))
-        rate = Decimal(str(payload["data"]["rates"]["EUR"]))
+        rate = Decimal(str(payload["data"]["rates"]["GBP"]))
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError, TypeError, ValueError) as exc:
-        raise SXBetError(f"Unable to obtain live USDC/EUR conversion rate: {exc}") from exc
+        raise SXBetError(f"Unable to obtain live USDC/GBP conversion rate: {exc}") from exc
     if not rate.is_finite() or rate <= 0:
-        raise SXBetError("Coinbase returned an invalid USDC/EUR conversion rate.")
+        raise SXBetError("Coinbase returned an invalid USDC/GBP conversion rate.")
     return rate
 
 
@@ -191,7 +191,7 @@ class SXBetTennisVolumeMonitor:
     def __init__(self, *, market_request_fn=None, trade_request_fn=None, fx_request_fn=None, max_market_pages=20):
         self.market_request_fn = market_request_fn or _request_markets
         self.trade_request_fn = trade_request_fn or _request
-        self.fx_request_fn = fx_request_fn or _fetch_usdc_eur_rate
+        self.fx_request_fn = fx_request_fn or _fetch_usdc_gbp_rate
         self.max_market_pages = max_market_pages
         self._last_error = ""
         self._last_meta: dict[str, Any] = {}
@@ -330,19 +330,19 @@ class SXBetTennisVolumeMonitor:
             amount_b_usdc = volume.outcome_two_usdc if outcome_one_is_a else volume.outcome_one_usdc
             # Convert only after exact market/trade aggregation. If FX is unavailable,
             # fail closed rather than presenting USDC figures with a EUR symbol.
-            usdc_eur_rate = self.fx_request_fn()
-            amount_a = (amount_a_usdc * usdc_eur_rate).quantize(Decimal("0.01"))
-            amount_b = (amount_b_usdc * usdc_eur_rate).quantize(Decimal("0.01"))
-            total_eur = ((amount_a_usdc + amount_b_usdc) * usdc_eur_rate).quantize(Decimal("0.01"))
+            usdc_gbp_rate = self.fx_request_fn()
+            amount_a = (amount_a_usdc * usdc_gbp_rate).quantize(Decimal("0.01"))
+            amount_b = (amount_b_usdc * usdc_gbp_rate).quantize(Decimal("0.01"))
+            total_eur = ((amount_a_usdc + amount_b_usdc) * usdc_gbp_rate).quantize(Decimal("0.01"))
             result = {
                 "player_a": player_a,
                 "player_b": player_b,
                 "player_a_volume": float(amount_a),
                 "player_b_volume": float(amount_b),
                 "total_match_volume": float(total_eur),
-                "currency": "EUR",
+                "currency": "GBP",
                 "source_currency": "USDC",
-                "usdc_eur_rate": str(usdc_eur_rate),
+                "usdc_gbp_rate": str(usdc_gbp_rate),
                 "market_id": volume.market_hash,
                 "tournament": market.get("leagueLabel") or tournament,
                 "captured_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -388,9 +388,9 @@ def format_volume_snapshot(snapshot: dict[str, Any] | None, *, reason: str = "")
     if snapshot is None:
         return f"PLAYER VOLUMES: UNAVAILABLE ({reason or 'no exact live SX Bet match-winner market with trade records'})"
     currency = str(snapshot.get("currency") or "").upper()
-    if currency != "EUR":
-        return "PLAYER VOLUMES: UNAVAILABLE (EUR conversion was not verified)"
-    symbol = "€"
+    if currency != "GBP":
+        return "PLAYER VOLUMES: UNAVAILABLE (GBP conversion was not verified)"
+    symbol = "£"
     amount_a = float(snapshot["player_a_volume"])
     amount_b = float(snapshot["player_b_volume"])
     total = float(snapshot["total_match_volume"])
