@@ -1,5 +1,6 @@
 name: Skyfair247 Resource A — Deciding-Set Alerts
 # Resource A: continuous best-effort deciding-set monitoring.
+# Recovery trigger refreshed 2026-12-13 after a cancelled push run.
 # A successful run dispatches its successor with workflow_dispatch; the five-minute
 # schedule is an independent recovery watchdog if a chain run fails or is not queued.
 # GitHub Actions queue/startup delays still prevent an exact five-minute SLA.
