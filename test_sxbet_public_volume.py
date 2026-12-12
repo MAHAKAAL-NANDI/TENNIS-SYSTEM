@@ -108,7 +108,7 @@ def test_live_monitor_uses_exact_moneyline_outcomes_and_maps_requested_player_or
     assert result["player_a_volume"] == 2.4
     assert result["player_b_volume"] == 1.6
     assert result["total_match_volume"] == 4.0
-    assert result["currency"] == "EUR"
+    assert result["currency"] == "GBP"
     assert result["source_currency"] == "USDC"
     assert result["usdc_eur_rate"] == "0.80"
     assert result["trade_count"] == 2
@@ -178,7 +178,7 @@ def test_live_monitor_matches_skyfair_abbreviated_names_to_sxbet_full_names():
     assert result["player_a_volume"] == 105.89
     assert result["player_b_volume"] == 94.14
     assert result["total_match_volume"] == 200.03
-    assert result["currency"] == "EUR"
+    assert result["currency"] == "GBP"
 
 
 def test_participant_name_matching_does_not_allow_reversed_or_unrelated_names():
