@@ -6,8 +6,8 @@ on:
     types:
       - completed
   schedule:
-    # Independent hourly liveness audit; the monitor itself also has a five-minute fallback.
-    - cron: "23 * * * *"
+    # Independent five-minute liveness audit; normal cycles are chained by Resource A.
+    - cron: "*/5 * * * *"
 permissions:
   actions: write
   contents: read
@@ -46,7 +46,7 @@ jobs:
             age_seconds=$((now_epoch - latest_epoch))
             echo "RESOURCE_A_LAST_RUN_AGE_SECONDS=$age_seconds"
             # Avoid duplicate dispatches during normal GitHub queue/startup delays.
-            if [ "$age_seconds" -lt 900 ]; then
+            if [ "$age_seconds" -lt 360 ]; then
               echo "RESOURCE_A_RECOVERY_SKIPPED_RECENT_RUN"
               exit 0
             fi
