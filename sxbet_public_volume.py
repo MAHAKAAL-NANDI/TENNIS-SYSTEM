@@ -135,6 +135,38 @@ def fetch_market_volume(
     )
 
 
+def _name_tokens(value: str) -> list[str]:
+    """Normalize a participant name into conservative alphanumeric tokens."""
+    import re
+    import unicodedata
+    normalized = unicodedata.normalize("NFKD", str(value or ""))
+    normalized = "".join(ch for ch in normalized if not unicodedata.combining(ch)).casefold()
+    return [token for token in re.findall(r"[a-z0-9]+", normalized) if token]
+
+
+def _participant_name_matches(source_name: str, market_name: str) -> bool:
+    """Allow omitted middle names and truncated final surname tokens, not fuzzy swaps."""
+    source = _name_tokens(source_name)
+    market = _name_tokens(market_name)
+    if len(source) < 2 or len(market) < 2 or source[0] != market[0]:
+        return False
+    pos = 0
+    for index, token in enumerate(source):
+        found = False
+        while pos < len(market):
+            candidate = market[pos]
+            pos += 1
+            if candidate == token:
+                found = True
+                break
+            if index == len(source) - 1 and len(token) >= 3 and candidate.startswith(token):
+                found = True
+                break
+        if not found:
+            return False
+    return True
+
+
 class SXBetTennisVolumeMonitor:
     """Resolve an exact live tennis match-winner market and read its public trade tape."""
 
@@ -210,14 +242,26 @@ class SXBetTennisVolumeMonitor:
                         })
                     if market.get("status") not in {"ACTIVE", "LIVE"}:
                         continue
-                    team_one = " ".join(str(market.get("teamOneName") or "").casefold().split())
-                    team_two = " ".join(str(market.get("teamTwoName") or "").casefold().split())
-                    outcome_one = " ".join(str(market.get("outcomeOneName") or "").casefold().split())
-                    outcome_two = " ".join(str(market.get("outcomeTwoName") or "").casefold().split())
-                    if not team_one or not team_two or {team_one, team_two} != wanted:
+                    team_one_raw = str(market.get("teamOneName") or "").strip()
+                    team_two_raw = str(market.get("teamTwoName") or "").strip()
+                    outcome_one_raw = str(market.get("outcomeOneName") or "").strip()
+                    outcome_two_raw = str(market.get("outcomeTwoName") or "").strip()
+                    team_one = " ".join(team_one_raw.casefold().split())
+                    team_two = " ".join(team_two_raw.casefold().split())
+                    outcome_one = " ".join(outcome_one_raw.casefold().split())
+                    outcome_two = " ".join(outcome_two_raw.casefold().split())
+                    if not team_one_raw or not team_two_raw:
                         continue
-                    # Require exact two-way participant outcomes; do not require
-                    # undocumented liveEnabled/hasVolume flags to be present.
+                    source_pair_matches = (
+                        _participant_name_matches(player_a, team_one_raw)
+                        and _participant_name_matches(player_b, team_two_raw)
+                    ) or (
+                        _participant_name_matches(player_a, team_two_raw)
+                        and _participant_name_matches(player_b, team_one_raw)
+                    )
+                    if not source_pair_matches:
+                        continue
+                    # Outcomes must still be the same two named participants, in either order.
                     if {outcome_one, outcome_two} != {team_one, team_two}:
                         continue
                     market_type = market.get("type")
@@ -260,9 +304,8 @@ class SXBetTennisVolumeMonitor:
                 self._last_error = "The exact SX Bet market returned no non-parlay trade records."
                 return None
 
-            outcome_one_is_a = (
-                " ".join(str(market["outcomeOneName"]).casefold().split())
-                == " ".join(player_a.casefold().split())
+            outcome_one_is_a = _participant_name_matches(
+                player_a, str(market["outcomeOneName"])
             )
             amount_a = volume.outcome_one_usdc if outcome_one_is_a else volume.outcome_two_usdc
             amount_b = volume.outcome_two_usdc if outcome_one_is_a else volume.outcome_one_usdc
