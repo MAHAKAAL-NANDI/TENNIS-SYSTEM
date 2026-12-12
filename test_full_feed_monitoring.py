@@ -118,7 +118,7 @@ class FullFeedMonitoringTests(unittest.TestCase):
                 return {
                     "player_a": player_a, "player_b": player_b,
                     "player_a_volume": 135.50, "player_b_volume": 102.25,
-                    "total_match_volume": 237.75, "currency": "EUR",
+                    "total_match_volume": 237.75, "currency": "GBP",
                     "captured_at": "2026-12-09T00:02:00+00:00",
                 }
 
