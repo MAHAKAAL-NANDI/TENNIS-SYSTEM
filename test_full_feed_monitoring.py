@@ -69,7 +69,7 @@ class FullFeedMonitoringTests(unittest.TestCase):
                 return {
                     "player_a": player_a, "player_b": player_b,
                     "player_a_volume": 125.50, "player_b_volume": 98.25,
-                    "total_match_volume": 223.75, "currency": "GBP",
+                    "total_match_volume": 223.75, "currency": "EUR",
                     "captured_at": "2026-12-09T00:00:00+00:00",
                 }
 
@@ -88,9 +88,9 @@ class FullFeedMonitoringTests(unittest.TestCase):
                 edit.assert_called_once()
                 self.assertEqual(edit.call_args.args[0], 777)
                 volume_message = edit.call_args.args[1]
-                self.assertIn("Player One\n£125.50", volume_message)
-                self.assertIn("Player Two\n£98.25", volume_message)
-                self.assertIn("TOTAL MATCH VOLUME: £223.75", volume_message)
+                self.assertIn("Player One\n€125.50", volume_message)
+                self.assertIn("Player Two\n€98.25", volume_message)
+                self.assertIn("TOTAL MATCH VOLUME: €223.75", volume_message)
                 self.assertNotIn("PLAYER VOLUMES: UNAVAILABLE", volume_message)
 
 
@@ -118,7 +118,7 @@ class FullFeedMonitoringTests(unittest.TestCase):
                 return {
                     "player_a": player_a, "player_b": player_b,
                     "player_a_volume": 135.50, "player_b_volume": 102.25,
-                    "total_match_volume": 237.75, "currency": "GBP",
+                    "total_match_volume": 237.75, "currency": "EUR",
                     "captured_at": "2026-12-09T00:02:00+00:00",
                 }
 
@@ -134,9 +134,9 @@ class FullFeedMonitoringTests(unittest.TestCase):
                 scan_once(volume_monitor=VolumeStub())
                 edit.assert_called_once()
                 self.assertEqual(edit.call_args.args[0], 777)
-                self.assertIn("Player One\n£135.50", edit.call_args.args[1])
-                self.assertIn("Player Two\n£102.25", edit.call_args.args[1])
-                self.assertIn("TOTAL MATCH VOLUME: £237.75", edit.call_args.args[1])
+                self.assertIn("Player One\n€135.50", edit.call_args.args[1])
+                self.assertIn("Player Two\n€102.25", edit.call_args.args[1])
+                self.assertIn("TOTAL MATCH VOLUME: €237.75", edit.call_args.args[1])
                 saved = json.loads(state_path.read_text(encoding="utf-8"))
                 self.assertGreater(saved["active_alerts"]["event-live-update"]["last_update_epoch"], 1)
 
