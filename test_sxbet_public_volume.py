@@ -110,7 +110,7 @@ def test_live_monitor_uses_exact_moneyline_outcomes_and_maps_requested_player_or
     assert result["total_match_volume"] == 4.0
     assert result["currency"] == "GBP"
     assert result["source_currency"] == "USDC"
-    assert result["usdc_eur_rate"] == "0.80"
+    assert result["usdc_gbp_rate"] == "0.80"
     assert result["trade_count"] == 2
 
 
