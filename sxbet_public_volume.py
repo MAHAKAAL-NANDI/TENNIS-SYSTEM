@@ -333,13 +333,13 @@ class SXBetTennisVolumeMonitor:
             usdc_gbp_rate = self.fx_request_fn()
             amount_a = (amount_a_usdc * usdc_gbp_rate).quantize(Decimal("0.01"))
             amount_b = (amount_b_usdc * usdc_gbp_rate).quantize(Decimal("0.01"))
-            total_eur = ((amount_a_usdc + amount_b_usdc) * usdc_gbp_rate).quantize(Decimal("0.01"))
+            total_gbp = ((amount_a_usdc + amount_b_usdc) * usdc_gbp_rate).quantize(Decimal("0.01"))
             result = {
                 "player_a": player_a,
                 "player_b": player_b,
                 "player_a_volume": float(amount_a),
                 "player_b_volume": float(amount_b),
-                "total_match_volume": float(total_eur),
+                "total_match_volume": float(total_gbp),
                 "currency": "GBP",
                 "source_currency": "USDC",
                 "usdc_gbp_rate": str(usdc_gbp_rate),
