@@ -2,9 +2,28 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "cfddf207a65818121b47afaf54a115e5852e72453952c31cb632f61b4cfba006",
-  "match_count": 34,
+  "master_sha256": "05e506249a8c7402f785d2362197c98d0ee12e12f27256f9b62534997b46a435",
+  "match_count": 45,
   "tournament_groups": [
+    {
+      "tournament_name": "ATP Next Gen Finals 2026",
+      "match_ids": [
+        "0e128fb64d1af0146995658dd753816686c3fd084c7980c6a80d63243911a28a"
+      ]
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "match_ids": [
+        "04d6b13189a43b41d8ec7d3e949d34ad0a60e5049434fd96a6dd3774498eb6cc",
+        "08978a5758f05ddc413bf8a15002d1cee037f4596ebb3df5a155c4e9f5e227ce",
+        "7010db37cf568f18f28ec2408383bc41cf025062204fa44a51bf00a09b2dc884",
+        "ae1d4de471587238c9173e44259a1a83be10b9b1afab9d0f330d5085c52b47d4",
+        "c113fe97015e0e17ce471cac43a4bc34a40e5190861180c47c5ec832c4b385ae",
+        "ca525ee51c5e286762d72f0bdd642f818a0c94371e909f85c9ce879cd3b26d40",
+        "d75ebc936c840f3f283d8fdf5043f14466d4c256fc746e84c4652ba61505fd7c",
+        "e7c6e977d074029965b2a38fc4124c57ca57ce496e2ca4954cb399d36fc94031"
+      ]
+    },
     {
       "tournament_name": "Copenhagen Challenger 2026",
       "match_ids": [
@@ -31,7 +50,9 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
-        "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98"
+        "66b1b865eeabc8d3ae3cdf7db1fd8ca51518742da64fa0e3d749951862967fa2",
+        "93bdd921ded5c4fe5da575e19da2cb5297d1a634cad8f518729f94e119c289db",
+        "9e135035545a336dd9aa43e77a74adb456c9dcfbc1bdcee4d843ba46b810f18c"
       ]
     },
     {
@@ -81,6 +102,285 @@
     }
   ],
   "matches": [
+    {
+      "match_id": "0e128fb64d1af0146995658dd753816686c3fd084c7980c6a80d63243911a28a",
+      "tournament_name": "ATP Next Gen Finals 2026",
+      "tournament_group": "ATP Next Gen Finals 2026",
+      "tournament_key": "atp next gen finals 2026",
+      "competitor_a": "Martin Landaluce",
+      "competitor_b": "Darwin Blanch",
+      "identity_key": [
+        "darwin blanch",
+        "martin landaluce"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Next Gen Finals 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Martin Landaluce",
+          "Darwin Blanch"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "ae1d4de471587238c9173e44259a1a83be10b9b1afab9d0f330d5085c52b47d4",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Breno Braga",
+      "competitor_b": "Lawrence Bataljin",
+      "identity_key": [
+        "breno braga",
+        "lawrence bataljin"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Breno Braga",
+          "Lawrence Bataljin"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "ca525ee51c5e286762d72f0bdd642f818a0c94371e909f85c9ce879cd3b26d40",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Bruno Malacarne",
+      "competitor_b": "Glauco Pinheiro Da Cruz",
+      "identity_key": [
+        "bruno malacarne",
+        "glauco pinheiro da cruz"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Bruno Malacarne",
+          "Glauco Pinheiro Da Cruz"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "08978a5758f05ddc413bf8a15002d1cee037f4596ebb3df5a155c4e9f5e227ce",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Davi Oliveira Da Silva",
+      "competitor_b": "Enrique Bogo",
+      "identity_key": [
+        "davi oliveira da silva",
+        "enrique bogo"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Davi Oliveira Da Silva",
+          "Enrique Bogo"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "c113fe97015e0e17ce471cac43a4bc34a40e5190861180c47c5ec832c4b385ae",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Eric Martins",
+      "competitor_b": "Tsz Fu Wong",
+      "identity_key": [
+        "eric martins",
+        "tsz fu wong"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Eric Martins",
+          "Tsz Fu Wong"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "e7c6e977d074029965b2a38fc4124c57ca57ce496e2ca4954cb399d36fc94031",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Joao Hinsching",
+      "competitor_b": "Ignacio Carou",
+      "identity_key": [
+        "ignacio carou",
+        "joao hinsching"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Joao Hinsching",
+          "Ignacio Carou"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "d75ebc936c840f3f283d8fdf5043f14466d4c256fc746e84c4652ba61505fd7c",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Mateus Goncalves Dos Sa",
+      "competitor_b": "Luiz Felipe Oliveira Si",
+      "identity_key": [
+        "luiz felipe oliveira si",
+        "mateus goncalves dos sa"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Mateus Goncalves Dos Sa",
+          "Luiz Felipe Oliveira Si"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "04d6b13189a43b41d8ec7d3e949d34ad0a60e5049434fd96a6dd3774498eb6cc",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Victor Braga",
+      "competitor_b": "Francisco Fontes D Amor",
+      "identity_key": [
+        "francisco fontes d amor",
+        "victor braga"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Victor Braga",
+          "Francisco Fontes D Amor"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "7010db37cf568f18f28ec2408383bc41cf025062204fa44a51bf00a09b2dc884",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Vitor Costa Goncalves",
+      "competitor_b": "Kaue Noatto",
+      "identity_key": [
+        "kaue noatto",
+        "vitor costa goncalves"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Vitor Costa Goncalves",
+          "Kaue Noatto"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
     {
       "match_id": "4c50e69e634e47de6dcdc31add0b74023cd8607840bf663f8c6e5cb47b92a1a4",
       "tournament_name": "Copenhagen Challenger 2026",
@@ -485,23 +785,85 @@
       }
     },
     {
-      "match_id": "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98",
+      "match_id": "93bdd921ded5c4fe5da575e19da2cb5297d1a634cad8f518729f94e119c289db",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Lucas Andrade Da Silva",
-      "competitor_b": "Luciano Emanuel Ambrogi",
+      "competitor_a": "Federico Zeballos",
+      "competitor_b": "Lucas Trigo",
       "identity_key": [
-        "lucas andrade da silva",
-        "luciano emanuel ambrogi"
+        "federico zeballos",
+        "lucas trigo"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Lucas Andrade Da Silva",
-          "Luciano Emanuel Ambrogi"
+          "Federico Zeballos",
+          "Lucas Trigo"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "66b1b865eeabc8d3ae3cdf7db1fd8ca51518742da64fa0e3d749951862967fa2",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Iker Mateo Dellien Vela",
+      "competitor_b": "Nicolas Hollender",
+      "identity_key": [
+        "iker mateo dellien vela",
+        "nicolas hollender"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Iker Mateo Dellien Vela",
+          "Nicolas Hollender"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "9e135035545a336dd9aa43e77a74adb456c9dcfbc1bdcee4d843ba46b810f18c",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Victor Bini",
+      "competitor_b": "Andres Urrea",
+      "identity_key": [
+        "andres urrea",
+        "victor bini"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Victor Bini",
+          "Andres Urrea"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true

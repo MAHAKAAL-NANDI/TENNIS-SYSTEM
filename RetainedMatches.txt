@@ -1,3 +1,16 @@
+=== ATP Next Gen Finals 2026 ===
+Martin Landaluce | Darwin Blanch
+
+=== Blumenau Challenger 2026 ===
+Breno Braga | Lawrence Bataljin
+Bruno Malacarne | Glauco Pinheiro Da Cruz
+Davi Oliveira Da Silva | Enrique Bogo
+Eric Martins | Tsz Fu Wong
+Joao Hinsching | Ignacio Carou
+Mateus Goncalves Dos Sa | Luiz Felipe Oliveira Si
+Victor Braga | Francisco Fontes D Amor
+Vitor Costa Goncalves | Kaue Noatto
+
 === Copenhagen Challenger 2026 ===
 Arthur Cazaux | Johannus Monday
 
@@ -16,7 +29,9 @@ William Mirarchi | Alec Deckers
 Yanaki Milev | Rocco Piatti
 
 === La Paz Challenger 2026 ===
-Lucas Andrade Da Silva | Luciano Emanuel Ambrogi
+Federico Zeballos | Lucas Trigo
+Iker Mateo Dellien Vela | Nicolas Hollender
+Victor Bini | Andres Urrea
 
 === Monastir Challenger 2026 ===
 Felix Balshaw | Roberto Carballes Baena
