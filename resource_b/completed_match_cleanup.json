@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "8a0bf3bea4890051ad3a343b5caf400e6769eb39a25ca624095343a3eae43721",
-  "match_count": 46,
+  "master_sha256": "8c24223f952f8245e2c847a926405c4384a4ae81ad498cdf37826ca5e97ed49a",
+  "match_count": 43,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -70,13 +70,10 @@
     {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
-        "16470f92cfd4084e90b067fcd5408abdc8869e87c34068ce1afac3c7d8872f1b",
         "4b3c8d77642d59924eec7e33b92bba57852d86ea0894dfcb12a0c59e646b332b",
         "58c7219161c9d36bb45db8e6b3db44c0753252b1571e50f6c6c8d5af6499409c",
-        "75a2daeceea80647f47866a5a40ea02da7b4ac6e68b83543ac4f0e3855b31ca2",
         "98e736d04263bacb902dd48f570e4b755762981600eb3acc670a2502afbda5be",
         "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c",
-        "c57f6bfeb173b12594887a72848874aeadfa32392a3d564c5de1ea7df92cbcdb",
         "d30b81abd4aca19f5d3ffb2b2fa3545d4c1363ac0da1314a5b59b7ebf996036d"
       ]
     },
@@ -1096,37 +1093,6 @@
       }
     },
     {
-      "match_id": "16470f92cfd4084e90b067fcd5408abdc8869e87c34068ce1afac3c7d8872f1b",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Christopher Papa",
-      "competitor_b": "Josip Simundza",
-      "identity_key": [
-        "christopher papa",
-        "josip simundza"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Christopher Papa",
-          "Josip Simundza"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "98e736d04263bacb902dd48f570e4b755762981600eb3acc670a2502afbda5be",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
@@ -1158,37 +1124,6 @@
       }
     },
     {
-      "match_id": "75a2daeceea80647f47866a5a40ea02da7b4ac6e68b83543ac4f0e3855b31ca2",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Kunanan Pantaratorn",
-      "competitor_b": "Denys Klok",
-      "identity_key": [
-        "denys klok",
-        "kunanan pantaratorn"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Kunanan Pantaratorn",
-          "Denys Klok"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "4b3c8d77642d59924eec7e33b92bba57852d86ea0894dfcb12a0c59e646b332b",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
@@ -1206,37 +1141,6 @@
         "competitor_names": [
           "M Rifqi Fitriadi",
           "Veerawit Kamput"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "c57f6bfeb173b12594887a72848874aeadfa32392a3d564c5de1ea7df92cbcdb",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Naoya Honda",
-      "competitor_b": "Ali Habib",
-      "identity_key": [
-        "ali habib",
-        "naoya honda"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Naoya Honda",
-          "Ali Habib"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
