@@ -46,13 +46,12 @@ Felix Balshaw | Roberto Carballes Baena
 Christopher Papa | Josip Simundza
 Filip Peliwo | Tri Srisen
 Grigoriy Lomakin | S D Prajwal Dev
-Julien De Cuyper | Ryo Tabata
 Kunanan Pantaratorn | Denys Klok
 M Rifqi Fitriadi | Veerawit Kamput
 Matthew Dellavedova | Max Purcell
 Naoya Honda | Ali Habib
 Nitin Kumar Sinha | Seongchan Hong
-Pierre Delage | Penn Charusorn
+Parth Aggarwal | Tri Srisen
 Tai Leonard Sach | Aryan Lakshmanan
 Volodymyr Iakubenko | Daniil Sarksian
 Yasutaka Uchiyama | Jesse Delaney

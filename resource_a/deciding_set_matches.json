@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "681f293518bd901a504e7598f29f8d0cf35514ab89a70252afc6f56b9a9bbe14",
-  "match_count": 51,
+  "master_sha256": "7756c66f39765f693f4d009aa7f880265248181c7bb792215638829fc7bebd3d",
+  "match_count": 50,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -75,11 +75,10 @@
         "1af40f15c3ce0d0af9246a6275b98b96def3a3644457ae9d68aaa435f922fce8",
         "30418b83d35d69f17b5c3d39778e6663055951d195fad05c271088bdfbeb4ac6",
         "4b3c8d77642d59924eec7e33b92bba57852d86ea0894dfcb12a0c59e646b332b",
+        "58c7219161c9d36bb45db8e6b3db44c0753252b1571e50f6c6c8d5af6499409c",
         "75a2daeceea80647f47866a5a40ea02da7b4ac6e68b83543ac4f0e3855b31ca2",
-        "882a145974e63a9e046ba5972f3dfb46d9b5023733e8a40ca5b1b5ffffbadcac",
         "8cf6bae7e3c6d84e586b7c6867091d4c89140af1d743ae949627e0f87a1ba6ff",
         "98e736d04263bacb902dd48f570e4b755762981600eb3acc670a2502afbda5be",
-        "a96f1a0e692ec746f8e05b36beddaee6fa37b3a25e7e0bebb7b4e53402ecddd9",
         "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c",
         "c57f6bfeb173b12594887a72848874aeadfa32392a3d564c5de1ea7df92cbcdb",
         "e99476a581782d58bf0f33d9b5769934dd186c181106fccf202a80e522820362"
@@ -1684,51 +1683,6 @@
       }
     },
     {
-      "match_id": "882a145974e63a9e046ba5972f3dfb46d9b5023733e8a40ca5b1b5ffffbadcac",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Julien De Cuyper",
-      "player2": "Ryo Tabata",
-      "identity_key": [
-        "julien de cuyper",
-        "ryo tabata"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Julien De Cuyper",
-          "Ryo Tabata"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "75a2daeceea80647f47866a5a40ea02da7b4ac6e68b83543ac4f0e3855b31ca2",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
@@ -1954,23 +1908,23 @@
       }
     },
     {
-      "match_id": "a96f1a0e692ec746f8e05b36beddaee6fa37b3a25e7e0bebb7b4e53402ecddd9",
+      "match_id": "58c7219161c9d36bb45db8e6b3db44c0753252b1571e50f6c6c8d5af6499409c",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
       "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Pierre Delage",
-      "player2": "Penn Charusorn",
+      "player1": "Parth Aggarwal",
+      "player2": "Tri Srisen",
       "identity_key": [
-        "penn charusorn",
-        "pierre delage"
+        "parth aggarwal",
+        "tri srisen"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Nonthaburi Challenger 2026",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Pierre Delage",
-          "Penn Charusorn"
+          "Parth Aggarwal",
+          "Tri Srisen"
         ],
         "require_unique_match": true
       },
