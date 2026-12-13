@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "e205fd52479f241ecba49a7ebc4982e9d4b442b53a21ba57b909bfdc2b3c1dd1",
-  "match_count": 34,
+  "master_sha256": "0bae1a3cf3baa0014b6ecf116ffe9aeb68ee661f3093221b1ddbeb79a36f31f2",
+  "match_count": 31,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -38,7 +38,6 @@
         "4d2e6d4682c5365a346054fae19bf1a25b4f3abd9e3329e3bf97b48752c99d94",
         "4e3693701f21099e9c4255821e24b761534636c77fd58989642f9f7f2f53d0f3",
         "6a08474e0aa0152e3d1c183c8fd07917e71f32a3f4791aad227051cdda10468c",
-        "c322ec05fb7f096c73cf8ff2841e56588f0b043b8bf4db2b5c4ecd4a4068f801",
         "cff4401e6185da07919b2eb3792ea95102303e19fc1b485a23b7c134b97695ed",
         "e524641d228f9553826ca06df935bc87801bcbefad976f6cca3410cbc3f25639",
         "f089ee609d26ddbd7cd46cad7ee75d962b3d850c5903118b2625b2fd47adcc00"
@@ -65,12 +64,6 @@
       ]
     },
     {
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "match_ids": [
-        "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c"
-      ]
-    },
-    {
       "tournament_name": "Rio de Janeiro Challenger 2026",
       "match_ids": [
         "3c3962d6d0b851108689e22c21c2be70ec7c86d9fb369b70e786eece44b6464e"
@@ -79,7 +72,6 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "05d96264f3766e796b31a894dab3c48e9636295c57da75869dbcda547b14e5de",
         "2a27878634f7b738268e6189269155126161785c34d84f0589ebdec082938aeb",
         "a49512a2ff68f6f222f41cb22a1b346e9b5ed4c77233659db3b2df07953cbb4d"
       ]
@@ -807,51 +799,6 @@
       }
     },
     {
-      "match_id": "c322ec05fb7f096c73cf8ff2841e56588f0b043b8bf4db2b5c4ecd4a4068f801",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Robin Catry",
-      "player2": "Petr Minakhin",
-      "identity_key": [
-        "petr minakhin",
-        "robin catry"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Robin Catry",
-          "Petr Minakhin"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "cff4401e6185da07919b2eb3792ea95102303e19fc1b485a23b7c134b97695ed",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
@@ -1392,51 +1339,6 @@
       }
     },
     {
-      "match_id": "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Volodymyr Iakubenko",
-      "player2": "Daniil Sarksian",
-      "identity_key": [
-        "daniil sarksian",
-        "volodymyr iakubenko"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Volodymyr Iakubenko",
-          "Daniil Sarksian"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "3c3962d6d0b851108689e22c21c2be70ec7c86d9fb369b70e786eece44b6464e",
       "tournament_name": "Rio de Janeiro Challenger 2026",
       "tournament_group": "Rio de Janeiro Challenger 2026",
@@ -1544,51 +1446,6 @@
         "player_names": [
           "Diana Martynov",
           "Tina Nadine Smith"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "05d96264f3766e796b31a894dab3c48e9636295c57da75869dbcda547b14e5de",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Mina Hodzic",
-      "player2": "Liv Boulard",
-      "identity_key": [
-        "liv boulard",
-        "mina hodzic"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Mina Hodzic",
-          "Liv Boulard"
         ],
         "require_unique_match": true
       },
