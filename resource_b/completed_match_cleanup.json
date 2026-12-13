@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "8c24223f952f8245e2c847a926405c4384a4ae81ad498cdf37826ca5e97ed49a",
-  "match_count": 43,
+  "master_sha256": "abc591753edee77af9d4b7d4cf865786cd8a116221c7327541bd322d9250dcad",
+  "match_count": 39,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -35,7 +35,6 @@
       "match_ids": [
         "04a676bc379d680f7f3d28f2fa58200c96eb5587ded0162ec743b246f4489926",
         "0a9627828fca88f398d1c607385c9659f34abe291e4a2da3c3445507b105aa25",
-        "0eb181f6c6d6fc2eeca9f9e0a97adea8f6967687fdae4b4ebd049f3193a8a67f",
         "3df1cc13600857b006ac6f36d7b749bd453bf968632f003822316a834aa5d86c",
         "4d2e6d4682c5365a346054fae19bf1a25b4f3abd9e3329e3bf97b48752c99d94",
         "4e3693701f21099e9c4255821e24b761534636c77fd58989642f9f7f2f53d0f3",
@@ -71,10 +70,7 @@
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
         "4b3c8d77642d59924eec7e33b92bba57852d86ea0894dfcb12a0c59e646b332b",
-        "58c7219161c9d36bb45db8e6b3db44c0753252b1571e50f6c6c8d5af6499409c",
-        "98e736d04263bacb902dd48f570e4b755762981600eb3acc670a2502afbda5be",
-        "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c",
-        "d30b81abd4aca19f5d3ffb2b2fa3545d4c1363ac0da1314a5b59b7ebf996036d"
+        "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c"
       ]
     },
     {
@@ -597,37 +593,6 @@
       }
     },
     {
-      "match_id": "0eb181f6c6d6fc2eeca9f9e0a97adea8f6967687fdae4b4ebd049f3193a8a67f",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "competitor_a": "Martin Borisiouk",
-      "competitor_b": "Hunter Heck",
-      "identity_key": [
-        "hunter heck",
-        "martin borisiouk"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Martin Borisiouk",
-          "Hunter Heck"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "4e3693701f21099e9c4255821e24b761534636c77fd58989642f9f7f2f53d0f3",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
@@ -1093,37 +1058,6 @@
       }
     },
     {
-      "match_id": "98e736d04263bacb902dd48f570e4b755762981600eb3acc670a2502afbda5be",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Grigoriy Lomakin",
-      "competitor_b": "S D Prajwal Dev",
-      "identity_key": [
-        "grigoriy lomakin",
-        "s d prajwal dev"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Grigoriy Lomakin",
-          "S D Prajwal Dev"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "4b3c8d77642d59924eec7e33b92bba57852d86ea0894dfcb12a0c59e646b332b",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
@@ -1141,68 +1075,6 @@
         "competitor_names": [
           "M Rifqi Fitriadi",
           "Veerawit Kamput"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "58c7219161c9d36bb45db8e6b3db44c0753252b1571e50f6c6c8d5af6499409c",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Parth Aggarwal",
-      "competitor_b": "Tri Srisen",
-      "identity_key": [
-        "parth aggarwal",
-        "tri srisen"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Parth Aggarwal",
-          "Tri Srisen"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "d30b81abd4aca19f5d3ffb2b2fa3545d4c1363ac0da1314a5b59b7ebf996036d",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Thijmen Loof",
-      "competitor_b": "Jesse Delaney",
-      "identity_key": [
-        "jesse delaney",
-        "thijmen loof"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Thijmen Loof",
-          "Jesse Delaney"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true

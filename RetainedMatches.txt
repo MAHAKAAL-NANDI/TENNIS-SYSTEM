@@ -21,7 +21,6 @@ Federico Iannaccone | Lorenzo Rottoli
 Jelle Sels | Kai Wehnelt
 Leonardo Rossi | Matteo Sciahbasi
 Loann Massard | Imanol Lopez Morillo
-Martin Borisiouk | Hunter Heck
 Oliver Bonding | Aidan Mchugh
 Robin Catry | Petr Minakhin
 Theo Papamalamis | Arthur Bouquier
@@ -43,10 +42,7 @@ Vitor Cunha | Brandon Perez
 Felix Balshaw | Roberto Carballes Baena
 
 === Nonthaburi Challenger 2026 ===
-Grigoriy Lomakin | S D Prajwal Dev
 M Rifqi Fitriadi | Veerawit Kamput
-Parth Aggarwal | Tri Srisen
-Thijmen Loof | Jesse Delaney
 Volodymyr Iakubenko | Daniil Sarksian
 
 === Rio de Janeiro Challenger 2026 ===
