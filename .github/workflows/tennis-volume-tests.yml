@@ -30,12 +30,12 @@ jobs:
         with:
           python-version: "3.12"
       - name: Compile tennis alert and volume modules
-        run: python -m py_compile skyfair247_alert.py odds_api_tennis_volume.py odds_api_betfair_diagnostics.py test_odds_api_tennis_volume.py test_odds_api_betfair_diagnostics.py test_full_feed_monitoring.py
+        run: python -m py_compile skyfair247_alert.py tennis_betfair_volume.py odds_api_tennis_volume.py odds_api_betfair_diagnostics.py test_tennis_betfair_volume.py test_odds_api_tennis_volume.py test_odds_api_betfair_diagnostics.py test_full_feed_monitoring.py
       - name: Run exact runner-volume and Telegram update tests
-        run: python -m unittest -v test_odds_api_tennis_volume.py test_odds_api_betfair_diagnostics.py test_full_feed_monitoring.py
+        run: python -m unittest -v test_tennis_betfair_volume.py test_odds_api_tennis_volume.py test_odds_api_betfair_diagnostics.py test_full_feed_monitoring.py
 
   odds-api-auth-probe:
-    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
