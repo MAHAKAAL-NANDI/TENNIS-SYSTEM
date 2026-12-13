@@ -289,8 +289,12 @@ class BetfairTennisVolumeMonitor:
         self._thread.start()
 
     def _refresh_loop(self, interval_seconds: float) -> None:
-        while not self._stop_event.wait(interval_seconds):
+        # Fetch immediately on startup, then keep the in-memory live board fresh.
+        # This runs in a daemon thread so Skyfair trigger polling is never blocked.
+        while not self._stop_event.is_set():
             self.refresh()
+            if self._stop_event.wait(interval_seconds):
+                break
 
     def stop(self) -> None:
         self._stop_event.set()
