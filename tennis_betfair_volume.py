@@ -104,6 +104,7 @@ class BetfairTennisVolumeMonitor:
         self.timeout_seconds = timeout_seconds
         self._lock = threading.RLock()
         self._stop_event = threading.Event()
+        self._initial_refresh_event = threading.Event()
         self._thread: threading.Thread | None = None
         self._last_error = ""
         self._last_meta: dict[str, Any] = {}
@@ -293,6 +294,7 @@ class BetfairTennisVolumeMonitor:
         # This runs in a daemon thread so Skyfair trigger polling is never blocked.
         while not self._stop_event.is_set():
             self.refresh()
+            self._initial_refresh_event.set()
             if self._stop_event.wait(interval_seconds):
                 break
 
@@ -305,6 +307,18 @@ class BetfairTennisVolumeMonitor:
         self, player_a: str, player_b: str, tournament: str
     ) -> dict[str, Any] | None:
         """Return one exact, fresh Match Odds snapshot with runner matched totals."""
+        with self._lock:
+            live_map = self._live_map
+            fetched_at = self._fetched_at_monotonic
+            meta = dict(self._last_meta)
+
+        # The first volume lookup occurs only after Telegram has accepted the
+        # deciding-set alert. If the background fetch is still running, wait
+        # briefly for that first result instead of immediately publishing a
+        # misleading UNAVAILABLE snapshot.
+        if live_map is None and self._thread and self._thread.is_alive():
+            self._initial_refresh_event.wait(timeout=self.timeout_seconds + 1.0)
+
         with self._lock:
             live_map = self._live_map
             fetched_at = self._fetched_at_monotonic
