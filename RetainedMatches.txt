@@ -21,7 +21,6 @@ Jelle Sels | Kai Wehnelt
 Leonardo Rossi | Matteo Sciahbasi
 Loann Massard | Imanol Lopez Morillo
 Oliver Bonding | Aidan Mchugh
-Theo Papamalamis | Arthur Bouquier
 Yanaki Milev | Rocco Piatti
 
 === La Paz Challenger 2026 ===
@@ -34,9 +33,6 @@ Santiago Lora | Pedro Liborio
 Valentin Basel | Robin Eldin
 Victor Bini | Andres Urrea
 Vitor Cunha | Brandon Perez
-
-=== Monastir Challenger 2026 ===
-Felix Balshaw | Roberto Carballes Baena
 
 === Rio de Janeiro Challenger 2026 ===
 Oriol Roca Batalla | Gonzalo Villanueva

@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "0bae1a3cf3baa0014b6ecf116ffe9aeb68ee661f3093221b1ddbeb79a36f31f2",
-  "match_count": 31,
+  "master_sha256": "847e951d004f402313b426b53d10dd62b7a310f7a8d774d4c05b9c1e613ce591",
+  "match_count": 29,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -38,7 +38,6 @@
         "4d2e6d4682c5365a346054fae19bf1a25b4f3abd9e3329e3bf97b48752c99d94",
         "4e3693701f21099e9c4255821e24b761534636c77fd58989642f9f7f2f53d0f3",
         "6a08474e0aa0152e3d1c183c8fd07917e71f32a3f4791aad227051cdda10468c",
-        "cff4401e6185da07919b2eb3792ea95102303e19fc1b485a23b7c134b97695ed",
         "e524641d228f9553826ca06df935bc87801bcbefad976f6cca3410cbc3f25639",
         "f089ee609d26ddbd7cd46cad7ee75d962b3d850c5903118b2625b2fd47adcc00"
       ]
@@ -55,12 +54,6 @@
         "93bdd921ded5c4fe5da575e19da2cb5297d1a634cad8f518729f94e119c289db",
         "9e135035545a336dd9aa43e77a74adb456c9dcfbc1bdcee4d843ba46b810f18c",
         "d963ff1a7ee6ea4916b4230f7e5045c61dc2939980b6889f843f584af97aad7a"
-      ]
-    },
-    {
-      "tournament_name": "Monastir Challenger 2026",
-      "match_ids": [
-        "908392c83739791c4f682b2e9bca70aee569c1242270159b1bab944ab427efe8"
       ]
     },
     {
@@ -575,37 +568,6 @@
       }
     },
     {
-      "match_id": "cff4401e6185da07919b2eb3792ea95102303e19fc1b485a23b7c134b97695ed",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "competitor_a": "Theo Papamalamis",
-      "competitor_b": "Arthur Bouquier",
-      "identity_key": [
-        "arthur bouquier",
-        "theo papamalamis"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Theo Papamalamis",
-          "Arthur Bouquier"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "f089ee609d26ddbd7cd46cad7ee75d962b3d850c5903118b2625b2fd47adcc00",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
@@ -902,37 +864,6 @@
         "competitor_names": [
           "Vitor Cunha",
           "Brandon Perez"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "908392c83739791c4f682b2e9bca70aee569c1242270159b1bab944ab427efe8",
-      "tournament_name": "Monastir Challenger 2026",
-      "tournament_group": "Monastir Challenger 2026",
-      "tournament_key": "monastir challenger 2026",
-      "competitor_a": "Felix Balshaw",
-      "competitor_b": "Roberto Carballes Baena",
-      "identity_key": [
-        "felix balshaw",
-        "roberto carballes baena"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Monastir Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Felix Balshaw",
-          "Roberto Carballes Baena"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
