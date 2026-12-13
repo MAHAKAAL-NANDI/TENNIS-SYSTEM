@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "7756c66f39765f693f4d009aa7f880265248181c7bb792215638829fc7bebd3d",
-  "match_count": 50,
+  "master_sha256": "8a0bf3bea4890051ad3a343b5caf400e6769eb39a25ca624095343a3eae43721",
+  "match_count": 46,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -70,18 +70,14 @@
     {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
-        "12b1b3f0620c4599b389e449b87b4c4436c300b49c6ce27821c25e6167712f47",
         "16470f92cfd4084e90b067fcd5408abdc8869e87c34068ce1afac3c7d8872f1b",
-        "1af40f15c3ce0d0af9246a6275b98b96def3a3644457ae9d68aaa435f922fce8",
-        "30418b83d35d69f17b5c3d39778e6663055951d195fad05c271088bdfbeb4ac6",
         "4b3c8d77642d59924eec7e33b92bba57852d86ea0894dfcb12a0c59e646b332b",
         "58c7219161c9d36bb45db8e6b3db44c0753252b1571e50f6c6c8d5af6499409c",
         "75a2daeceea80647f47866a5a40ea02da7b4ac6e68b83543ac4f0e3855b31ca2",
-        "8cf6bae7e3c6d84e586b7c6867091d4c89140af1d743ae949627e0f87a1ba6ff",
         "98e736d04263bacb902dd48f570e4b755762981600eb3acc670a2502afbda5be",
         "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c",
         "c57f6bfeb173b12594887a72848874aeadfa32392a3d564c5de1ea7df92cbcdb",
-        "e99476a581782d58bf0f33d9b5769934dd186c181106fccf202a80e522820362"
+        "d30b81abd4aca19f5d3ffb2b2fa3545d4c1363ac0da1314a5b59b7ebf996036d"
       ]
     },
     {
@@ -1131,37 +1127,6 @@
       }
     },
     {
-      "match_id": "8cf6bae7e3c6d84e586b7c6867091d4c89140af1d743ae949627e0f87a1ba6ff",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Filip Peliwo",
-      "competitor_b": "Tri Srisen",
-      "identity_key": [
-        "filip peliwo",
-        "tri srisen"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Filip Peliwo",
-          "Tri Srisen"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "98e736d04263bacb902dd48f570e4b755762981600eb3acc670a2502afbda5be",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
@@ -1255,37 +1220,6 @@
       }
     },
     {
-      "match_id": "12b1b3f0620c4599b389e449b87b4c4436c300b49c6ce27821c25e6167712f47",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Matthew Dellavedova",
-      "competitor_b": "Max Purcell",
-      "identity_key": [
-        "matthew dellavedova",
-        "max purcell"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Matthew Dellavedova",
-          "Max Purcell"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "c57f6bfeb173b12594887a72848874aeadfa32392a3d564c5de1ea7df92cbcdb",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
@@ -1303,37 +1237,6 @@
         "competitor_names": [
           "Naoya Honda",
           "Ali Habib"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "1af40f15c3ce0d0af9246a6275b98b96def3a3644457ae9d68aaa435f922fce8",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Nitin Kumar Sinha",
-      "competitor_b": "Seongchan Hong",
-      "identity_key": [
-        "nitin kumar sinha",
-        "seongchan hong"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Nitin Kumar Sinha",
-          "Seongchan Hong"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -1379,23 +1282,23 @@
       }
     },
     {
-      "match_id": "e99476a581782d58bf0f33d9b5769934dd186c181106fccf202a80e522820362",
+      "match_id": "d30b81abd4aca19f5d3ffb2b2fa3545d4c1363ac0da1314a5b59b7ebf996036d",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
       "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Tai Leonard Sach",
-      "competitor_b": "Aryan Lakshmanan",
+      "competitor_a": "Thijmen Loof",
+      "competitor_b": "Jesse Delaney",
       "identity_key": [
-        "aryan lakshmanan",
-        "tai leonard sach"
+        "jesse delaney",
+        "thijmen loof"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Nonthaburi Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Tai Leonard Sach",
-          "Aryan Lakshmanan"
+          "Thijmen Loof",
+          "Jesse Delaney"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -1427,37 +1330,6 @@
         "competitor_names": [
           "Volodymyr Iakubenko",
           "Daniil Sarksian"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "30418b83d35d69f17b5c3d39778e6663055951d195fad05c271088bdfbeb4ac6",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Yasutaka Uchiyama",
-      "competitor_b": "Jesse Delaney",
-      "identity_key": [
-        "jesse delaney",
-        "yasutaka uchiyama"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Yasutaka Uchiyama",
-          "Jesse Delaney"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
