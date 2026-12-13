@@ -6,7 +6,7 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 from match_identity import pair_key, pairs_compatible, pairs_exact, same_tournament, same_tournament_exact, names_compatible, normalize_name, normalize_tournament
 from skyfair247_source import (SkyfairFetchError, fetch_live_board, is_deciding_set_started, is_best_of_five_tournament)
-from tennis_betfair_volume import BetfairTennisVolumeMonitor, format_volume_snapshot
+from sxbet_public_volume import SXBetTennisVolumeMonitor, format_volume_snapshot
 
 STATE_PATH = Path("resource_a/alerted_events.json")
 RUN_STARTED_MONOTONIC = None
@@ -419,8 +419,8 @@ def diagnose_live_feed(board):
 
 
 def scan_once(dry_run=False, volume_monitor=None):
-    # Skyfair247 remains the sole deciding-set trigger. Betfair contributes
-    # exact live Match Odds runner matched totals; the same Telegram message is refreshed every 2 min.
+    # Skyfair247 remains the sole deciding-set trigger. SX Bet contributes
+    # exact live trade-tape outcome volume; the same Telegram message is refreshed every 2 min.
     board, state = fetch_live_board(), load_state()
     diagnose_live_feed(board)
     alerted = set(str(value) for value in state["deciding_set_alerted_event_ids"])
@@ -455,20 +455,20 @@ def scan_once(dry_run=False, volume_monitor=None):
                     )
                     if volume_snapshot is None:
                         volume_reason = volume_monitor.last_error or (
-                            "no unique fresh Betfair Match Odds market with runner-level matched totals"
+                            "no unique exact live SX Bet match-winner market with trade records"
                         )
-                        print("BETFAIR_MATCH_VOLUME_UNAVAILABLE", source.event_key, volume_reason[:220])
+                        print("SX_BET_MATCH_VOLUME_UNAVAILABLE", source.event_key, volume_reason[:220])
                     else:
-                        print("BETFAIR_MATCH_VOLUME_AVAILABLE", source.event_key,
+                        print("SX_BET_MATCH_VOLUME_AVAILABLE", source.event_key,
                               source.player1, volume_snapshot["player_a_volume"],
                               source.player2, volume_snapshot["player_b_volume"],
                               "TOTAL", volume_snapshot["total_match_volume"],
                               "CURRENCY", volume_snapshot.get("currency", "GBP"))
                 except Exception as exc:
                     volume_reason = f"volume lookup failed: {type(exc).__name__}"
-                    print("BETFAIR_TENNIS_VOLUME_LOOKUP_FAILED", source.event_key, repr(exc))
+                    print("SX_BET_TENNIS_VOLUME_LOOKUP_FAILED", source.event_key, repr(exc))
             else:
-                volume_reason = "Betfair live Match Odds market not found"
+                volume_reason = "SX Bet live match-winner market not found"
             record = active_alerts.get(source.event_key, {})
             if volume_snapshot is not None:
                 # Persist the last complete, provider-published runner totals before
@@ -481,7 +481,7 @@ def scan_once(dry_run=False, volume_monitor=None):
                     "total_match_volume": float(volume_snapshot["total_match_volume"]),
                     "currency": str(volume_snapshot.get("currency") or "GBP").upper(),
                     "captured_at": volume_snapshot.get("captured_at", ""),
-                    "provider": volume_snapshot.get("provider", "Betfair live Match Odds runner matched"),
+                    "provider": volume_snapshot.get("provider", "SX Bet public trade-tape outcome volume"),
                 }
                 active_alerts[source.event_key] = record
             elif finished and isinstance(record.get("last_volume_snapshot"), dict):
@@ -666,16 +666,10 @@ def main():
     interval = max(5, int(os.environ.get("POLL_INTERVAL_SECONDS", "5")))
     deadline = time.monotonic() + poll_seconds
     total = 0
-    # Start Betfair refresh in a background thread so it never delays Skyfair247
-    # trigger polling. The monitor accepts only exact live Match Odds runner totals.
-    betfair_api_key = os.environ.get("BETFAIR_ODDS_API_KEY", "").strip()
-    volume_monitor = None
-    if betfair_api_key:
-        volume_monitor = BetfairTennisVolumeMonitor(betfair_api_key)
-        volume_monitor.start(interval_seconds=10)
-        print("BETFAIR_TENNIS_VOLUME_MODE LIVE_MATCH_ODDS_RUNNER_MATCHED GBP_REFRESH_EVERY_10_SECONDS")
-    else:
-        print("BETFAIR_TENNIS_VOLUME_DISABLED_MISSING_BETFAIR_ODDS_API_KEY")
+    # SX Bet public markets/trade tape is the primary tennis volume source.
+    # No API key is required; exact live market identity and trade records are mandatory.
+    volume_monitor = SXBetTennisVolumeMonitor()
+    print("SX_BET_TENNIS_VOLUME_MODE PUBLIC_LIVE_TRADE_TAPE GBP_CONVERTED_ON_SNAPSHOT")
     try:
         while True:
             try:
@@ -687,9 +681,7 @@ def main():
             time.sleep(min(interval, max(0, deadline - time.monotonic())))
         print("RESOURCE_A_MONITOR_COMPLETE", total)
     finally:
-        if volume_monitor is not None:
-            volume_monitor.stop()
-            print("BETFAIR_TENNIS_VOLUME_MONITOR_STOPPED")
+
         ended_at = utc_now()
         if Path("logs/watchlist_diag.jsonl").exists():
             _diagnostic_record({"event":"RUN_END","script_ended_at":ended_at,
