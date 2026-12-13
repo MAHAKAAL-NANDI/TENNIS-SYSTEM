@@ -4,8 +4,6 @@ Martin Landaluce | Darwin Blanch
 === Blumenau Challenger 2026 ===
 Breno Braga | Lawrence Bataljin
 Bruno Malacarne | Glauco Pinheiro Da Cruz
-Davi Oliveira Da Silva | Enrique Bogo
-Eric Martins | Tsz Fu Wong
 Joao Hinsching | Ignacio Carou
 Mateus Goncalves Dos Sa | Luiz Felipe Oliveira Si
 Victor Braga | Francisco Fontes D Amor
@@ -17,9 +15,7 @@ Arthur Cazaux | Johannus Monday
 === Guanzate Challenger 2026 ===
 Andrea Colombo | Benjamin Pietri
 Cem Ilkel | Giulio Perego
-Jelle Sels | Kai Wehnelt
 Leonardo Rossi | Matteo Sciahbasi
-Loann Massard | Imanol Lopez Morillo
 Oliver Bonding | Aidan Mchugh
 Yanaki Milev | Rocco Piatti
 
@@ -38,5 +34,4 @@ Vitor Cunha | Brandon Perez
 Oriol Roca Batalla | Gonzalo Villanueva
 
 === WTA Limoges 2026 ===
-Aneta Laboutkova | Ekaterina Kazionova
 Diana Martynov | Tina Nadine Smith

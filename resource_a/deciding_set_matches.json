@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "847e951d004f402313b426b53d10dd62b7a310f7a8d774d4c05b9c1e613ce591",
-  "match_count": 29,
+  "master_sha256": "83a5a827ff38208190e02a445246d3ea3225c77680d760fe07520c8a5d6f25c4",
+  "match_count": 24,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -15,10 +15,8 @@
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "04d6b13189a43b41d8ec7d3e949d34ad0a60e5049434fd96a6dd3774498eb6cc",
-        "08978a5758f05ddc413bf8a15002d1cee037f4596ebb3df5a155c4e9f5e227ce",
         "7010db37cf568f18f28ec2408383bc41cf025062204fa44a51bf00a09b2dc884",
         "ae1d4de471587238c9173e44259a1a83be10b9b1afab9d0f330d5085c52b47d4",
-        "c113fe97015e0e17ce471cac43a4bc34a40e5190861180c47c5ec832c4b385ae",
         "ca525ee51c5e286762d72f0bdd642f818a0c94371e909f85c9ce879cd3b26d40",
         "d75ebc936c840f3f283d8fdf5043f14466d4c256fc746e84c4652ba61505fd7c",
         "e7c6e977d074029965b2a38fc4124c57ca57ce496e2ca4954cb399d36fc94031"
@@ -35,10 +33,8 @@
       "match_ids": [
         "04a676bc379d680f7f3d28f2fa58200c96eb5587ded0162ec743b246f4489926",
         "0a9627828fca88f398d1c607385c9659f34abe291e4a2da3c3445507b105aa25",
-        "4d2e6d4682c5365a346054fae19bf1a25b4f3abd9e3329e3bf97b48752c99d94",
         "4e3693701f21099e9c4255821e24b761534636c77fd58989642f9f7f2f53d0f3",
         "6a08474e0aa0152e3d1c183c8fd07917e71f32a3f4791aad227051cdda10468c",
-        "e524641d228f9553826ca06df935bc87801bcbefad976f6cca3410cbc3f25639",
         "f089ee609d26ddbd7cd46cad7ee75d962b3d850c5903118b2625b2fd47adcc00"
       ]
     },
@@ -65,8 +61,7 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "2a27878634f7b738268e6189269155126161785c34d84f0589ebdec082938aeb",
-        "a49512a2ff68f6f222f41cb22a1b346e9b5ed4c77233659db3b2df07953cbb4d"
+        "2a27878634f7b738268e6189269155126161785c34d84f0589ebdec082938aeb"
       ]
     }
   ],
@@ -179,96 +174,6 @@
         "player_names": [
           "Bruno Malacarne",
           "Glauco Pinheiro Da Cruz"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "08978a5758f05ddc413bf8a15002d1cee037f4596ebb3df5a155c4e9f5e227ce",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Davi Oliveira Da Silva",
-      "player2": "Enrique Bogo",
-      "identity_key": [
-        "davi oliveira da silva",
-        "enrique bogo"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Davi Oliveira Da Silva",
-          "Enrique Bogo"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "c113fe97015e0e17ce471cac43a4bc34a40e5190861180c47c5ec832c4b385ae",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Eric Martins",
-      "player2": "Tsz Fu Wong",
-      "identity_key": [
-        "eric martins",
-        "tsz fu wong"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Eric Martins",
-          "Tsz Fu Wong"
         ],
         "require_unique_match": true
       },
@@ -612,51 +517,6 @@
       }
     },
     {
-      "match_id": "4d2e6d4682c5365a346054fae19bf1a25b4f3abd9e3329e3bf97b48752c99d94",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Jelle Sels",
-      "player2": "Kai Wehnelt",
-      "identity_key": [
-        "jelle sels",
-        "kai wehnelt"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Jelle Sels",
-          "Kai Wehnelt"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "04a676bc379d680f7f3d28f2fa58200c96eb5587ded0162ec743b246f4489926",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
@@ -674,51 +534,6 @@
         "player_names": [
           "Leonardo Rossi",
           "Matteo Sciahbasi"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "e524641d228f9553826ca06df935bc87801bcbefad976f6cca3410cbc3f25639",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Loann Massard",
-      "player2": "Imanol Lopez Morillo",
-      "identity_key": [
-        "imanol lopez morillo",
-        "loann massard"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Loann Massard",
-          "Imanol Lopez Morillo"
         ],
         "require_unique_match": true
       },
@@ -1259,51 +1074,6 @@
         "player_names": [
           "Oriol Roca Batalla",
           "Gonzalo Villanueva"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "a49512a2ff68f6f222f41cb22a1b346e9b5ed4c77233659db3b2df07953cbb4d",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Aneta Laboutkova",
-      "player2": "Ekaterina Kazionova",
-      "identity_key": [
-        "aneta laboutkova",
-        "ekaterina kazionova"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Aneta Laboutkova",
-          "Ekaterina Kazionova"
         ],
         "require_unique_match": true
       },
