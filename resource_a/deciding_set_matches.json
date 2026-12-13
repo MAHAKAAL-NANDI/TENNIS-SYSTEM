@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "abc591753edee77af9d4b7d4cf865786cd8a116221c7327541bd322d9250dcad",
-  "match_count": 39,
+  "master_sha256": "e205fd52479f241ecba49a7ebc4982e9d4b442b53a21ba57b909bfdc2b3c1dd1",
+  "match_count": 34,
   "tournament_groups": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -35,11 +35,9 @@
       "match_ids": [
         "04a676bc379d680f7f3d28f2fa58200c96eb5587ded0162ec743b246f4489926",
         "0a9627828fca88f398d1c607385c9659f34abe291e4a2da3c3445507b105aa25",
-        "3df1cc13600857b006ac6f36d7b749bd453bf968632f003822316a834aa5d86c",
         "4d2e6d4682c5365a346054fae19bf1a25b4f3abd9e3329e3bf97b48752c99d94",
         "4e3693701f21099e9c4255821e24b761534636c77fd58989642f9f7f2f53d0f3",
         "6a08474e0aa0152e3d1c183c8fd07917e71f32a3f4791aad227051cdda10468c",
-        "706f84f967c11be5adc7cc0bb5999f4609440c04f7133f2c429be33dd0610413",
         "c322ec05fb7f096c73cf8ff2841e56588f0b043b8bf4db2b5c4ecd4a4068f801",
         "cff4401e6185da07919b2eb3792ea95102303e19fc1b485a23b7c134b97695ed",
         "e524641d228f9553826ca06df935bc87801bcbefad976f6cca3410cbc3f25639",
@@ -69,7 +67,6 @@
     {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
-        "4b3c8d77642d59924eec7e33b92bba57852d86ea0894dfcb12a0c59e646b332b",
         "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c"
       ]
     },
@@ -80,18 +77,11 @@
       ]
     },
     {
-      "tournament_name": "Trnava Challenger 2026",
-      "match_ids": [
-        "5f19b3ae2217a2bc366942fbe09bfbb0f9e95681f0cba2110890c702344f1a23"
-      ]
-    },
-    {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
         "05d96264f3766e796b31a894dab3c48e9636295c57da75869dbcda547b14e5de",
         "2a27878634f7b738268e6189269155126161785c34d84f0589ebdec082938aeb",
-        "a49512a2ff68f6f222f41cb22a1b346e9b5ed4c77233659db3b2df07953cbb4d",
-        "e05ed54dbb63ed4b5a11f268f83c788fa870f4d13e90e2e30c2b37475b80d0aa"
+        "a49512a2ff68f6f222f41cb22a1b346e9b5ed4c77233659db3b2df07953cbb4d"
       ]
     }
   ],
@@ -637,51 +627,6 @@
       }
     },
     {
-      "match_id": "3df1cc13600857b006ac6f36d7b749bd453bf968632f003822316a834aa5d86c",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Federico Iannaccone",
-      "player2": "Lorenzo Rottoli",
-      "identity_key": [
-        "federico iannaccone",
-        "lorenzo rottoli"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Federico Iannaccone",
-          "Lorenzo Rottoli"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "4d2e6d4682c5365a346054fae19bf1a25b4f3abd9e3329e3bf97b48752c99d94",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
@@ -924,51 +869,6 @@
         "player_names": [
           "Theo Papamalamis",
           "Arthur Bouquier"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "706f84f967c11be5adc7cc0bb5999f4609440c04f7133f2c429be33dd0610413",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "William Mirarchi",
-      "player2": "Alec Deckers",
-      "identity_key": [
-        "alec deckers",
-        "william mirarchi"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "William Mirarchi",
-          "Alec Deckers"
         ],
         "require_unique_match": true
       },
@@ -1492,51 +1392,6 @@
       }
     },
     {
-      "match_id": "4b3c8d77642d59924eec7e33b92bba57852d86ea0894dfcb12a0c59e646b332b",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "M Rifqi Fitriadi",
-      "player2": "Veerawit Kamput",
-      "identity_key": [
-        "m rifqi fitriadi",
-        "veerawit kamput"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "M Rifqi Fitriadi",
-          "Veerawit Kamput"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "b6d301e6711b1608662a553ca730e7106f85986755a8c78eb77c41c0b59ac99c",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
@@ -1599,96 +1454,6 @@
         "player_names": [
           "Oriol Roca Batalla",
           "Gonzalo Villanueva"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "5f19b3ae2217a2bc366942fbe09bfbb0f9e95681f0cba2110890c702344f1a23",
-      "tournament_name": "Trnava Challenger 2026",
-      "tournament_group": "Trnava Challenger 2026",
-      "tournament_key": "trnava challenger",
-      "player1": "Milos Karol",
-      "player2": "Lui Maxted",
-      "identity_key": [
-        "lui maxted",
-        "milos karol"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Trnava Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Milos Karol",
-          "Lui Maxted"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "e05ed54dbb63ed4b5a11f268f83c788fa870f4d13e90e2e30c2b37475b80d0aa",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Aneta Kucmova",
-      "player2": "Min Liu",
-      "identity_key": [
-        "aneta kucmova",
-        "min liu"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Aneta Kucmova",
-          "Min Liu"
         ],
         "require_unique_match": true
       },
