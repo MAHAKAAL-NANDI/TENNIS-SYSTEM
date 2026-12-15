@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "0724d21be7cc34d2a2d547d3cb5e9d5e33f077f749ab675abd348951c4c3aa6f",
-  "match_count": 34,
+  "master_sha256": "96542c02c6cb3204c6c4089bce3ff3d55dd3d77c1af86b1a9afc7d467c4864a5",
+  "match_count": 33,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -36,12 +36,11 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
-        "0e1ee41fb3ae766c4ee0ee6b8568bac4ec735b0b465c8540fef3675b046cfc77",
         "1155f26cc47f20d7ed14caab7562da6130ac80559ef1fb451b1638ccbc4ab09c",
-        "231cd0ed0a20e2c6dadf9ef27bab8e39a1fb69d624d8c8b0741338db4e46b53a",
         "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98",
-        "bc0350af831270984a4aad4695f776a406b1214fe456a70e31d947a99be8caf0",
-        "cdfc853daffe42fd56ca18da4b3f42d0c61d92525b13e6a077bf0f3b3b9a2807"
+        "4eb656d6fc0bd98e8ccfa60180e86a9a8fd19b119643ab014e22cc40ff9dcfc6",
+        "bb3d8c227375e0ee9ca842041ec5945dd376fac2c2f3261bb9cce936cba19b5f",
+        "bc0350af831270984a4aad4695f776a406b1214fe456a70e31d947a99be8caf0"
       ]
     },
     {
@@ -57,11 +56,11 @@
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
         "00a72d1b92bfaf199bd2a4f7a40ab417dd98f733d2a3746a441046a47c0065a3",
+        "14c254e22105ed9060d8d2ffd7b55b6d95bf763826da1fdac76a134faec53800",
         "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be",
         "96d95abc74cb6eeff53d3369782477d19903b9a9e8157c08a309b4925599fde4",
         "9c3ae871622cdec159839f190e03f83ade0258bfcaa7a83e68c2d2ff49278fae",
-        "bf03320a3ca089eb5ac7a1dcb448ddcb5a786fb40bfb7514921d79c76dcb8bc4",
-        "f2339c1620ee868a2c6d592774667f5ab59d20a62422248d26996325bc449e7e"
+        "bf03320a3ca089eb5ac7a1dcb448ddcb5a786fb40bfb7514921d79c76dcb8bc4"
       ]
     }
   ],
@@ -625,23 +624,23 @@
       }
     },
     {
-      "match_id": "0e1ee41fb3ae766c4ee0ee6b8568bac4ec735b0b465c8540fef3675b046cfc77",
+      "match_id": "bb3d8c227375e0ee9ca842041ec5945dd376fac2c2f3261bb9cce936cba19b5f",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Brandon Perez",
-      "competitor_b": "Manuel Mouilleron Salvo",
+      "competitor_a": "Andrey Chepelev",
+      "competitor_b": "Bruno Fernandez",
       "identity_key": [
-        "brandon perez",
-        "manuel mouilleron salvo"
+        "andrey chepelev",
+        "bruno fernandez"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Brandon Perez",
-          "Manuel Mouilleron Salvo"
+          "Andrey Chepelev",
+          "Bruno Fernandez"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -656,23 +655,23 @@
       }
     },
     {
-      "match_id": "cdfc853daffe42fd56ca18da4b3f42d0c61d92525b13e6a077bf0f3b3b9a2807",
+      "match_id": "4eb656d6fc0bd98e8ccfa60180e86a9a8fd19b119643ab014e22cc40ff9dcfc6",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Juan Sebastian Osorio",
-      "competitor_b": "Boris Arias",
+      "competitor_a": "Juan Pablo Ficovich",
+      "competitor_b": "Lorenzo Claverie",
       "identity_key": [
-        "boris arias",
-        "juan sebastian osorio"
+        "juan pablo ficovich",
+        "lorenzo claverie"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Juan Sebastian Osorio",
-          "Boris Arias"
+          "Juan Pablo Ficovich",
+          "Lorenzo Claverie"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -704,37 +703,6 @@
         "competitor_names": [
           "Lucas Andrade Da Silva",
           "Luciano Emanuel Ambrogi"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "231cd0ed0a20e2c6dadf9ef27bab8e39a1fb69d624d8c8b0741338db4e46b53a",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Matteo Covato",
-      "competitor_b": "Sergio Luis Hernandez R",
-      "identity_key": [
-        "matteo covato",
-        "sergio luis hernandez r"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Matteo Covato",
-          "Sergio Luis Hernandez R"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -966,15 +934,15 @@
       }
     },
     {
-      "match_id": "f2339c1620ee868a2c6d592774667f5ab59d20a62422248d26996325bc449e7e",
+      "match_id": "14c254e22105ed9060d8d2ffd7b55b6d95bf763826da1fdac76a134faec53800",
       "tournament_name": "WTA Limoges 2026",
       "tournament_group": "WTA Limoges 2026",
       "tournament_key": "wta limoges 2026",
       "competitor_a": "Greet Minnen",
-      "competitor_b": "Gina Feistel",
+      "competitor_b": "Maria Timofeeva",
       "identity_key": [
-        "gina feistel",
-        "greet minnen"
+        "greet minnen",
+        "maria timofeeva"
       ],
       "provider": "skyfair247",
       "lookup": {
@@ -982,7 +950,7 @@
         "require_tournament_match_when_provided": true,
         "competitor_names": [
           "Greet Minnen",
-          "Gina Feistel"
+          "Maria Timofeeva"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
