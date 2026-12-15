@@ -2,13 +2,12 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "27856178209eb93e0ebfbc49074ea8455dfb9901467046cb87b53b8ea2e592d7",
-  "match_count": 40,
+  "master_sha256": "0724d21be7cc34d2a2d547d3cb5e9d5e33f077f749ab675abd348951c4c3aa6f",
+  "match_count": 34,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
-        "00f39abda4bcfe44d18628bdea9558b7744595750ed3bd4c1ae406ae32b4d1a9",
         "084776af9b1f602c32de7849b3f520f64ef3ea56b524a83d25856310b685e1e1",
         "18af98f2d4708931c8180d4716b4e5a7c2678ec3802da30bdb50e7a36c19cc2f",
         "1e08719629259a6eab489bf14b11ef68aec75fd00ac503dff486e5c9930f8ff3",
@@ -41,12 +40,8 @@
         "1155f26cc47f20d7ed14caab7562da6130ac80559ef1fb451b1638ccbc4ab09c",
         "231cd0ed0a20e2c6dadf9ef27bab8e39a1fb69d624d8c8b0741338db4e46b53a",
         "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98",
-        "4eb656d6fc0bd98e8ccfa60180e86a9a8fd19b119643ab014e22cc40ff9dcfc6",
-        "6d79fae824feb12d2c688de58bad90f7adbcb8f3172c850ed5890717af072c1c",
-        "bb3d8c227375e0ee9ca842041ec5945dd376fac2c2f3261bb9cce936cba19b5f",
         "bc0350af831270984a4aad4695f776a406b1214fe456a70e31d947a99be8caf0",
-        "cdfc853daffe42fd56ca18da4b3f42d0c61d92525b13e6a077bf0f3b3b9a2807",
-        "efd1ba8571034173ef88bd0c57dc6c75c040844eb30a4407a549aace4aa11400"
+        "cdfc853daffe42fd56ca18da4b3f42d0c61d92525b13e6a077bf0f3b3b9a2807"
       ]
     },
     {
@@ -62,7 +57,6 @@
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
         "00a72d1b92bfaf199bd2a4f7a40ab417dd98f733d2a3746a441046a47c0065a3",
-        "33696a7959423c373846a649ada8091aaefaa504d21556fca123577579ca81d0",
         "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be",
         "96d95abc74cb6eeff53d3369782477d19903b9a9e8157c08a309b4925599fde4",
         "9c3ae871622cdec159839f190e03f83ade0258bfcaa7a83e68c2d2ff49278fae",
@@ -276,37 +270,6 @@
         "competitor_names": [
           "Oriol Roca Batalla",
           "Nicolas Oliveira"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "00f39abda4bcfe44d18628bdea9558b7744595750ed3bd4c1ae406ae32b4d1a9",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Pedro Boscardin Dias",
-      "competitor_b": "Rafael Tosetto",
-      "identity_key": [
-        "pedro boscardin dias",
-        "rafael tosetto"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Pedro Boscardin Dias",
-          "Rafael Tosetto"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -662,37 +625,6 @@
       }
     },
     {
-      "match_id": "bb3d8c227375e0ee9ca842041ec5945dd376fac2c2f3261bb9cce936cba19b5f",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Andrey Chepelev",
-      "competitor_b": "Bruno Fernandez",
-      "identity_key": [
-        "andrey chepelev",
-        "bruno fernandez"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Andrey Chepelev",
-          "Bruno Fernandez"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "0e1ee41fb3ae766c4ee0ee6b8568bac4ec735b0b465c8540fef3675b046cfc77",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
@@ -710,37 +642,6 @@
         "competitor_names": [
           "Brandon Perez",
           "Manuel Mouilleron Salvo"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "4eb656d6fc0bd98e8ccfa60180e86a9a8fd19b119643ab014e22cc40ff9dcfc6",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Juan Pablo Ficovich",
-      "competitor_b": "Lorenzo Claverie",
-      "identity_key": [
-        "juan pablo ficovich",
-        "lorenzo claverie"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Juan Pablo Ficovich",
-          "Lorenzo Claverie"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -879,37 +780,6 @@
       }
     },
     {
-      "match_id": "efd1ba8571034173ef88bd0c57dc6c75c040844eb30a4407a549aace4aa11400",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Radu David Turcanu",
-      "competitor_b": "Alan Magadan",
-      "identity_key": [
-        "alan magadan",
-        "radu david turcanu"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Radu David Turcanu",
-          "Alan Magadan"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
       "match_id": "1155f26cc47f20d7ed14caab7562da6130ac80559ef1fb451b1638ccbc4ab09c",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
@@ -927,37 +797,6 @@
         "competitor_names": [
           "Santiago Lora",
           "Adhithya Ganesan"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "6d79fae824feb12d2c688de58bad90f7adbcb8f3172c850ed5890717af072c1c",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Valerio Aboian",
-      "competitor_b": "Ryan Dickerson",
-      "identity_key": [
-        "ryan dickerson",
-        "valerio aboian"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Valerio Aboian",
-          "Ryan Dickerson"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -1113,37 +952,6 @@
         "competitor_names": [
           "Amandine Monnot",
           "Jessika Ponchet"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "33696a7959423c373846a649ada8091aaefaa504d21556fca123577579ca81d0",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Anna-Lena Friedsam",
-      "competitor_b": "Tamara Korpatsch",
-      "identity_key": [
-        "anna lena friedsam",
-        "tamara korpatsch"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Anna-Lena Friedsam",
-          "Tamara Korpatsch"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
