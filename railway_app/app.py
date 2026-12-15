@@ -139,8 +139,7 @@ def format_message(record):
     lines.extend(["", f"Tournament: {record.get('tournament', 'not supplied')}"])
     if record.get("finished"):
         lines.append("Match status: FINISHED — final known volume retained")
-    return "
-".join(lines)
+    return "\\n".join(lines)
 
 
 def _valid_amount(value, field):
