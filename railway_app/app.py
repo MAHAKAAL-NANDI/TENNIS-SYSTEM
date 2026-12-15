@@ -159,14 +159,15 @@ def apply_volume(record, payload):
         raise ValueError("Player 2 name does not exactly match the Skyfair event.")
     if str(payload.get("currency", "")).upper() != "GBP":
         raise ValueError("Only provider-confirmed GBP volume is accepted.")
-    p1_back = _valid_amount(payload.get("player1_back"), "player1_back")
-    p1_lay = _valid_amount(payload.get("player1_lay"), "player1_lay")
-    p2_back = _valid_amount(payload.get("player2_back"), "player2_back")
-    p2_lay = _valid_amount(payload.get("player2_lay"), "player2_lay")
+    # SportBex matched amounts are accepted as-is. Never derive player
+    # volumes by combining BACK/LAY figures or calculate a substitute total.
+    player1_total = _valid_amount(payload.get("player1_total"), "player1_total")
+    player2_total = _valid_amount(payload.get("player2_total"), "player2_total")
+    total = _valid_amount(payload.get("total"), "total")
     record["volume"] = {
-        "player1_total": round(p1_back + p2_lay, 2),
-        "player2_total": round(p2_back + p1_lay, 2),
-        "total": round(p1_back + p2_lay + p2_back + p1_lay, 2),
+        "player1_total": round(player1_total, 2),
+        "player2_total": round(player2_total, 2),
+        "total": round(total, 2),
         "updated_at_ist": now_ist(),
         "currency": "GBP",
     }
