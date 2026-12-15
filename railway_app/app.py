@@ -84,6 +84,20 @@ def scan_once(alerted):
 
 def main():
     alerted = load_state()
+    # One-time delivery check, guarded by persistent volume state.
+    if os.environ.get("MAHAKAAL_DEMO_TEST", "").strip() == "1":
+        demo_marker = STATE_PATH.parent / "telegram_demo_test_sent"
+        if not demo_marker.exists():
+            message_id = send_telegram(
+                "🧪 MAHAKAAL TELEGRAM DEMO TEST\n"
+                "Telegram delivery check: SUCCESS\n"
+                "Source monitor: Skyfair247\n"
+                "This is a test message, not a live-match alert."
+            )
+            demo_marker.write_text(str(message_id or "accepted"), encoding="utf-8")
+            print("TELEGRAM_DEMO_TEST_ACCEPTED", "message_id", message_id, flush=True)
+        else:
+            print("TELEGRAM_DEMO_TEST_ALREADY_SENT", flush=True)
     print("MAHAKAAL_TENNIS_STARTED", "source=Skyfair247", "poll_seconds", POLL_SECONDS, flush=True)
     while True:
         try:
