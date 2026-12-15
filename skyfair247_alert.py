@@ -8,7 +8,7 @@ from match_identity import pair_key, pairs_compatible, pairs_exact, same_tournam
 from skyfair247_source import (SkyfairFetchError, fetch_live_board, is_deciding_set_started, is_best_of_five_tournament)
 from odds_api_tennis_volume import OddsApiTennisVolumeMonitor, format_volume_snapshot
 
-STATE_PATH = Path("resource_a/alerted_events.json")
+STATE_PATH = Path(os.environ.get("STATE_PATH", "resource_a/alerted_events.json"))
 RUN_STARTED_MONOTONIC = None
 
 
