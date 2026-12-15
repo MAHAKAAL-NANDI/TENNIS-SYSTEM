@@ -24,36 +24,37 @@ Alert identity is derived from the tournament and both player names. The event i
 
 ## Continuous monitoring and limitations
 
-Resource A runs a chained GitHub Actions monitoring cycle. Each cycle polls the feed repeatedly for 220 seconds at a 5-second interval, then queues the next cycle. A five-minute scheduled workflow is the recovery watchdog if a chained run fails or is delayed.
+Production Resource A runs as a continuous Railway service from this repository's root Dockerfile. It polls the Skyfair247 all-events feed every 5 seconds, runs for 24 hours per process, and is restarted automatically by Railway's ALWAYS restart policy. Its alert state is persisted on the Railway volume at /data/alerted_events.json. The GitHub Actions alert workflow is disabled to prevent duplicate Telegram alerts; the separate regression and maintenance workflows remain available.
 
-This is continuous best-effort monitoring, not a guaranteed always-on service. GitHub Actions queue/startup delays, workflow dispatch delays, upstream feed update latency, outages, and Telegram delivery can create gaps. It cannot guarantee an exact ten-second or one-minute alert SLA.
+This is continuous best-effort monitoring, not a guaranteed always-on service. Railway restarts, upstream feed update latency, provider outages, and Telegram delivery can create gaps. It cannot guarantee an exact alert SLA.
 
 The adapter currently uses the Skyfair247 all-events endpoint. Monitoring every valid row returned by this endpoint does not independently prove that the endpoint contains every competition or every match shown anywhere on the Skyfair247 website. Provider coverage must be validated against the website separately.
 
 ## State and diagnostics
 
-- `resource_a/alerted_events.json` stores persistent per-match alert deduplication state on the `runtime-state` branch.
+- Railway stores `/data/alerted_events.json` on the persistent service volume for per-match alert deduplication.
 - `logs/watchlist_diag.jsonl` records the full-feed scan count and the deciding-set decision for each returned match.
 - Workflow artifacts retain the diagnostic log for 14 days.
 - Resource A no longer depends on the Resource B watchlist refresh or cleanup workflow.
 
-## Required GitHub Actions secrets
+## Required Railway service variables
 
 - `TELEGRAM_BOT_TOKEN`
 - `TELEGRAM_CHAT_ID`
+- `ODDS_API_KEY` (optional until the paid Odds-API.net entitlement is activated)
 
-Keep both values only in GitHub Actions repository secrets. Never commit them to source files or logs.
+Keep credentials only in Railway variables. Never commit them to source files or logs.
 
 ## Health checks
 
-A successful workflow run should show:
+Railway runtime logs should show:
 
 - `RESOURCE_A_MONITORING_MODE FULL_SKYFAIR247_FEED`
-- `RESOURCE_A_LIVE_FEED_MATCHES` with the count from that poll
+- `RESOURCE_A_LIVE_FEED_MATCHES` with the count from each poll
 - `FULL_FEED_SCAN` diagnostic records
 - `TELEGRAM_SENT_DECIDING_SET` only when a qualifying match is accepted by Telegram
 
-A successful workflow run proves only that the code ran. It does not prove that the upstream feed is complete, that a match was eligible, or that an iPhone displayed a notification. Check Telegram receipt on the device when an alert is sent.
+A successful deployment proves only that the code started. It does not prove that the upstream feed is complete, that a match was eligible, or that an iPhone displayed a notification. Check Telegram receipt on the device when an alert is sent.
 
 ## Three-hour deep-audit recovery loop
 
