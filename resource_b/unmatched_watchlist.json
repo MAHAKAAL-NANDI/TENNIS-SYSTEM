@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-15T17:01:29.048137+00:00",
+  "updated_at_utc": "2026-12-15T18:18:23.226328+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -227,6 +227,19 @@
     {
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
+      "player1": "Daniel Dutra da Silva",
+      "player2": "Santiago Rodriguez Tave",
+      "identity_key": [
+        "daniel dutra da silva",
+        "santiago rodriguez tave"
+      ],
+      "first_quarantined_utc": "2026-12-15T18:18:23.226328+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T18:18:23.226328+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
       "player1": "Davi Oliveira Da Silva",
       "player2": "Enrique Bogo",
       "identity_key": [
@@ -261,6 +274,19 @@
       ],
       "first_quarantined_utc": "2026-12-15T17:01:29.048137+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-15T17:01:29.048137+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Joao Goncalves",
+      "player2": "Santiago De La Fuente",
+      "identity_key": [
+        "joao goncalves",
+        "santiago de la fuente"
+      ],
+      "first_quarantined_utc": "2026-12-15T18:18:23.226328+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T18:18:23.226328+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -326,6 +352,19 @@
       ],
       "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Vladyslav Orlov",
+      "player2": "Fermin Tenti",
+      "identity_key": [
+        "fermin tenti",
+        "vladyslav orlov"
+      ],
+      "first_quarantined_utc": "2026-12-15T18:18:23.226328+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T18:18:23.226328+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -1202,6 +1241,19 @@
     {
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_key": "guanzate challenger 2026",
+      "player1": "Alec Deckers",
+      "player2": "Remy Bertola",
+      "identity_key": [
+        "alec deckers",
+        "remy bertola"
+      ],
+      "first_quarantined_utc": "2026-12-15T18:18:23.226328+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T18:18:23.226328+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
       "player1": "Andrea Colombo",
       "player2": "Benjamin Pietri",
       "identity_key": [
@@ -1236,6 +1288,19 @@
       ],
       "first_quarantined_utc": "2026-12-13T11:53:47.321797+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-13T11:53:47.321797+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Hugo Grenier",
+      "player2": "Federico Iannaccone",
+      "identity_key": [
+        "federico iannaccone",
+        "hugo grenier"
+      ],
+      "first_quarantined_utc": "2026-12-15T18:18:23.226328+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T18:18:23.226328+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -1301,6 +1366,19 @@
       ],
       "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Oliver Bonding",
+      "player2": "Kai Wehnelt",
+      "identity_key": [
+        "kai wehnelt",
+        "oliver bonding"
+      ],
+      "first_quarantined_utc": "2026-12-15T18:18:23.226328+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T18:18:23.226328+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -1717,6 +1795,19 @@
       ],
       "first_quarantined_utc": "2026-12-15T17:01:29.048137+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-15T17:01:29.048137+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Federico Zeballos",
+      "player2": "Lucas Andrade Da Silva",
+      "identity_key": [
+        "federico zeballos",
+        "lucas andrade da silva"
+      ],
+      "first_quarantined_utc": "2026-12-15T18:18:23.226328+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T18:18:23.226328+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
