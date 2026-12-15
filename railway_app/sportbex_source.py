@@ -80,14 +80,18 @@ def fetch_live_volumes(skyfair_matches):
     player matching and no BACK/LAY arithmetic are used.
     """
     wanted = {}
+    wanted_by_id = {}
     for match in skyfair_matches:
         if match.status not in {"live", "deciding_set"}:
             continue
         pair = _match_pair(match)
         if pair:
             wanted.setdefault(pair, []).append(match)
+        event_id = str(match.source_event_id or "").strip()
+        if event_id:
+            wanted_by_id.setdefault(event_id, []).append(match)
 
-    if not wanted:
+    if not wanted and not wanted_by_id:
         return {}
 
     competitions = _items(_request(f"/betfair/competition-list/{SPORT_ID}"))
@@ -108,7 +112,10 @@ def fetch_live_volumes(skyfair_matches):
                 continue
             event_id = str(event.get("id") or "").strip()
             pair = _event_pair(event.get("name"))
-            if not event_id or not pair or pair not in wanted or event_id in seen_events:
+            id_targets = wanted_by_id.get(event_id, [])
+            pair_targets = wanted.get(pair, []) if pair else []
+            target_matches = id_targets or pair_targets
+            if not event_id or not target_matches or event_id in seen_events:
                 continue
             seen_events.add(event_id)
 
@@ -128,8 +135,32 @@ def fetch_live_volumes(skyfair_matches):
                 for runner in runners:
                     if isinstance(runner, dict):
                         runner_by_name[_norm(runner.get("runnerName"))] = runner
-                expected_names = pair
-                if set(runner_by_name) != set(expected_names):
+                # Prefer exact full-name matches. If both providers expose the
+                # same immutable event ID, allow an exact unique surname match
+                # for abbreviated display names (e.g. "Hiroki Moriya" / "Moriya").
+                # Never use edit distance, initials, or ambiguous surname matches.
+                runner_by_player = {}
+                mapping_ok = True
+                for target in target_matches:
+                    for player_name in (target.player1, target.player2):
+                        normalized = _norm(player_name)
+                        runner = runner_by_name.get(normalized)
+                        if runner is None and id_targets:
+                            surname = normalized.split()[-1] if normalized else ""
+                            candidates = [r for r in runners if isinstance(r, dict)
+                                          and _norm(r.get("runnerName")).split()[-1:] == [surname]
+                                          and surname]
+                            if len(candidates) == 1:
+                                runner = candidates[0]
+                        if runner is None:
+                            mapping_ok = False
+                            break
+                        runner_by_player[normalized] = runner
+                    if not mapping_ok:
+                        break
+                if not mapping_ok:
+                    continue
+                if len({str(r.get("selectionId")) for r in runner_by_player.values()}) < 2:
                     continue
 
                 odds_payload = _request(
@@ -146,7 +177,7 @@ def fetch_live_volumes(skyfair_matches):
                         matched_by_selection[str(runner.get("selectionId"))] = runner.get("totalMatched")
                 direct = {}
                 valid = True
-                for normalized_name, market_runner in runner_by_name.items():
+                for normalized_name, market_runner in runner_by_player.items():
                     selection_id = str(market_runner.get("selectionId"))
                     amount = matched_by_selection.get(selection_id)
                     if amount is None:
@@ -170,7 +201,7 @@ def fetch_live_volumes(skyfair_matches):
                 if not valid or total_value is None or total_value < 0:
                     continue
 
-                for skyfair_match in wanted[pair]:
+                for skyfair_match in target_matches:
                     p1 = _norm(skyfair_match.player1)
                     p2 = _norm(skyfair_match.player2)
                     results[skyfair_match.source_event_id] = {
