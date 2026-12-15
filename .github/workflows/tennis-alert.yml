@@ -23,7 +23,9 @@ concurrency:
   group: skyfair247-resource-a-alerts
   cancel-in-progress: false
 jobs:
+  # Disabled: Railway is the sole production monitor; keep this workflow file for controlled rollback only.
   monitor:
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
