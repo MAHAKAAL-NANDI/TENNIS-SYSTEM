@@ -1,15 +1,11 @@
 === Blumenau Challenger 2026 ===
-Bruno Malacarne | Eduardo Ribeiro
 Gonzalo Villanueva | Nicolas Zanellato
 Henrique Ortenblad Nogu | Francisco Fontes D Amor
 Joao Vitor Goncalves Ce | Santiago De La Fuente
-Lorenzo Joaquin Rodrigu | Alvaro Guillen Meza
 Mateus Goncalves Dos Sa | Pedro Henrique Chabalgo
 Oriol Roca Batalla | Nicolas Oliveira
-Santiago Rodriguez Tave | Federico Aguilar Cardoz
 Thiago Cigarran | Tsz Fu Wong
 Tomas Martinez | Franco Ribero
-Vladyslav Orlov | Nicolas Kicker
 
 === Guanzate Challenger 2026 ===
 Benjamin Willwerth | Buvaysar Gadamauri
@@ -25,7 +21,6 @@ Andrey Chepelev | Bruno Fernandez
 Juan Pablo Ficovich | Lorenzo Claverie
 Lucas Andrade Da Silva | Luciano Emanuel Ambrogi
 Preston Brown | Luis Carlos Alvarez Val
-Santiago Lora | Adhithya Ganesan
 
 === Nonthaburi Challenger 2026 ===
 James Kent Trotter | Yaroslav Demin
