@@ -1,112 +1,328 @@
-"""Mahakaal Tennis: continuous Skyfair247 deciding-set Telegram monitor."""
+"""Mahakaal Tennis: Skyfair247 monitor + authenticated volume bridge."""
 from __future__ import annotations
-import json, os, time, urllib.request, urllib.error
+
+import hmac
+import json
+import os
+import threading
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from skyfair247_source import fetch_live_board, is_deciding_set_started, SkyfairFetchError
+from zoneinfo import ZoneInfo
+
+from skyfair247_source import (
+    fetch_live_board,
+    is_deciding_set_started,
+    SkyfairFetchError,
+)
 
 STATE_PATH = Path(os.environ.get("STATE_PATH", "/data/alerted_events.json"))
 POLL_SECONDS = max(2, int(os.environ.get("POLL_INTERVAL_SECONDS", "5")))
+IST = ZoneInfo("Asia/Kolkata")
+PORT = int(os.environ.get("PORT", "8080"))
+
+
+def now_ist():
+    return datetime.now(IST).isoformat(timespec="seconds")
+
 
 def load_state():
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
     if not STATE_PATH.exists():
-        return set()
+        return {
+            "schema_version": 2,
+            "alerted_event_ids": [],
+            "events": {},
+            "pending_volumes": {},
+        }
     data = json.loads(STATE_PATH.read_text(encoding="utf-8"))
+    if isinstance(data, list):
+        data = {"alerted_event_ids": data}
+    if not isinstance(data, dict):
+        raise RuntimeError("Persistent state is malformed; refusing to continue.")
     ids = data.get("alerted_event_ids", [])
     if not isinstance(ids, list) or not all(isinstance(x, str) for x in ids):
-        raise RuntimeError("Persistent alert state is malformed; refusing to send duplicate-risk alerts.")
-    return set(ids)
+        raise RuntimeError("Persistent alert IDs are malformed; refusing duplicate-risk alerts.")
+    events = data.get("events", {})
+    pending = data.get("pending_volumes", {})
+    if not isinstance(events, dict) or not isinstance(pending, dict):
+        raise RuntimeError("Persistent volume state is malformed.")
+    data["schema_version"] = 2
+    data["alerted_event_ids"] = ids
+    data["events"] = events
+    data["pending_volumes"] = pending
+    return data
 
-def save_state(ids):
+
+def save_state(state):
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
     temp = STATE_PATH.with_suffix(".tmp")
-    temp.write_text(json.dumps({"schema_version": 1, "alerted_event_ids": sorted(ids)}, indent=2) + "\n", encoding="utf-8")
+    temp.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     os.replace(temp, STATE_PATH)
 
-def send_telegram(message):
+
+def telegram_call(method, payload):
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    if not token or not chat_id:
-        raise RuntimeError("Railway variables TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are required.")
-    url = f"https://api.telegram.org/bot{token}/sendMessage"
-    body = json.dumps({"chat_id": chat_id, "text": message, "disable_web_page_preview": True}).encode()
-    for attempt in range(4):
-        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
-        try:
-            with urllib.request.urlopen(req, timeout=20) as response:
-                result = json.load(response)
-            if not result.get("ok"):
-                raise RuntimeError("Telegram rejected sendMessage: " + str(result.get("description", "unknown error")))
-            return result.get("result", {}).get("message_id")
-        except urllib.error.HTTPError as exc:
-            if exc.code == 429 and attempt < 3:
-                try:
-                    payload = json.loads(exc.read().decode())
-                    delay = int((payload.get("parameters") or {}).get("retry_after", 2))
-                except Exception:
-                    delay = 2
-                time.sleep(min(max(delay, 1), 30))
-                continue
-            raise
-    raise RuntimeError("Telegram rate-limit retries exhausted.")
-
-def format_alert(match):
-    score = match.raw_score or "not supplied"
-    return (
-        "🎾 MAHAKAAL — DECIDING SET STARTED\n"
-        f"{match.player1} vs {match.player2}\n"
-        "Sets: 1–1\n"
-        f"Third-set score: {score}\n"
-        f"Tournament: {match.tournament_name}\n"
-        "Source: Skyfair247"
+    if not token:
+        raise RuntimeError("Railway variable TELEGRAM_BOT_TOKEN is required.")
+    url = f"https://api.telegram.org/bot{token}/{method}"
+    body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    request = urllib.request.Request(
+        url, data=body,
+        headers={"Content-Type": "application/json"},
+        method="POST",
     )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        result = json.load(response)
+    if not result.get("ok"):
+        raise RuntimeError(f"Telegram {method} rejected request: {result.get('description', 'unknown error')}")
+    return result.get("result", {})
 
-def scan_once(alerted):
+
+def send_telegram(message):
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not chat_id:
+        raise RuntimeError("Railway variable TELEGRAM_CHAT_ID is required.")
+    result = telegram_call("sendMessage", {
+        "chat_id": chat_id,
+        "text": message,
+        "disable_web_page_preview": True,
+    })
+    return result.get("message_id")
+
+
+def edit_telegram(message_id, message):
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not chat_id:
+        raise RuntimeError("Railway variable TELEGRAM_CHAT_ID is required.")
+    return telegram_call("editMessageText", {
+        "chat_id": chat_id,
+        "message_id": int(message_id),
+        "text": message,
+        "disable_web_page_preview": True,
+    })
+
+
+def format_message(record):
+    score = record.get("score") or "not supplied"
+    lines = [
+        "🎾 DECIDING SET STARTED",
+        "Sets: 1-1",
+        f"Live score: {score}",
+        "",
+        record.get("player1", "Player 1"),
+    ]
+    volume = record.get("volume")
+    if volume:
+        lines[-1] += f"\n£{volume['player1_total']:.2f}"
+        lines.append(record.get("player2", "Player 2"))
+        lines.append(f"£{volume['player2_total']:.2f}")
+        lines.append(f"TOTAL MATCH VOLUME: £{volume['total']:.2f}")
+        lines.append(f"Last update: {volume.get('updated_at_ist', 'not supplied')}")
+    else:
+        lines.extend([
+            record.get("player2", "Player 2"),
+            "Volume: waiting for verified provider data",
+        ])
+    lines.extend([
+        "",
+        f"Tournament: {record.get('tournament', 'not supplied')}",
+    ])
+    if record.get("finished"):
+        lines.append("Match status: FINISHED — final known volume retained")
+    return "\n".join(lines)
+
+
+def _valid_amount(value, field):
+    if isinstance(value, bool):
+        raise ValueError(f"{field} must be a non-negative number.")
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        raise ValueError(f"{field} must be a non-negative number.")
+    if number < 0 or number != number or number in (float("inf"), float("-inf")):
+        raise ValueError(f"{field} must be a finite non-negative number.")
+    return number
+
+
+def _normalize_name(value):
+    return " ".join(str(value or "").split()).casefold()
+
+
+def apply_volume(record, payload):
+    if _normalize_name(payload.get("player1")) != _normalize_name(record.get("player1")):
+        raise ValueError("Player 1 name does not exactly match the Skyfair event.")
+    if _normalize_name(payload.get("player2")) != _normalize_name(record.get("player2")):
+        raise ValueError("Player 2 name does not exactly match the Skyfair event.")
+    if str(payload.get("currency", "")).upper() != "GBP":
+        raise ValueError("Only provider-confirmed GBP volume is accepted.")
+    p1_back = _valid_amount(payload.get("player1_back"), "player1_back")
+    p1_lay = _valid_amount(payload.get("player1_lay"), "player1_lay")
+    p2_back = _valid_amount(payload.get("player2_back"), "player2_back")
+    p2_lay = _valid_amount(payload.get("player2_lay"), "player2_lay")
+    record["volume"] = {
+        "player1_total": round(p1_back + p2_lay, 2),
+        "player2_total": round(p2_back + p1_lay, 2),
+        "total": round(p1_back + p2_lay + p2_back + p1_lay, 2),
+        "updated_at_ist": now_ist(),
+        "currency": "GBP",
+    }
+    if str(payload.get("status", "")).lower() == "finished":
+        record["finished"] = True
+
+
+def event_key_for_id(event_id):
+    return f"skyfair247:event:{event_id}"
+
+
+def accept_volume(payload):
+    event_id = str(payload.get("event_id") or "").strip()
+    if not event_id:
+        raise ValueError("event_id is required.")
+    key = event_key_for_id(event_id)
+    state = load_state()
+    record = state["events"].get(key)
+    if not record:
+        state["pending_volumes"][event_id] = payload
+        save_state(state)
+        return {"accepted": True, "cached_until_skyfair_event_seen": True}
+    apply_volume(record, payload)
+    save_state(state)
+    if record.get("message_id"):
+        edit_telegram(record["message_id"], format_message(record))
+        return {"accepted": True, "telegram_message_updated": True}
+    return {"accepted": True, "cached_until_alert_message_exists": True}
+
+
+def scan_once(state):
     board = fetch_live_board()
     print("SKYFAIR247_LIVE_FEED_MATCHES", len(board), flush=True)
+    alerted = set(state["alerted_event_ids"])
     for match in board:
-        if match.event_key in alerted:
+        key = match.event_key
+        record = state["events"].setdefault(key, {
+            "event_id": match.source_event_id,
+            "player1": match.player1,
+            "player2": match.player2,
+            "tournament": match.tournament_name,
+            "score": match.raw_score,
+            "message_id": None,
+            "volume": None,
+            "finished": False,
+        })
+        # Names and event identity are refreshed only from the authoritative Skyfair row.
+        record.update({
+            "event_id": match.source_event_id or record.get("event_id"),
+            "player1": match.player1,
+            "player2": match.player2,
+            "tournament": match.tournament_name,
+            "score": match.raw_score or record.get("score"),
+        })
+        if match.status == "finished":
+            record["finished"] = True
+        pending = state["pending_volumes"].get(str(match.source_event_id or ""))
+        if pending:
+            try:
+                apply_volume(record, pending)
+                state["pending_volumes"].pop(str(match.source_event_id), None)
+            except ValueError as exc:
+                print("PENDING_VOLUME_REJECTED", match.source_event_id, str(exc), flush=True)
+        if key in alerted:
+            if record.get("message_id") and (record.get("finished") or record.get("volume")):
+                try:
+                    edit_telegram(record["message_id"], format_message(record))
+                except Exception as exc:
+                    print("TELEGRAM_EDIT_RETRY_NEXT_UPDATE", key, type(exc).__name__, str(exc), flush=True)
             continue
         if not is_deciding_set_started(match):
             continue
-        message = format_alert(match)
+        message_id = send_telegram(format_message(record))
+        record["message_id"] = message_id
+        alerted.add(key)
+        state["alerted_event_ids"] = sorted(alerted)
+        save_state(state)
+        print("TELEGRAM_ALERT_ACCEPTED", key, "message_id", message_id, flush=True)
+    save_state(state)
+
+
+class Handler(BaseHTTPRequestHandler):
+    def _json(self, status, payload):
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        if self.path.rstrip("/") == "/health":
+            self._json(200, {"ok": True, "service": "mahakaal-tennis", "source": "Skyfair247"})
+        else:
+            self._json(404, {"ok": False, "error": "not_found"})
+
+    def do_POST(self):
+        if self.path.rstrip("/") != "/volume-update":
+            self._json(404, {"ok": False, "error": "not_found"})
+            return
+        expected = os.environ.get("VOLUME_PUSH_SECRET", "").strip()
+        supplied = self.headers.get("X-Mahakaal-Secret", "").strip()
+        if not expected or not supplied or not hmac.compare_digest(expected, supplied):
+            self._json(401, {"ok": False, "error": "unauthorized"})
+            return
         try:
-            message_id = send_telegram(message)
-        except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
-            # Delivery may have reached Telegram. Consume the event to avoid duplicates.
-            alerted.add(match.event_key)
-            save_state(alerted)
-            print("TELEGRAM_DELIVERY_UNKNOWN_SUPPRESSED", match.event_key, type(exc).__name__, flush=True)
-            continue
-        alerted.add(match.event_key)
-        save_state(alerted)
-        print("TELEGRAM_ALERT_ACCEPTED", match.event_key, "message_id", message_id, flush=True)
+            length = int(self.headers.get("Content-Length", "0"))
+            if length <= 0 or length > 32768:
+                raise ValueError("Request body size is invalid.")
+            payload = json.loads(self.rfile.read(length).decode("utf-8"))
+            if not isinstance(payload, dict):
+                raise ValueError("JSON body must be an object.")
+            result = accept_volume(payload)
+            self._json(200, {"ok": True, **result})
+        except ValueError as exc:
+            self._json(400, {"ok": False, "error": str(exc)})
+        except Exception as exc:
+            print("VOLUME_UPDATE_ERROR", type(exc).__name__, str(exc), flush=True)
+            self._json(502, {"ok": False, "error": "update_failed"})
+
+    def log_message(self, fmt, *args):
+        print("HTTP", self.address_string(), fmt % args, flush=True)
+
+
+def run_http_server():
+    server = ThreadingHTTPServer(("0.0.0.0", PORT), Handler)
+    print("MAHAKAAL_HTTP_READY", PORT, flush=True)
+    server.serve_forever()
+
 
 def main():
-    alerted = load_state()
-    # One-time delivery check, guarded by persistent volume state.
+    state = load_state()
     if os.environ.get("MAHAKAAL_DEMO_TEST", "").strip() == "1":
-        demo_marker = STATE_PATH.parent / "telegram_demo_test_sent"
-        if not demo_marker.exists():
+        marker = STATE_PATH.parent / "telegram_demo_test_sent"
+        if not marker.exists():
             message_id = send_telegram(
                 "🧪 MAHAKAAL TELEGRAM DEMO TEST\n"
                 "Telegram delivery check: SUCCESS\n"
                 "Source monitor: Skyfair247\n"
                 "This is a test message, not a live-match alert."
             )
-            demo_marker.write_text(str(message_id or "accepted"), encoding="utf-8")
+            marker.write_text(str(message_id or "accepted"), encoding="utf-8")
             print("TELEGRAM_DEMO_TEST_ACCEPTED", "message_id", message_id, flush=True)
         else:
             print("TELEGRAM_DEMO_TEST_ALREADY_SENT", flush=True)
+    threading.Thread(target=run_http_server, daemon=True).start()
     print("MAHAKAAL_TENNIS_STARTED", "source=Skyfair247", "poll_seconds", POLL_SECONDS, flush=True)
     while True:
         try:
-            scan_once(alerted)
+            scan_once(state)
         except SkyfairFetchError as exc:
             print("SKYFAIR247_FETCH_RETRY_NEXT_POLL", str(exc), flush=True)
         except Exception as exc:
             print("MONITOR_ERROR", type(exc).__name__, str(exc), flush=True)
         time.sleep(POLL_SECONDS)
+
 
 if __name__ == "__main__":
     main()
