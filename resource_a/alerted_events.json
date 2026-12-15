@@ -123,7 +123,7 @@
       "last_attempt_epoch": 1796744627.3407073,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36413238": {
       "message_id": 82,
@@ -133,7 +133,7 @@
       "last_attempt_epoch": 1796746946.0599444,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36413904": {
       "message_id": 83,
@@ -143,7 +143,7 @@
       "last_attempt_epoch": 1796749762.835299,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36413899": {
       "message_id": 84,
@@ -153,7 +153,7 @@
       "last_attempt_epoch": 1796749883.0829391,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36413228": {
       "message_id": 85,
@@ -163,7 +163,7 @@
       "last_attempt_epoch": 1796755406.2111344,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36405290": {
       "message_id": 86,
@@ -173,7 +173,7 @@
       "last_attempt_epoch": 1796755280.2795339,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36405998": {
       "message_id": 88,
@@ -183,7 +183,7 @@
       "last_attempt_epoch": 1796761357.23874,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36405285": {
       "message_id": 89,
@@ -193,7 +193,7 @@
       "last_attempt_epoch": 1796761814.951096,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36414971": {
       "message_id": 90,
@@ -203,7 +203,7 @@
       "last_attempt_epoch": 1796797345.4706728,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36405368": {
       "message_id": 91,
@@ -213,7 +213,7 @@
       "last_attempt_epoch": 1796819623.4968195,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36418383": {
       "message_id": 92,
@@ -223,7 +223,7 @@
       "last_attempt_epoch": 1796822167.0916433,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36416395": {
       "message_id": 93,
@@ -233,7 +233,7 @@
       "last_attempt_epoch": 1796822044.3224893,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36413281": {
       "message_id": 94,
@@ -243,7 +243,7 @@
       "last_attempt_epoch": 1796822044.3224893,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36416355": {
       "message_id": 96,
@@ -254,7 +254,7 @@
       "last_attempt_epoch": 1796830165.1540952,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36416286": {
       "message_id": 97,
@@ -265,7 +265,7 @@
       "last_attempt_epoch": 1796830146.3606422,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36411930": {
       "message_id": 98,
@@ -286,7 +286,7 @@
       "last_attempt_epoch": 1796882933.8005908,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36415205": {
       "message_id": 100,
@@ -297,7 +297,7 @@
       "last_attempt_epoch": 1796884542.2814064,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36415439": {
       "message_id": 101,
@@ -308,7 +308,7 @@
       "last_attempt_epoch": 1796894169.782213,
       "last_status": "live",
       "source_missing_since_epoch": 1796899901.004229,
-      "source_missing_observations": 41581
+      "source_missing_observations": 41617
     },
     "skyfair247:event:36417002": {
       "message_id": 102,
@@ -319,7 +319,7 @@
       "last_attempt_epoch": 1796905219.1938345,
       "last_status": "live",
       "source_missing_since_epoch": 1796905265.9470139,
-      "source_missing_observations": 40782
+      "source_missing_observations": 40818
     },
     "skyfair247:event:36419323": {
       "message_id": 103,
@@ -330,7 +330,7 @@
       "last_attempt_epoch": 1796906005.026017,
       "last_status": "live",
       "source_missing_since_epoch": 1796906068.9353745,
-      "source_missing_observations": 40670
+      "source_missing_observations": 40706
     },
     "skyfair247:event:36419175": {
       "message_id": 104,
@@ -341,7 +341,7 @@
       "last_attempt_epoch": 1796912806.0709429,
       "last_status": "live",
       "source_missing_since_epoch": 1796912876.5628948,
-      "source_missing_observations": 39708
+      "source_missing_observations": 39744
     },
     "skyfair247:event:36417254": {
       "message_id": 105,
@@ -352,7 +352,7 @@
       "last_attempt_epoch": 1796916376.6507757,
       "last_status": "live",
       "source_missing_since_epoch": 1796916509.1499395,
-      "source_missing_observations": 39203
+      "source_missing_observations": 39239
     },
     "skyfair247:event:36417558": {
       "message_id": 106,
@@ -373,7 +373,7 @@
       "last_attempt_epoch": 1796926010.2048793,
       "last_status": "live",
       "source_missing_since_epoch": 1796926068.7215595,
-      "source_missing_observations": 37850
+      "source_missing_observations": 37886
     },
     "skyfair247:event:36420567": {
       "message_id": 107,
@@ -394,7 +394,7 @@
       "last_attempt_epoch": 1796929229.7851722,
       "last_status": "live",
       "source_missing_since_epoch": 1796929251.4171255,
-      "source_missing_observations": 37416
+      "source_missing_observations": 37452
     },
     "skyfair247:event:36420818": {
       "message_id": 108,
@@ -415,7 +415,7 @@
       "last_attempt_epoch": 1796932668.2943785,
       "last_status": "live",
       "source_missing_since_epoch": 1796932790.2895854,
-      "source_missing_observations": 36944
+      "source_missing_observations": 36980
     },
     "skyfair247:event:36419831": {
       "message_id": 109,
@@ -426,7 +426,7 @@
       "last_attempt_epoch": 1796990371.9023044,
       "last_status": "live",
       "source_missing_since_epoch": 1796990492.134019,
-      "source_missing_observations": 28289
+      "source_missing_observations": 28325
     },
     "skyfair247:event:36422863": {
       "message_id": 110,
@@ -437,7 +437,7 @@
       "last_attempt_epoch": 1796996638.6025183,
       "last_status": "live",
       "source_missing_since_epoch": 1796996651.9388075,
-      "source_missing_observations": 27568
+      "source_missing_observations": 27604
     },
     "skyfair247:event:36422850": {
       "message_id": 111,
@@ -448,7 +448,7 @@
       "last_attempt_epoch": 1796998869.9559722,
       "last_status": "live",
       "source_missing_since_epoch": 1796998901.2650576,
-      "source_missing_observations": 27241
+      "source_missing_observations": 27277
     },
     "skyfair247:event:36423074": {
       "message_id": 112,
@@ -459,7 +459,7 @@
       "last_attempt_epoch": 1797001917.4995358,
       "last_status": "live",
       "source_missing_since_epoch": 1797001924.4530032,
-      "source_missing_observations": 26795
+      "source_missing_observations": 26831
     },
     "skyfair247:event:36423697": {
       "message_id": 113,
@@ -470,7 +470,7 @@
       "last_attempt_epoch": 1797009278.0189004,
       "last_status": "live",
       "source_missing_since_epoch": 1797009405.5025043,
-      "source_missing_observations": 25681
+      "source_missing_observations": 25717
     },
     "skyfair247:event:36420242": {
       "message_id": 114,
@@ -481,7 +481,7 @@
       "last_attempt_epoch": 1797010542.9923384,
       "last_status": "live",
       "source_missing_since_epoch": 1797010569.3081863,
-      "source_missing_observations": 25507
+      "source_missing_observations": 25543
     },
     "skyfair247:event:36419318": {
       "message_id": 115,
@@ -492,7 +492,7 @@
       "last_attempt_epoch": 1797012569.1776538,
       "last_status": "live",
       "source_missing_since_epoch": 1797012608.5340447,
-      "source_missing_observations": 25198
+      "source_missing_observations": 25234
     },
     "skyfair247:event:36420688": {
       "message_id": 116,
@@ -503,7 +503,7 @@
       "last_attempt_epoch": 1797021581.7289515,
       "last_status": "live",
       "source_missing_since_epoch": 1797021628.1580768,
-      "source_missing_observations": 23821
+      "source_missing_observations": 23857
     },
     "skyfair247:event:36424649": {
       "message_id": 117,
@@ -514,7 +514,7 @@
       "last_attempt_epoch": 1797057661.8084977,
       "last_status": "live",
       "source_missing_since_epoch": 1797057754.835997,
-      "source_missing_observations": 18176
+      "source_missing_observations": 18212
     },
     "skyfair247:event:36425603": {
       "message_id": 118,
@@ -525,7 +525,7 @@
       "last_attempt_epoch": 1797076923.823613,
       "last_status": "live",
       "source_missing_since_epoch": 1797076982.2890193,
-      "source_missing_observations": 15170
+      "source_missing_observations": 15206
     },
     "skyfair247:event:36426228": {
       "message_id": null,
@@ -534,7 +534,7 @@
       "delivery_unknown": true,
       "late_detection": false,
       "source_missing_since_epoch": 1797085167.3355942,
-      "source_missing_observations": 14224
+      "source_missing_observations": 14260
     },
     "skyfair247:event:36427978": {
       "message_id": 120,
@@ -555,7 +555,7 @@
         "provider": "SX Bet public trade tape"
       },
       "source_missing_since_epoch": 1797112795.0734353,
-      "source_missing_observations": 10404
+      "source_missing_observations": 10440
     },
     "skyfair247:event:36429192": {
       "message_id": 121,
@@ -576,7 +576,7 @@
       "last_attempt_epoch": 1797142502.4499385,
       "last_status": "live",
       "source_missing_since_epoch": 1797142579.5729864,
-      "source_missing_observations": 6115
+      "source_missing_observations": 6151
     },
     "skyfair247:event:36430316": {
       "message_id": 122,
@@ -587,7 +587,7 @@
       "last_attempt_epoch": 1797143241.3108747,
       "last_status": "live",
       "source_missing_since_epoch": 1797143261.976067,
-      "source_missing_observations": 6015
+      "source_missing_observations": 6051
     },
     "skyfair247:event:36430172": {
       "message_id": 123,
@@ -598,7 +598,7 @@
       "last_attempt_epoch": 1797150189.1821249,
       "last_status": "live",
       "source_missing_since_epoch": 1797150196.7964177,
-      "source_missing_observations": 4974
+      "source_missing_observations": 5010
     },
     "skyfair247:event:36432875": {
       "message_id": 124,
@@ -609,7 +609,7 @@
       "last_attempt_epoch": 1797156479.6962545,
       "last_status": "live",
       "source_missing_since_epoch": 1797156544.3836222,
-      "source_missing_observations": 4010
+      "source_missing_observations": 4046
     },
     "skyfair247:event:36430321": {
       "message_id": 125,
@@ -620,7 +620,7 @@
       "last_attempt_epoch": 1797166604.6425974,
       "last_status": "live",
       "source_missing_since_epoch": 1797166649.8425965,
-      "source_missing_observations": 2482
+      "source_missing_observations": 2518
     },
     "skyfair247:event:36431611": {
       "message_id": 126,
@@ -631,7 +631,7 @@
       "last_attempt_epoch": 1797170385.4878259,
       "last_status": "live",
       "source_missing_since_epoch": 1797170398.4104097,
-      "source_missing_observations": 1911
+      "source_missing_observations": 1947
     },
     "skyfair247:event:36431072": {
       "message_id": 127,
@@ -652,7 +652,7 @@
       "last_attempt_epoch": 1797173557.5726287,
       "last_status": "live",
       "source_missing_since_epoch": 1797173671.7032921,
-      "source_missing_observations": 1417
+      "source_missing_observations": 1453
     },
     "skyfair247:event:36432238": {
       "message_id": 128,
@@ -663,7 +663,7 @@
       "last_attempt_epoch": 1797179958.1628509,
       "last_status": "live",
       "source_missing_since_epoch": 1797180073.1396635,
-      "source_missing_observations": 449
+      "source_missing_observations": 485
     },
     "skyfair247:event:36431050": {
       "message_id": 129,
@@ -684,7 +684,7 @@
       "last_attempt_epoch": 1797180414.1259422,
       "last_status": "live",
       "source_missing_since_epoch": 1797180421.6057446,
-      "source_missing_observations": 397
+      "source_missing_observations": 433
     },
     "skyfair247:event:36431530": {
       "message_id": 130,
@@ -705,7 +705,7 @@
       "last_attempt_epoch": 1797181874.3625596,
       "last_status": "live",
       "source_missing_since_epoch": 1797342616.4710724,
-      "source_missing_observations": 178
+      "source_missing_observations": 214
     },
     "skyfair247:event:36432228": {
       "message_id": 131,
@@ -716,7 +716,7 @@
       "last_attempt_epoch": 1797181866.943732,
       "last_status": "live",
       "source_missing_since_epoch": 1797342616.4710724,
-      "source_missing_observations": 178
+      "source_missing_observations": 214
     }
   }
 }
