@@ -13,6 +13,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from sportbex_source import fetch_live_volumes, SportBexError
+
 from skyfair247_source import (
     fetch_live_board,
     is_deciding_set_started,
@@ -117,23 +119,28 @@ def format_message(record):
     ]
     volume = record.get("volume")
     if volume:
-        lines[-1] += f"\n£{volume['player1_total']:.2f}"
-        lines.append(record.get("player2", "Player 2"))
-        lines.append(f"£{volume['player2_total']:.2f}")
-        lines.append(f"TOTAL MATCH VOLUME: £{volume['total']:.2f}")
-        lines.append(f"Last update: {volume.get('updated_at_ist', 'not supplied')}")
+        currency = str(volume.get("currency", "UNKNOWN")).upper()
+        if currency == "GBP":
+            lines.append(f"£{volume['player1_total']:.2f}")
+            lines.append(record.get("player2", "Player 2"))
+            lines.append(f"£{volume['player2_total']:.2f}")
+            lines.append(f"TOTAL MATCH VOLUME: £{volume['total']:.2f}")
+        else:
+            lines.append(f"Matched: {volume['player1_total']:.2f} (currency unconfirmed)")
+            lines.append(record.get("player2", "Player 2"))
+            lines.append(f"Matched: {volume['player2_total']:.2f} (currency unconfirmed)")
+            lines.append(f"TOTAL MATCHED: {volume['total']:.2f} (currency unconfirmed)")
+        lines.append(f"Last update: {volume.get('updated_at_ist', 'not supplied')} IST")
     else:
         lines.extend([
             record.get("player2", "Player 2"),
-            "Volume: waiting for verified provider data",
+            "Matched volume: waiting for verified SportBex data",
         ])
-    lines.extend([
-        "",
-        f"Tournament: {record.get('tournament', 'not supplied')}",
-    ])
+    lines.extend(["", f"Tournament: {record.get('tournament', 'not supplied')}"])
     if record.get("finished"):
         lines.append("Match status: FINISHED — final known volume retained")
-    return "\n".join(lines)
+    return "
+".join(lines)
 
 
 def _valid_amount(value, field):
@@ -157,8 +164,9 @@ def apply_volume(record, payload):
         raise ValueError("Player 1 name does not exactly match the Skyfair event.")
     if _normalize_name(payload.get("player2")) != _normalize_name(record.get("player2")):
         raise ValueError("Player 2 name does not exactly match the Skyfair event.")
-    if str(payload.get("currency", "")).upper() != "GBP":
-        raise ValueError("Only provider-confirmed GBP volume is accepted.")
+    currency = str(payload.get("currency", "UNKNOWN")).upper()
+    if currency not in {"GBP", "UNKNOWN"}:
+        raise ValueError("Unsupported provider currency; refusing to relabel volume.")
     # SportBex matched amounts are accepted as-is. Never derive player
     # volumes by combining BACK/LAY figures or calculate a substitute total.
     player1_total = _valid_amount(payload.get("player1_total"), "player1_total")
@@ -169,7 +177,9 @@ def apply_volume(record, payload):
         "player2_total": round(player2_total, 2),
         "total": round(total, 2),
         "updated_at_ist": now_ist(),
-        "currency": "GBP",
+        "currency": currency,
+        "provider": payload.get("provider", "BETFAIR"),
+        "market_id": payload.get("market_id"),
     }
     if str(payload.get("status", "")).lower() == "finished":
         record["finished"] = True
@@ -198,9 +208,26 @@ def accept_volume(payload):
     return {"accepted": True, "cached_until_alert_message_exists": True}
 
 
+_last_sportbex_poll = 0.0
+SPORTBEX_POLL_SECONDS = max(30, int(os.environ.get("SPORTBEX_POLL_INTERVAL_SECONDS", "60")))
+
+
 def scan_once(state):
+    global _last_sportbex_poll
     board = fetch_live_board()
     print("SKYFAIR247_LIVE_FEED_MATCHES", len(board), flush=True)
+
+    volume_updates = {}
+    if time.monotonic() - _last_sportbex_poll >= SPORTBEX_POLL_SECONDS:
+        try:
+            volume_updates = fetch_live_volumes(board)
+            print("SPORTBEX_VOLUME_POLL_OK", "matched_events", len(volume_updates), flush=True)
+        except SportBexError as exc:
+            print("SPORTBEX_VOLUME_POLL_ERROR", str(exc), flush=True)
+        except Exception as exc:
+            print("SPORTBEX_VOLUME_POLL_ERROR", type(exc).__name__, str(exc), flush=True)
+        _last_sportbex_poll = time.monotonic()
+
     alerted = set(state["alerted_event_ids"])
     for match in board:
         key = match.event_key
@@ -214,7 +241,6 @@ def scan_once(state):
             "volume": None,
             "finished": False,
         })
-        # Names and event identity are refreshed only from the authoritative Skyfair row.
         record.update({
             "event_id": match.source_event_id or record.get("event_id"),
             "player1": match.player1,
@@ -222,17 +248,32 @@ def scan_once(state):
             "tournament": match.tournament_name,
             "score": match.raw_score or record.get("score"),
         })
+        was_finished = bool(record.get("finished"))
         if match.status == "finished":
             record["finished"] = True
+        changed = was_finished != bool(record.get("finished"))
+
         pending = state["pending_volumes"].get(str(match.source_event_id or ""))
         if pending:
             try:
                 apply_volume(record, pending)
                 state["pending_volumes"].pop(str(match.source_event_id), None)
+                changed = True
             except ValueError as exc:
                 print("PENDING_VOLUME_REJECTED", match.source_event_id, str(exc), flush=True)
+
+        update = volume_updates.get(str(match.source_event_id or ""))
+        if update:
+            try:
+                apply_volume(record, update)
+                changed = True
+                print("SPORTBEX_MATCHED_VOLUME_ACCEPTED", match.source_event_id,
+                      "market_id", update.get("market_id"), flush=True)
+            except ValueError as exc:
+                print("SPORTBEX_VOLUME_REJECTED", match.source_event_id, str(exc), flush=True)
+
         if key in alerted:
-            if record.get("message_id") and (record.get("finished") or record.get("volume")):
+            if record.get("message_id") and changed:
                 try:
                     edit_telegram(record["message_id"], format_message(record))
                 except Exception as exc:
