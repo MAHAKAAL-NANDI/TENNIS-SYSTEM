@@ -137,7 +137,7 @@ def fetch_live_volumes(skyfair_matches):
                     f"{urllib.parse.quote(market_id, safe='')}"
                 )
                 odds = odds_payload.get("data", odds_payload) if isinstance(odds_payload, dict) else {}
-                if not isinstance(odds, dict) or str(odds.get("status", "")).upper() not in {"OPEN", "SUSPENDED"}:
+                if not isinstance(odds, dict) or str(odds.get("status", "")).upper() != "OPEN" or not bool(odds.get("inplay")):
                     continue
                 odds_runners = odds.get("runners") or []
                 matched_by_selection = {}
