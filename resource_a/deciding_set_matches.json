@@ -2,19 +2,16 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "3a82c2f284f9c91af2aa900857af793ad7e26efd5e43845c32aecb0e5e914616",
-  "match_count": 21,
+  "master_sha256": "2d08a0f29488ca940fe972cdb21be3b389845b5f9b97d4c972a524d00e100a53",
+  "match_count": 15,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "00f39abda4bcfe44d18628bdea9558b7744595750ed3bd4c1ae406ae32b4d1a9",
-        "26aff39914173a5e17b9df32f69125d27db8bfaca0d8bec3db1b7856ab755f10",
-        "3d075f11f0eec358f15ceb6afc438d6478244dda3bf338165932d43415d1b4cd",
         "4f19f169b6620b29ee25d14efeb4ff5464d8b82bddcff122bc6cf18757c5c582",
         "7b5ce9d99e88cd19ac3857da2e200dcd2a4f4163e95415c1bf5befe7996dab55",
         "80794360d0b8123b100baf1f09a391a2f8bb910bd3482f04bbf97833e18e3acf",
-        "ad00d4f69be37fc34c8483a70b00d0014213c2cdf258918746228acfcb59381a",
         "b91cf936d6a1c556015ff073fdbb73da487a433bf1c0dc9d9824a6c4a2364860",
         "da47519f971bbd11114ff1c500075424ec70660dba8065e09b57a572dff6ec85"
       ]
@@ -31,13 +28,10 @@
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "02228e88cf2d2ca61ac54572aa35adbd48064f06702a86b50ee793b7645fa4f1",
-        "1e361416b57fdbf212f389a242cc8043825e5b56a7e34a566563bcf81b8b2fa0",
         "2af085dc1f6976da27de8502562c7968afedacdc094cb72c7eb8467f167fc391",
         "656fa9e40d93110b33e88cb41cb911b18c804a2711bff072776b5efe4780af2b",
         "6d79fae824feb12d2c688de58bad90f7adbcb8f3172c850ed5890717af072c1c",
-        "889527014ad4c1e4c9bd1ea9bd11b8bb979c23b28abbbfbb6a592e479058af58",
-        "efd1ba8571034173ef88bd0c57dc6c75c040844eb30a4407a549aace4aa11400",
-        "f1e763ac4e69c34baf9db5bd8c8aed50be84ad510f227c0d83f36af66d01f46f"
+        "efd1ba8571034173ef88bd0c57dc6c75c040844eb30a4407a549aace4aa11400"
       ]
     },
     {
@@ -48,51 +42,6 @@
     }
   ],
   "matches": [
-    {
-      "match_id": "26aff39914173a5e17b9df32f69125d27db8bfaca0d8bec3db1b7856ab755f10",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Carlos Eduardo Lino",
-      "player2": "Alvaro Guillen Meza",
-      "identity_key": [
-        "alvaro guillen meza",
-        "carlos eduardo lino"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Carlos Eduardo Lino",
-          "Alvaro Guillen Meza"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
     {
       "match_id": "80794360d0b8123b100baf1f09a391a2f8bb910bd3482f04bbf97833e18e3acf",
       "tournament_name": "Blumenau Challenger 2026",
@@ -111,51 +60,6 @@
         "player_names": [
           "Daniel Dutra da Silva",
           "Santiago Rodriguez Tave"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "ad00d4f69be37fc34c8483a70b00d0014213c2cdf258918746228acfcb59381a",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Federico Aguilar Cardoz",
-      "player2": "Juan Estevez",
-      "identity_key": [
-        "federico aguilar cardoz",
-        "juan estevez"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Federico Aguilar Cardoz",
-          "Juan Estevez"
         ],
         "require_unique_match": true
       },
@@ -246,51 +150,6 @@
         "player_names": [
           "Joao Goncalves",
           "Santiago De La Fuente"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "3d075f11f0eec358f15ceb6afc438d6478244dda3bf338165932d43415d1b4cd",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Joaquin Aguilar Cardozo",
-      "player2": "Lorenzo Joaquin Rodrigu",
-      "identity_key": [
-        "joaquin aguilar cardozo",
-        "lorenzo joaquin rodrigu"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Joaquin Aguilar Cardozo",
-          "Lorenzo Joaquin Rodrigu"
         ],
         "require_unique_match": true
       },
@@ -589,51 +448,6 @@
       }
     },
     {
-      "match_id": "1e361416b57fdbf212f389a242cc8043825e5b56a7e34a566563bcf81b8b2fa0",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Diego Eduardo Munoz Nav",
-      "player2": "Mateus Alves",
-      "identity_key": [
-        "diego eduardo munoz nav",
-        "mateus alves"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Diego Eduardo Munoz Nav",
-          "Mateus Alves"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "2af085dc1f6976da27de8502562c7968afedacdc094cb72c7eb8467f167fc391",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
@@ -651,51 +465,6 @@
         "player_names": [
           "Federico Zeballos",
           "Lucas Andrade Da Silva"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "889527014ad4c1e4c9bd1ea9bd11b8bb979c23b28abbbfbb6a592e479058af58",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Franco Agamenone",
-      "player2": "Alex Hernandez",
-      "identity_key": [
-        "alex hernandez",
-        "franco agamenone"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Franco Agamenone",
-          "Alex Hernandez"
         ],
         "require_unique_match": true
       },
@@ -786,51 +555,6 @@
         "player_names": [
           "Murkel Dellien",
           "Luciano Emanuel Ambrogi"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "f1e763ac4e69c34baf9db5bd8c8aed50be84ad510f227c0d83f36af66d01f46f",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Nicolas Hollender",
-      "player2": "Lorenzo Claverie",
-      "identity_key": [
-        "lorenzo claverie",
-        "nicolas hollender"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Nicolas Hollender",
-          "Lorenzo Claverie"
         ],
         "require_unique_match": true
       },
