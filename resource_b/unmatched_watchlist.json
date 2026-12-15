@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-13T16:44:44.290347+00:00",
+  "updated_at_utc": "2026-12-15T15:32:49.017672+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -79,6 +79,19 @@
       ],
       "first_quarantined_utc": "2026-12-11T14:49:16.950682+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-11T14:49:16.950682+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Next Gen Finals 2026",
+      "tournament_key": "atp next gen finals 2026",
+      "player1": "Martin Landaluce",
+      "player2": "Darwin Blanch",
+      "identity_key": [
+        "darwin blanch",
+        "martin landaluce"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -175,6 +188,19 @@
     {
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
+      "player1": "Breno Braga",
+      "player2": "Lawrence Bataljin",
+      "identity_key": [
+        "breno braga",
+        "lawrence bataljin"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
       "player1": "Bruno Malacarne",
       "player2": "Glauco Pinheiro Da Cruz",
       "identity_key": [
@@ -222,6 +248,45 @@
       ],
       "first_quarantined_utc": "2026-12-13T16:44:44.290347+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-13T16:44:44.290347+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Mateus Goncalves Dos Sa",
+      "player2": "Luiz Felipe Oliveira Si",
+      "identity_key": [
+        "luiz felipe oliveira si",
+        "mateus goncalves dos sa"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Victor Braga",
+      "player2": "Francisco Fontes D Amor",
+      "identity_key": [
+        "francisco fontes d amor",
+        "victor braga"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Vitor Costa Goncalves",
+      "player2": "Kaue Noatto",
+      "identity_key": [
+        "kaue noatto",
+        "vitor costa goncalves"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -534,6 +599,19 @@
       ],
       "first_quarantined_utc": "2026-12-10T17:13:23.920091+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-10T17:13:23.920091+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Copenhagen Challenger 2026",
+      "tournament_key": "copenhagen challenger 2026",
+      "player1": "Arthur Cazaux",
+      "player2": "Johannus Monday",
+      "identity_key": [
+        "arthur cazaux",
+        "johannus monday"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -1085,6 +1163,32 @@
     {
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_key": "guanzate challenger 2026",
+      "player1": "Andrea Colombo",
+      "player2": "Benjamin Pietri",
+      "identity_key": [
+        "andrea colombo",
+        "benjamin pietri"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Cem Ilkel",
+      "player2": "Giulio Perego",
+      "identity_key": [
+        "cem ilkel",
+        "giulio perego"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
       "player1": "Federico Iannaccone",
       "player2": "Lorenzo Rottoli",
       "identity_key": [
@@ -1150,6 +1254,19 @@
     {
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_key": "guanzate challenger 2026",
+      "player1": "Oliver Bonding",
+      "player2": "Aidan Mchugh",
+      "identity_key": [
+        "aidan mchugh",
+        "oliver bonding"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
       "player1": "Robin Catry",
       "player2": "Petr Minakhin",
       "identity_key": [
@@ -1184,6 +1301,19 @@
       ],
       "first_quarantined_utc": "2026-12-13T11:53:47.321797+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-13T11:53:47.321797+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Yanaki Milev",
+      "player2": "Rocco Piatti",
+      "identity_key": [
+        "rocco piatti",
+        "yanaki milev"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -1541,6 +1671,19 @@
       "tournament_name": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
       "player1": "Federico Zeballos",
+      "player2": "Lucas Trigo",
+      "identity_key": [
+        "federico zeballos",
+        "lucas trigo"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Federico Zeballos",
       "player2": "Mateus Alves",
       "identity_key": [
         "federico zeballos",
@@ -1579,6 +1722,19 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
+      "player1": "Franco Arancibia",
+      "player2": "Gray Voelzke",
+      "identity_key": [
+        "franco arancibia",
+        "gray voelzke"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
       "player1": "Gray Voelzke",
       "player2": "Manuel Mouilleron Salvo",
       "identity_key": [
@@ -1600,6 +1756,19 @@
       ],
       "first_quarantined_utc": "2026-12-08T20:50:00.863230+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-08T20:50:00.863230+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Iker Mateo Dellien Vela",
+      "player2": "Nicolas Hollender",
+      "identity_key": [
+        "iker mateo dellien vela",
+        "nicolas hollender"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -1801,6 +1970,19 @@
       "tournament_name": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
       "player1": "Luis Carlos Alvarez Val",
+      "player2": "Lucas Andrade Da Silva",
+      "identity_key": [
+        "lucas andrade da silva",
+        "luis carlos alvarez val"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Luis Carlos Alvarez Val",
       "player2": "Radu David Turcanu",
       "identity_key": [
         "luis carlos alvarez val",
@@ -1956,6 +2138,19 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
+      "player1": "Santiago Lora",
+      "player2": "Pedro Liborio",
+      "identity_key": [
+        "pedro liborio",
+        "santiago lora"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
       "player1": "Stefan Cooper",
       "player2": "Nicolas Hollender",
       "identity_key": [
@@ -2035,6 +2230,19 @@
       "tournament_name": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
       "player1": "Victor Bini",
+      "player2": "Andres Urrea",
+      "identity_key": [
+        "andres urrea",
+        "victor bini"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Victor Bini",
       "player2": "Stefan Horia Haita",
       "identity_key": [
         "stefan horia haita",
@@ -2042,6 +2250,19 @@
       ],
       "first_quarantined_utc": "2026-12-08T18:53:45.816854+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-08T18:53:45.816854+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Vitor Cunha",
+      "player2": "Brandon Perez",
+      "identity_key": [
+        "brandon perez",
+        "vitor cunha"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -3946,6 +4167,19 @@
       "tournament_name": "Rio de Janeiro Challenger 2026",
       "tournament_key": "rio de janeiro challenger 2026",
       "player1": "Oriol Roca Batalla",
+      "player2": "Gonzalo Villanueva",
+      "identity_key": [
+        "gonzalo villanueva",
+        "oriol roca batalla"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Rio de Janeiro Challenger 2026",
+      "tournament_key": "rio de janeiro challenger 2026",
+      "player1": "Oriol Roca Batalla",
       "player2": "Joao Vitor Goncalves Ce",
       "identity_key": [
         "joao vitor goncalves ce",
@@ -5305,6 +5539,19 @@
       ],
       "first_quarantined_utc": "2026-12-13T15:40:40.515078+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-13T15:40:40.515078+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Limoges 2026",
+      "tournament_key": "wta limoges 2026",
+      "player1": "Diana Martynov",
+      "player2": "Tina Nadine Smith",
+      "identity_key": [
+        "diana martynov",
+        "tina nadine smith"
+      ],
+      "first_quarantined_utc": "2026-12-15T15:32:49.017672+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-15T15:32:49.017672+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {

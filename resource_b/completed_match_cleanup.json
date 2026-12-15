@@ -2,114 +2,70 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "6fbe2f23b3368a4164a802dce29e9bb23be06d859ac3c322972f9ffb12816b27",
-  "match_count": 19,
+  "master_sha256": "3a82c2f284f9c91af2aa900857af793ad7e26efd5e43845c32aecb0e5e914616",
+  "match_count": 21,
   "tournament_groups": [
-    {
-      "tournament_name": "ATP Next Gen Finals 2026",
-      "match_ids": [
-        "0e128fb64d1af0146995658dd753816686c3fd084c7980c6a80d63243911a28a"
-      ]
-    },
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
-        "04d6b13189a43b41d8ec7d3e949d34ad0a60e5049434fd96a6dd3774498eb6cc",
-        "7010db37cf568f18f28ec2408383bc41cf025062204fa44a51bf00a09b2dc884",
-        "ae1d4de471587238c9173e44259a1a83be10b9b1afab9d0f330d5085c52b47d4",
-        "d75ebc936c840f3f283d8fdf5043f14466d4c256fc746e84c4652ba61505fd7c"
-      ]
-    },
-    {
-      "tournament_name": "Copenhagen Challenger 2026",
-      "match_ids": [
-        "4c50e69e634e47de6dcdc31add0b74023cd8607840bf663f8c6e5cb47b92a1a4"
+        "00f39abda4bcfe44d18628bdea9558b7744595750ed3bd4c1ae406ae32b4d1a9",
+        "26aff39914173a5e17b9df32f69125d27db8bfaca0d8bec3db1b7856ab755f10",
+        "3d075f11f0eec358f15ceb6afc438d6478244dda3bf338165932d43415d1b4cd",
+        "4f19f169b6620b29ee25d14efeb4ff5464d8b82bddcff122bc6cf18757c5c582",
+        "7b5ce9d99e88cd19ac3857da2e200dcd2a4f4163e95415c1bf5befe7996dab55",
+        "80794360d0b8123b100baf1f09a391a2f8bb910bd3482f04bbf97833e18e3acf",
+        "ad00d4f69be37fc34c8483a70b00d0014213c2cdf258918746228acfcb59381a",
+        "b91cf936d6a1c556015ff073fdbb73da487a433bf1c0dc9d9824a6c4a2364860",
+        "da47519f971bbd11114ff1c500075424ec70660dba8065e09b57a572dff6ec85"
       ]
     },
     {
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
-        "0a9627828fca88f398d1c607385c9659f34abe291e4a2da3c3445507b105aa25",
-        "4e3693701f21099e9c4255821e24b761534636c77fd58989642f9f7f2f53d0f3",
-        "6a08474e0aa0152e3d1c183c8fd07917e71f32a3f4791aad227051cdda10468c",
-        "f089ee609d26ddbd7cd46cad7ee75d962b3d850c5903118b2625b2fd47adcc00"
+        "bb0e083ba3469efc5a6f47a3dff4121e8530d8a59453c3e30cde075e42181fbc",
+        "bf0db75a03170923b9fbd9266a883a0c99d76ff295add39be4a86bb765f37b26",
+        "caa5bdc6a57191472ce842dbc841171dd1522d75a62128d302fe60328939380b"
       ]
     },
     {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
-        "1313aab34d53f25fc6c0a6bc79fd7f62b5f67b37a2700c094ca983ace1598ad6",
-        "21b839c7079c99aa880bb37e5ab9205679d9b488a4f3cdd2c074622b2bbbea69",
-        "66b1b865eeabc8d3ae3cdf7db1fd8ca51518742da64fa0e3d749951862967fa2",
-        "8aa258a2d266768930ad999812591103529980a41837750e0fd6ec9ae1b32f3a",
-        "93bdd921ded5c4fe5da575e19da2cb5297d1a634cad8f518729f94e119c289db",
-        "9e135035545a336dd9aa43e77a74adb456c9dcfbc1bdcee4d843ba46b810f18c",
-        "d963ff1a7ee6ea4916b4230f7e5045c61dc2939980b6889f843f584af97aad7a"
-      ]
-    },
-    {
-      "tournament_name": "Rio de Janeiro Challenger 2026",
-      "match_ids": [
-        "3c3962d6d0b851108689e22c21c2be70ec7c86d9fb369b70e786eece44b6464e"
+        "02228e88cf2d2ca61ac54572aa35adbd48064f06702a86b50ee793b7645fa4f1",
+        "1e361416b57fdbf212f389a242cc8043825e5b56a7e34a566563bcf81b8b2fa0",
+        "2af085dc1f6976da27de8502562c7968afedacdc094cb72c7eb8467f167fc391",
+        "656fa9e40d93110b33e88cb41cb911b18c804a2711bff072776b5efe4780af2b",
+        "6d79fae824feb12d2c688de58bad90f7adbcb8f3172c850ed5890717af072c1c",
+        "889527014ad4c1e4c9bd1ea9bd11b8bb979c23b28abbbfbb6a592e479058af58",
+        "efd1ba8571034173ef88bd0c57dc6c75c040844eb30a4407a549aace4aa11400",
+        "f1e763ac4e69c34baf9db5bd8c8aed50be84ad510f227c0d83f36af66d01f46f"
       ]
     },
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "2a27878634f7b738268e6189269155126161785c34d84f0589ebdec082938aeb"
+        "453aa4cc3ab38cac792e218f495708818bba06579c859f9f77e80694e6f85b0e"
       ]
     }
   ],
   "matches": [
     {
-      "match_id": "0e128fb64d1af0146995658dd753816686c3fd084c7980c6a80d63243911a28a",
-      "tournament_name": "ATP Next Gen Finals 2026",
-      "tournament_group": "ATP Next Gen Finals 2026",
-      "tournament_key": "atp next gen finals 2026",
-      "competitor_a": "Martin Landaluce",
-      "competitor_b": "Darwin Blanch",
-      "identity_key": [
-        "darwin blanch",
-        "martin landaluce"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "ATP Next Gen Finals 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Martin Landaluce",
-          "Darwin Blanch"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "ae1d4de471587238c9173e44259a1a83be10b9b1afab9d0f330d5085c52b47d4",
+      "match_id": "26aff39914173a5e17b9df32f69125d27db8bfaca0d8bec3db1b7856ab755f10",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Breno Braga",
-      "competitor_b": "Lawrence Bataljin",
+      "competitor_a": "Carlos Eduardo Lino",
+      "competitor_b": "Alvaro Guillen Meza",
       "identity_key": [
-        "breno braga",
-        "lawrence bataljin"
+        "alvaro guillen meza",
+        "carlos eduardo lino"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Blumenau Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Breno Braga",
-          "Lawrence Bataljin"
+          "Carlos Eduardo Lino",
+          "Alvaro Guillen Meza"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -124,23 +80,23 @@
       }
     },
     {
-      "match_id": "d75ebc936c840f3f283d8fdf5043f14466d4c256fc746e84c4652ba61505fd7c",
+      "match_id": "80794360d0b8123b100baf1f09a391a2f8bb910bd3482f04bbf97833e18e3acf",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Mateus Goncalves Dos Sa",
-      "competitor_b": "Luiz Felipe Oliveira Si",
+      "competitor_a": "Daniel Dutra da Silva",
+      "competitor_b": "Santiago Rodriguez Tave",
       "identity_key": [
-        "luiz felipe oliveira si",
-        "mateus goncalves dos sa"
+        "daniel dutra da silva",
+        "santiago rodriguez tave"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Blumenau Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Mateus Goncalves Dos Sa",
-          "Luiz Felipe Oliveira Si"
+          "Daniel Dutra da Silva",
+          "Santiago Rodriguez Tave"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -155,23 +111,23 @@
       }
     },
     {
-      "match_id": "04d6b13189a43b41d8ec7d3e949d34ad0a60e5049434fd96a6dd3774498eb6cc",
+      "match_id": "ad00d4f69be37fc34c8483a70b00d0014213c2cdf258918746228acfcb59381a",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Victor Braga",
-      "competitor_b": "Francisco Fontes D Amor",
+      "competitor_a": "Federico Aguilar Cardoz",
+      "competitor_b": "Juan Estevez",
       "identity_key": [
-        "francisco fontes d amor",
-        "victor braga"
+        "federico aguilar cardoz",
+        "juan estevez"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Blumenau Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Victor Braga",
-          "Francisco Fontes D Amor"
+          "Federico Aguilar Cardoz",
+          "Juan Estevez"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -186,23 +142,23 @@
       }
     },
     {
-      "match_id": "7010db37cf568f18f28ec2408383bc41cf025062204fa44a51bf00a09b2dc884",
+      "match_id": "4f19f169b6620b29ee25d14efeb4ff5464d8b82bddcff122bc6cf18757c5c582",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Vitor Costa Goncalves",
-      "competitor_b": "Kaue Noatto",
+      "competitor_a": "Gabriel Schenekenberg",
+      "competitor_b": "Joao Victor Couto Loure",
       "identity_key": [
-        "kaue noatto",
-        "vitor costa goncalves"
+        "gabriel schenekenberg",
+        "joao victor couto loure"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Blumenau Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Vitor Costa Goncalves",
-          "Kaue Noatto"
+          "Gabriel Schenekenberg",
+          "Joao Victor Couto Loure"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -217,23 +173,23 @@
       }
     },
     {
-      "match_id": "4c50e69e634e47de6dcdc31add0b74023cd8607840bf663f8c6e5cb47b92a1a4",
-      "tournament_name": "Copenhagen Challenger 2026",
-      "tournament_group": "Copenhagen Challenger 2026",
-      "tournament_key": "copenhagen challenger 2026",
-      "competitor_a": "Arthur Cazaux",
-      "competitor_b": "Johannus Monday",
+      "match_id": "7b5ce9d99e88cd19ac3857da2e200dcd2a4f4163e95415c1bf5befe7996dab55",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Joao Goncalves",
+      "competitor_b": "Santiago De La Fuente",
       "identity_key": [
-        "arthur cazaux",
-        "johannus monday"
+        "joao goncalves",
+        "santiago de la fuente"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "Copenhagen Challenger 2026",
+        "tournament_name": "Blumenau Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Arthur Cazaux",
-          "Johannus Monday"
+          "Joao Goncalves",
+          "Santiago De La Fuente"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -248,23 +204,147 @@
       }
     },
     {
-      "match_id": "0a9627828fca88f398d1c607385c9659f34abe291e4a2da3c3445507b105aa25",
+      "match_id": "3d075f11f0eec358f15ceb6afc438d6478244dda3bf338165932d43415d1b4cd",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Joaquin Aguilar Cardozo",
+      "competitor_b": "Lorenzo Joaquin Rodrigu",
+      "identity_key": [
+        "joaquin aguilar cardozo",
+        "lorenzo joaquin rodrigu"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Joaquin Aguilar Cardozo",
+          "Lorenzo Joaquin Rodrigu"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "00f39abda4bcfe44d18628bdea9558b7744595750ed3bd4c1ae406ae32b4d1a9",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Pedro Boscardin Dias",
+      "competitor_b": "Rafael Tosetto",
+      "identity_key": [
+        "pedro boscardin dias",
+        "rafael tosetto"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Pedro Boscardin Dias",
+          "Rafael Tosetto"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "da47519f971bbd11114ff1c500075424ec70660dba8065e09b57a572dff6ec85",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Victor Hugo Remondy Pag",
+      "competitor_b": "Nicolas Kicker",
+      "identity_key": [
+        "nicolas kicker",
+        "victor hugo remondy pag"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Victor Hugo Remondy Pag",
+          "Nicolas Kicker"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "b91cf936d6a1c556015ff073fdbb73da487a433bf1c0dc9d9824a6c4a2364860",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Vladyslav Orlov",
+      "competitor_b": "Fermin Tenti",
+      "identity_key": [
+        "fermin tenti",
+        "vladyslav orlov"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Vladyslav Orlov",
+          "Fermin Tenti"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "bb0e083ba3469efc5a6f47a3dff4121e8530d8a59453c3e30cde075e42181fbc",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
       "tournament_key": "guanzate challenger 2026",
-      "competitor_a": "Andrea Colombo",
-      "competitor_b": "Benjamin Pietri",
+      "competitor_a": "Alec Deckers",
+      "competitor_b": "Remy Bertola",
       "identity_key": [
-        "andrea colombo",
-        "benjamin pietri"
+        "alec deckers",
+        "remy bertola"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Guanzate Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Andrea Colombo",
-          "Benjamin Pietri"
+          "Alec Deckers",
+          "Remy Bertola"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -279,23 +359,23 @@
       }
     },
     {
-      "match_id": "6a08474e0aa0152e3d1c183c8fd07917e71f32a3f4791aad227051cdda10468c",
+      "match_id": "bf0db75a03170923b9fbd9266a883a0c99d76ff295add39be4a86bb765f37b26",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
       "tournament_key": "guanzate challenger 2026",
-      "competitor_a": "Cem Ilkel",
-      "competitor_b": "Giulio Perego",
+      "competitor_a": "Hugo Grenier",
+      "competitor_b": "Federico Iannaccone",
       "identity_key": [
-        "cem ilkel",
-        "giulio perego"
+        "federico iannaccone",
+        "hugo grenier"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Guanzate Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Cem Ilkel",
-          "Giulio Perego"
+          "Hugo Grenier",
+          "Federico Iannaccone"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -310,14 +390,14 @@
       }
     },
     {
-      "match_id": "4e3693701f21099e9c4255821e24b761534636c77fd58989642f9f7f2f53d0f3",
+      "match_id": "caa5bdc6a57191472ce842dbc841171dd1522d75a62128d302fe60328939380b",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
       "tournament_key": "guanzate challenger 2026",
       "competitor_a": "Oliver Bonding",
-      "competitor_b": "Aidan Mchugh",
+      "competitor_b": "Kai Wehnelt",
       "identity_key": [
-        "aidan mchugh",
+        "kai wehnelt",
         "oliver bonding"
       ],
       "provider": "skyfair247",
@@ -326,7 +406,7 @@
         "require_tournament_match_when_provided": true,
         "competitor_names": [
           "Oliver Bonding",
-          "Aidan Mchugh"
+          "Kai Wehnelt"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -341,23 +421,23 @@
       }
     },
     {
-      "match_id": "f089ee609d26ddbd7cd46cad7ee75d962b3d850c5903118b2625b2fd47adcc00",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "competitor_a": "Yanaki Milev",
-      "competitor_b": "Rocco Piatti",
+      "match_id": "1e361416b57fdbf212f389a242cc8043825e5b56a7e34a566563bcf81b8b2fa0",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Diego Eduardo Munoz Nav",
+      "competitor_b": "Mateus Alves",
       "identity_key": [
-        "rocco piatti",
-        "yanaki milev"
+        "diego eduardo munoz nav",
+        "mateus alves"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
+        "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Yanaki Milev",
-          "Rocco Piatti"
+          "Diego Eduardo Munoz Nav",
+          "Mateus Alves"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -372,15 +452,15 @@
       }
     },
     {
-      "match_id": "93bdd921ded5c4fe5da575e19da2cb5297d1a634cad8f518729f94e119c289db",
+      "match_id": "2af085dc1f6976da27de8502562c7968afedacdc094cb72c7eb8467f167fc391",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
       "competitor_a": "Federico Zeballos",
-      "competitor_b": "Lucas Trigo",
+      "competitor_b": "Lucas Andrade Da Silva",
       "identity_key": [
         "federico zeballos",
-        "lucas trigo"
+        "lucas andrade da silva"
       ],
       "provider": "skyfair247",
       "lookup": {
@@ -388,99 +468,6 @@
         "require_tournament_match_when_provided": true,
         "competitor_names": [
           "Federico Zeballos",
-          "Lucas Trigo"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "8aa258a2d266768930ad999812591103529980a41837750e0fd6ec9ae1b32f3a",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Franco Arancibia",
-      "competitor_b": "Gray Voelzke",
-      "identity_key": [
-        "franco arancibia",
-        "gray voelzke"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Franco Arancibia",
-          "Gray Voelzke"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "66b1b865eeabc8d3ae3cdf7db1fd8ca51518742da64fa0e3d749951862967fa2",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Iker Mateo Dellien Vela",
-      "competitor_b": "Nicolas Hollender",
-      "identity_key": [
-        "iker mateo dellien vela",
-        "nicolas hollender"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Iker Mateo Dellien Vela",
-          "Nicolas Hollender"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "1313aab34d53f25fc6c0a6bc79fd7f62b5f67b37a2700c094ca983ace1598ad6",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Luis Carlos Alvarez Val",
-      "competitor_b": "Lucas Andrade Da Silva",
-      "identity_key": [
-        "lucas andrade da silva",
-        "luis carlos alvarez val"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Luis Carlos Alvarez Val",
           "Lucas Andrade Da Silva"
         ],
         "require_unique_match": true,
@@ -496,23 +483,23 @@
       }
     },
     {
-      "match_id": "21b839c7079c99aa880bb37e5ab9205679d9b488a4f3cdd2c074622b2bbbea69",
+      "match_id": "889527014ad4c1e4c9bd1ea9bd11b8bb979c23b28abbbfbb6a592e479058af58",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Santiago Lora",
-      "competitor_b": "Pedro Liborio",
+      "competitor_a": "Franco Agamenone",
+      "competitor_b": "Alex Hernandez",
       "identity_key": [
-        "pedro liborio",
-        "santiago lora"
+        "alex hernandez",
+        "franco agamenone"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Santiago Lora",
-          "Pedro Liborio"
+          "Franco Agamenone",
+          "Alex Hernandez"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -527,23 +514,23 @@
       }
     },
     {
-      "match_id": "9e135035545a336dd9aa43e77a74adb456c9dcfbc1bdcee4d843ba46b810f18c",
+      "match_id": "02228e88cf2d2ca61ac54572aa35adbd48064f06702a86b50ee793b7645fa4f1",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Victor Bini",
-      "competitor_b": "Andres Urrea",
+      "competitor_a": "Keshav Chopra",
+      "competitor_b": "Luis Carlos Alvarez Val",
       "identity_key": [
-        "andres urrea",
-        "victor bini"
+        "keshav chopra",
+        "luis carlos alvarez val"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Victor Bini",
-          "Andres Urrea"
+          "Keshav Chopra",
+          "Luis Carlos Alvarez Val"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -558,23 +545,23 @@
       }
     },
     {
-      "match_id": "d963ff1a7ee6ea4916b4230f7e5045c61dc2939980b6889f843f584af97aad7a",
+      "match_id": "656fa9e40d93110b33e88cb41cb911b18c804a2711bff072776b5efe4780af2b",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Vitor Cunha",
-      "competitor_b": "Brandon Perez",
+      "competitor_a": "Murkel Dellien",
+      "competitor_b": "Luciano Emanuel Ambrogi",
       "identity_key": [
-        "brandon perez",
-        "vitor cunha"
+        "luciano emanuel ambrogi",
+        "murkel dellien"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Vitor Cunha",
-          "Brandon Perez"
+          "Murkel Dellien",
+          "Luciano Emanuel Ambrogi"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -589,23 +576,23 @@
       }
     },
     {
-      "match_id": "3c3962d6d0b851108689e22c21c2be70ec7c86d9fb369b70e786eece44b6464e",
-      "tournament_name": "Rio de Janeiro Challenger 2026",
-      "tournament_group": "Rio de Janeiro Challenger 2026",
-      "tournament_key": "rio de janeiro challenger 2026",
-      "competitor_a": "Oriol Roca Batalla",
-      "competitor_b": "Gonzalo Villanueva",
+      "match_id": "f1e763ac4e69c34baf9db5bd8c8aed50be84ad510f227c0d83f36af66d01f46f",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Nicolas Hollender",
+      "competitor_b": "Lorenzo Claverie",
       "identity_key": [
-        "gonzalo villanueva",
-        "oriol roca batalla"
+        "lorenzo claverie",
+        "nicolas hollender"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "Rio de Janeiro Challenger 2026",
+        "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Oriol Roca Batalla",
-          "Gonzalo Villanueva"
+          "Nicolas Hollender",
+          "Lorenzo Claverie"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -620,23 +607,85 @@
       }
     },
     {
-      "match_id": "2a27878634f7b738268e6189269155126161785c34d84f0589ebdec082938aeb",
+      "match_id": "efd1ba8571034173ef88bd0c57dc6c75c040844eb30a4407a549aace4aa11400",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Radu David Turcanu",
+      "competitor_b": "Alan Magadan",
+      "identity_key": [
+        "alan magadan",
+        "radu david turcanu"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Radu David Turcanu",
+          "Alan Magadan"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "6d79fae824feb12d2c688de58bad90f7adbcb8f3172c850ed5890717af072c1c",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Valerio Aboian",
+      "competitor_b": "Ryan Dickerson",
+      "identity_key": [
+        "ryan dickerson",
+        "valerio aboian"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Valerio Aboian",
+          "Ryan Dickerson"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "453aa4cc3ab38cac792e218f495708818bba06579c859f9f77e80694e6f85b0e",
       "tournament_name": "WTA Limoges 2026",
       "tournament_group": "WTA Limoges 2026",
       "tournament_key": "wta limoges 2026",
-      "competitor_a": "Diana Martynov",
-      "competitor_b": "Tina Nadine Smith",
+      "competitor_a": "Ekaterina Alexandrova",
+      "competitor_b": "Weronika Falkowska",
       "identity_key": [
-        "diana martynov",
-        "tina nadine smith"
+        "ekaterina alexandrova",
+        "weronika falkowska"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "WTA Limoges 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Diana Martynov",
-          "Tina Nadine Smith"
+          "Ekaterina Alexandrova",
+          "Weronika Falkowska"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
