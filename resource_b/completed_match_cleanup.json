@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "94627ddcabe5540b3f254288215343dd58c525b91915a8a780fb313f6bd946a6",
-  "match_count": 25,
+  "master_sha256": "a677c1ff4bf86a360f6587084e2b8293e8f2c9d481d1c70838552cc82d99ae37",
+  "match_count": 27,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -31,7 +31,9 @@
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "6efb5bebf32fa4b0db4533cd8dd81d152e01727d74d5018b5883b5a15aaae5cd",
-        "892ede563661e194293ebc72871645f9dbec96c6242fa4683c3ea9dd674fdca6"
+        "892ede563661e194293ebc72871645f9dbec96c6242fa4683c3ea9dd674fdca6",
+        "8937cb2d01a07c62f6ea230b91b25dc0ce072e52d67b39e62b3f0a2c4f02f4cd",
+        "8d1f9c155bec16f6e6a716ca892e1057194e814913385d705787363a52506f7e"
       ]
     },
     {
@@ -416,6 +418,68 @@
         "competitor_names": [
           "Stefano Travaglia",
           "Oliver Bonding"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "8937cb2d01a07c62f6ea230b91b25dc0ce072e52d67b39e62b3f0a2c4f02f4cd",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Adhithya Ganesan",
+      "competitor_b": "Alan Magadan",
+      "identity_key": [
+        "adhithya ganesan",
+        "alan magadan"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Adhithya Ganesan",
+          "Alan Magadan"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "8d1f9c155bec16f6e6a716ca892e1057194e814913385d705787363a52506f7e",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Alex Hernandez",
+      "competitor_b": "Juan Sebastian Osorio",
+      "identity_key": [
+        "alex hernandez",
+        "juan sebastian osorio"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Alex Hernandez",
+          "Juan Sebastian Osorio"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
