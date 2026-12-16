@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "5e6d322f37ba78194ddd72b95da3b0facecfb3cfaf1e2390cc238a7f9a789a39",
-  "match_count": 17,
+  "master_sha256": "4ed70013fd3f7a4b008df6d288d4689d7aa94b155db70412ae81d745bfc9570b",
+  "match_count": 18,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -21,6 +21,7 @@
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
         "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3",
+        "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5",
         "a7fa021865a90ba7ee3aca7ccf1cac8ba6c62f3b80d05a8808b231238a3521e6"
       ]
     },
@@ -332,6 +333,51 @@
         "player_names": [
           "Tomas Martinez",
           "Franco Ribero"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5",
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_group": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Benjamin Willwerth",
+      "player2": "Buvaysar Gadamauri",
+      "identity_key": [
+        "benjamin willwerth",
+        "buvaysar gadamauri"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Guanzate Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Benjamin Willwerth",
+          "Buvaysar Gadamauri"
         ],
         "require_unique_match": true
       },
