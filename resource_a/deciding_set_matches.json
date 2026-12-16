@@ -2,14 +2,14 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "68d59162e4fbe475302d938fb1851b2238d36bd8f37ab3b62afeb7780e949627",
+  "master_sha256": "72a3c41e8a1e62e1d3f512d1cc7a6d6acf40d69dce59ec9ab325dd3bbc077f0a",
   "match_count": 25,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "241817d665d81fb7a07f5891e54166455144bb773e8cbca51fc5da16e7559938",
-        "38df6d13cbdd9b44602cdfe68cdb93dcab451f75fd40bc1b81036df685f3b219",
+        "7818a9f1b206574e400488f9085d8b7a5feb3df56ca372e6fcba2806899be675",
         "d3a5522ecccea1c5c1b762d84813271af9b028c80d59b26c25e012cf5826d7ad",
         "d4c3b013013e4056c3bcf57871e728d1b827c2e65040815088af467b139c4f84",
         "e725f19023310d0f1e984946397f492500c3d63282a1e11ec1f90c60b3b02d28",
@@ -58,23 +58,23 @@
   ],
   "matches": [
     {
-      "match_id": "38df6d13cbdd9b44602cdfe68cdb93dcab451f75fd40bc1b81036df685f3b219",
+      "match_id": "eb50cb2779c0d3f6f40de093136adf0d5def5ffdf895a8027ec6414936a3c065",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
-      "player1": "Bruno Malacarne",
-      "player2": "Eduardo Ribeiro",
+      "player1": "Francisco Fontes D Amor",
+      "player2": "Thiago Cigarran",
       "identity_key": [
-        "bruno malacarne",
-        "eduardo ribeiro"
+        "francisco fontes d amor",
+        "thiago cigarran"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Blumenau Challenger 2026",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Bruno Malacarne",
-          "Eduardo Ribeiro"
+          "Francisco Fontes D Amor",
+          "Thiago Cigarran"
         ],
         "require_unique_match": true
       },
@@ -103,23 +103,23 @@
       }
     },
     {
-      "match_id": "eb50cb2779c0d3f6f40de093136adf0d5def5ffdf895a8027ec6414936a3c065",
+      "match_id": "7818a9f1b206574e400488f9085d8b7a5feb3df56ca372e6fcba2806899be675",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
-      "player1": "Francisco Fontes D Amor",
-      "player2": "Thiago Cigarran",
+      "player1": "Franco Ribero",
+      "player2": "Eduardo Ribeiro",
       "identity_key": [
-        "francisco fontes d amor",
-        "thiago cigarran"
+        "eduardo ribeiro",
+        "franco ribero"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Blumenau Challenger 2026",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Francisco Fontes D Amor",
-          "Thiago Cigarran"
+          "Franco Ribero",
+          "Eduardo Ribeiro"
         ],
         "require_unique_match": true
       },
