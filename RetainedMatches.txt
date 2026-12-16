@@ -3,7 +3,7 @@ Bruno Malacarne | Eduardo Ribeiro
 Francisco Fontes D Amor | Thiago Cigarran
 Gonzalo Villanueva | Santiago De La Fuente
 Lorenzo Joaquin Rodrigu | Alvaro Guillen Meza
-Oriol Roca Batalla | Nicolas Oliveira
+Oriol Roca Batalla | Pedro Henrique Chabalgo
 Pedro Boscardin Dias | Gabriel Schenekenberg
 Santiago Rodriguez Tave | Federico Aguilar Cardoz
 Vladyslav Orlov | Nicolas Kicker
@@ -15,11 +15,7 @@ Leonardo Rossi | Daniel Rincon
 Stefano Travaglia | Oliver Bonding
 
 === La Paz Challenger 2026 ===
-Adhithya Ganesan | Alan Magadan
-Alex Hernandez | Juan Sebastian Osorio
 Brandon Perez | Mateus Alves
-Bruno Fernandez | Luciano Emanuel Ambrogi
-Preston Brown | Luis Carlos Alvarez Val
 Valerio Aboian | Sergio Luis Hernandez R
 
 === Nonthaburi Challenger 2026 ===
@@ -35,5 +31,4 @@ Ekaterina Alexandrova | Mia Ristic
 Greet Minnen | Maria Timofeeva
 Jessika Ponchet | Anna-Lena Friedsam
 Joanna Garland | Ekaterine Gorgodze
-Lisa Pigato | Liv Boulard
 Shuai Zhang | Vendula Valdmannova

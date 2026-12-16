@@ -2,17 +2,17 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "a9ecb9dc04f19e5434a56578831a0c75f1132bcaba66c2c57e2de0ea4c8c9faf",
-  "match_count": 30,
+  "master_sha256": "94627ddcabe5540b3f254288215343dd58c525b91915a8a780fb313f6bd946a6",
+  "match_count": 25,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "241817d665d81fb7a07f5891e54166455144bb773e8cbca51fc5da16e7559938",
         "38df6d13cbdd9b44602cdfe68cdb93dcab451f75fd40bc1b81036df685f3b219",
-        "541d1167efb99348a3cc8e3a8a69766cd25817253422b604af9caff869fcc221",
         "a4bb73ad0a47003e81cd722af5ab0e1cabe4524181fced13c28c3d8a6b70acbe",
         "d3a5522ecccea1c5c1b762d84813271af9b028c80d59b26c25e012cf5826d7ad",
+        "d4c3b013013e4056c3bcf57871e728d1b827c2e65040815088af467b139c4f84",
         "e725f19023310d0f1e984946397f492500c3d63282a1e11ec1f90c60b3b02d28",
         "eb50cb2779c0d3f6f40de093136adf0d5def5ffdf895a8027ec6414936a3c065",
         "f3c2abba5c25654a6f3194ec6720374991269a41c1f7a3a5a7b8beafd51abc2d"
@@ -31,11 +31,7 @@
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "6efb5bebf32fa4b0db4533cd8dd81d152e01727d74d5018b5883b5a15aaae5cd",
-        "892ede563661e194293ebc72871645f9dbec96c6242fa4683c3ea9dd674fdca6",
-        "8937cb2d01a07c62f6ea230b91b25dc0ce072e52d67b39e62b3f0a2c4f02f4cd",
-        "8d1f9c155bec16f6e6a716ca892e1057194e814913385d705787363a52506f7e",
-        "bc0350af831270984a4aad4695f776a406b1214fe456a70e31d947a99be8caf0",
-        "fb44886760a2d98d2b9a3606597f9238955a4378150d85a3ca7a44f078ff931f"
+        "892ede563661e194293ebc72871645f9dbec96c6242fa4683c3ea9dd674fdca6"
       ]
     },
     {
@@ -51,7 +47,6 @@
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
         "14c254e22105ed9060d8d2ffd7b55b6d95bf763826da1fdac76a134faec53800",
-        "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be",
         "7bb39d80828f76002ad51753797767fa09a876b7b8744d8f47842b9095405eca",
         "af3d154ab4e744cfeba40131b189086ee4228438ecbe813d432571f94ec6ed25",
         "ca454dd535086de5019fdb5614fcccebfd1231a62f1d791a6b68493c015eee4d",
@@ -243,15 +238,15 @@
       }
     },
     {
-      "match_id": "541d1167efb99348a3cc8e3a8a69766cd25817253422b604af9caff869fcc221",
+      "match_id": "d4c3b013013e4056c3bcf57871e728d1b827c2e65040815088af467b139c4f84",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
       "player1": "Oriol Roca Batalla",
-      "player2": "Nicolas Oliveira",
+      "player2": "Pedro Henrique Chabalgo",
       "identity_key": [
-        "nicolas oliveira",
-        "oriol roca batalla"
+        "oriol roca batalla",
+        "pedro henrique chabalgo"
       ],
       "provider": "skyfair247",
       "lookup": {
@@ -259,7 +254,7 @@
         "require_tournament_match_when_provided": true,
         "player_names": [
           "Oriol Roca Batalla",
-          "Nicolas Oliveira"
+          "Pedro Henrique Chabalgo"
         ],
         "require_unique_match": true
       },
@@ -603,96 +598,6 @@
       }
     },
     {
-      "match_id": "8937cb2d01a07c62f6ea230b91b25dc0ce072e52d67b39e62b3f0a2c4f02f4cd",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Adhithya Ganesan",
-      "player2": "Alan Magadan",
-      "identity_key": [
-        "adhithya ganesan",
-        "alan magadan"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Adhithya Ganesan",
-          "Alan Magadan"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "8d1f9c155bec16f6e6a716ca892e1057194e814913385d705787363a52506f7e",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Alex Hernandez",
-      "player2": "Juan Sebastian Osorio",
-      "identity_key": [
-        "alex hernandez",
-        "juan sebastian osorio"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Alex Hernandez",
-          "Juan Sebastian Osorio"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "6efb5bebf32fa4b0db4533cd8dd81d152e01727d74d5018b5883b5a15aaae5cd",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
@@ -710,96 +615,6 @@
         "player_names": [
           "Brandon Perez",
           "Mateus Alves"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "fb44886760a2d98d2b9a3606597f9238955a4378150d85a3ca7a44f078ff931f",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Bruno Fernandez",
-      "player2": "Luciano Emanuel Ambrogi",
-      "identity_key": [
-        "bruno fernandez",
-        "luciano emanuel ambrogi"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Bruno Fernandez",
-          "Luciano Emanuel Ambrogi"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "bc0350af831270984a4aad4695f776a406b1214fe456a70e31d947a99be8caf0",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Preston Brown",
-      "player2": "Luis Carlos Alvarez Val",
-      "identity_key": [
-        "luis carlos alvarez val",
-        "preston brown"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Preston Brown",
-          "Luis Carlos Alvarez Val"
         ],
         "require_unique_match": true
       },
@@ -1295,51 +1110,6 @@
         "player_names": [
           "Joanna Garland",
           "Ekaterine Gorgodze"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Lisa Pigato",
-      "player2": "Liv Boulard",
-      "identity_key": [
-        "lisa pigato",
-        "liv boulard"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Lisa Pigato",
-          "Liv Boulard"
         ],
         "require_unique_match": true
       },
