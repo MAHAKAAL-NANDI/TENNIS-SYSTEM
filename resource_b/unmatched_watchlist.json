@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-16T03:09:22.876326+00:00",
+  "updated_at_utc": "2026-12-16T03:54:24.510182+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -1496,6 +1496,19 @@
       ],
       "first_quarantined_utc": "2026-12-13T14:28:33.451693+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-13T14:28:33.451693+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Vadym Ursu",
+      "player2": "Antoine Ghibaudo",
+      "identity_key": [
+        "antoine ghibaudo",
+        "vadym ursu"
+      ],
+      "first_quarantined_utc": "2026-12-16T03:54:24.510182+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-16T03:54:24.510182+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
