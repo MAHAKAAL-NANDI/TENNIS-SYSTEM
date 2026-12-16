@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "20161d12fd440d103aed897a74fcde6db41bc3b4801897d80cd0e915cbed3e1e",
-  "match_count": 24,
+  "master_sha256": "8f86f22bb7c9f0bc3e055c4c285b00c33df2e623ddb458ac2fefb225ba37319c",
+  "match_count": 23,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -44,7 +44,6 @@
         "00a72d1b92bfaf199bd2a4f7a40ab417dd98f733d2a3746a441046a47c0065a3",
         "14c254e22105ed9060d8d2ffd7b55b6d95bf763826da1fdac76a134faec53800",
         "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be",
-        "96d95abc74cb6eeff53d3369782477d19903b9a9e8157c08a309b4925599fde4",
         "9c3ae871622cdec159839f190e03f83ade0258bfcaa7a83e68c2d2ff49278fae",
         "bf03320a3ca089eb5ac7a1dcb448ddcb5a786fb40bfb7514921d79c76dcb8bc4"
       ]
@@ -751,37 +750,6 @@
         "competitor_names": [
           "Shuai Zhang",
           "Julia Avdeeva"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "96d95abc74cb6eeff53d3369782477d19903b9a9e8157c08a309b4925599fde4",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Tina Nadine Smith",
-      "competitor_b": "Vendula Valdmannova",
-      "identity_key": [
-        "tina nadine smith",
-        "vendula valdmannova"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Tina Nadine Smith",
-          "Vendula Valdmannova"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
