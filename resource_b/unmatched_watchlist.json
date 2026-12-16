@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-16T17:28:31.304045+00:00",
+  "updated_at_utc": "2026-12-16T18:01:57.180198+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -2034,6 +2034,19 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
+      "player1": "Andrey Chepelev",
+      "player2": "Bruno Fernandez",
+      "identity_key": [
+        "andrey chepelev",
+        "bruno fernandez"
+      ],
+      "first_quarantined_utc": "2026-12-16T18:01:57.180198+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-16T18:01:57.180198+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
       "player1": "Brandon Perez",
       "player2": "Manuel Mouilleron Salvo",
       "identity_key": [
@@ -2198,6 +2211,19 @@
       ],
       "first_quarantined_utc": "2026-12-08T17:54:54.193855+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-08T17:54:54.193855+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Juan Pablo Ficovich",
+      "player2": "Lorenzo Claverie",
+      "identity_key": [
+        "juan pablo ficovich",
+        "lorenzo claverie"
+      ],
+      "first_quarantined_utc": "2026-12-16T18:01:57.180198+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-16T18:01:57.180198+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {

@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "4b2714dbade6b07655a6fcdf391ae92b02c73265337c2f83b2e02a1744eeae48",
-  "match_count": 8,
+  "master_sha256": "61b18ada850c4dfca3a55d3349185b1223bfea8fb852f709511893efe09a485f",
+  "match_count": 6,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -17,8 +17,6 @@
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "3a89dc4747645ccf786b0a80b525d5df63adf4128be04bf3d1e50e36ce7d4f98",
-        "4eb656d6fc0bd98e8ccfa60180e86a9a8fd19b119643ab014e22cc40ff9dcfc6",
-        "bb3d8c227375e0ee9ca842041ec5945dd376fac2c2f3261bb9cce936cba19b5f",
         "bc0350af831270984a4aad4695f776a406b1214fe456a70e31d947a99be8caf0"
       ]
     },
@@ -110,68 +108,6 @@
         "competitor_names": [
           "Tomas Martinez",
           "Franco Ribero"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "bb3d8c227375e0ee9ca842041ec5945dd376fac2c2f3261bb9cce936cba19b5f",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Andrey Chepelev",
-      "competitor_b": "Bruno Fernandez",
-      "identity_key": [
-        "andrey chepelev",
-        "bruno fernandez"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Andrey Chepelev",
-          "Bruno Fernandez"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "4eb656d6fc0bd98e8ccfa60180e86a9a8fd19b119643ab014e22cc40ff9dcfc6",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Juan Pablo Ficovich",
-      "competitor_b": "Lorenzo Claverie",
-      "identity_key": [
-        "juan pablo ficovich",
-        "lorenzo claverie"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Juan Pablo Ficovich",
-          "Lorenzo Claverie"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
