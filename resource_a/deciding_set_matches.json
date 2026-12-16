@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "d00a8b35c7825252d60032973bc254d01df8bbec78ff6bb84e1b796af4f8087f",
-  "match_count": 26,
+  "master_sha256": "20161d12fd440d103aed897a74fcde6db41bc3b4801897d80cd0e915cbed3e1e",
+  "match_count": 24,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -36,13 +36,6 @@
         "4eb656d6fc0bd98e8ccfa60180e86a9a8fd19b119643ab014e22cc40ff9dcfc6",
         "bb3d8c227375e0ee9ca842041ec5945dd376fac2c2f3261bb9cce936cba19b5f",
         "bc0350af831270984a4aad4695f776a406b1214fe456a70e31d947a99be8caf0"
-      ]
-    },
-    {
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "match_ids": [
-        "7f70e55c61dbfdeafed199ef25eecebb46a1c951da23849424868074dc49efe1",
-        "d61edb139ccf130428e7a56bde7f304d55f68eb43b45593194019cc4ea89a8f5"
       ]
     },
     {
@@ -841,96 +834,6 @@
         "player_names": [
           "Preston Brown",
           "Luis Carlos Alvarez Val"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "d61edb139ccf130428e7a56bde7f304d55f68eb43b45593194019cc4ea89a8f5",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Robert Strombachs",
-      "player2": "M Rifqi Fitriadi",
-      "identity_key": [
-        "m rifqi fitriadi",
-        "robert strombachs"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Robert Strombachs",
-          "M Rifqi Fitriadi"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "7f70e55c61dbfdeafed199ef25eecebb46a1c951da23849424868074dc49efe1",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Thijs Boogaard",
-      "player2": "Luca Castelnuovo",
-      "identity_key": [
-        "luca castelnuovo",
-        "thijs boogaard"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Thijs Boogaard",
-          "Luca Castelnuovo"
         ],
         "require_unique_match": true
       },
