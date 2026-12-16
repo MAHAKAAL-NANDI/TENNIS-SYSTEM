@@ -1,5 +1,4 @@
 === Blumenau Challenger 2026 ===
-Gonzalo Villanueva | Nicolas Zanellato
 Henrique Ortenblad Nogu | Francisco Fontes D Amor
 Joao Vitor Goncalves Ce | Santiago De La Fuente
 Mateus Goncalves Dos Sa | Pedro Henrique Chabalgo
@@ -8,7 +7,6 @@ Thiago Cigarran | Tsz Fu Wong
 Tomas Martinez | Franco Ribero
 
 === Guanzate Challenger 2026 ===
-Benjamin Willwerth | Buvaysar Gadamauri
 Loann Massard | Giorgio Tabacco
 
 === La Paz Challenger 2026 ===
@@ -19,6 +17,4 @@ Preston Brown | Luis Carlos Alvarez Val
 
 === WTA Limoges 2026 ===
 Amandine Monnot | Jessika Ponchet
-Greet Minnen | Maria Timofeeva
 Lisa Pigato | Liv Boulard
-Sara Sorribes Tormo | Elsa Jacquemot

@@ -2,14 +2,13 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "da4c7e2e85829fa12445be6156bbfe31aa7abf1fb5ccaa1967d6e90725ca2c0d",
-  "match_count": 17,
+  "master_sha256": "0fafb6ab986a8657fdc5b6168587d1fda45996a057413e59b01c5710be517736",
+  "match_count": 13,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "084776af9b1f602c32de7849b3f520f64ef3ea56b524a83d25856310b685e1e1",
-        "18af98f2d4708931c8180d4716b4e5a7c2678ec3802da30bdb50e7a36c19cc2f",
         "1e08719629259a6eab489bf14b11ef68aec75fd00ac503dff486e5c9930f8ff3",
         "2337c3545c60b63b910296d34b1c1639b852e319291a687a4370336df462f2f4",
         "541d1167efb99348a3cc8e3a8a69766cd25817253422b604af9caff869fcc221",
@@ -20,8 +19,7 @@
     {
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
-        "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3",
-        "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5"
+        "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3"
       ]
     },
     {
@@ -37,58 +35,11 @@
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
         "00a72d1b92bfaf199bd2a4f7a40ab417dd98f733d2a3746a441046a47c0065a3",
-        "14c254e22105ed9060d8d2ffd7b55b6d95bf763826da1fdac76a134faec53800",
-        "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be",
-        "bf03320a3ca089eb5ac7a1dcb448ddcb5a786fb40bfb7514921d79c76dcb8bc4"
+        "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be"
       ]
     }
   ],
   "matches": [
-    {
-      "match_id": "18af98f2d4708931c8180d4716b4e5a7c2678ec3802da30bdb50e7a36c19cc2f",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Gonzalo Villanueva",
-      "player2": "Nicolas Zanellato",
-      "identity_key": [
-        "gonzalo villanueva",
-        "nicolas zanellato"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Gonzalo Villanueva",
-          "Nicolas Zanellato"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
     {
       "match_id": "2337c3545c60b63b910296d34b1c1639b852e319291a687a4370336df462f2f4",
       "tournament_name": "Blumenau Challenger 2026",
@@ -332,51 +283,6 @@
         "player_names": [
           "Tomas Martinez",
           "Franco Ribero"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Benjamin Willwerth",
-      "player2": "Buvaysar Gadamauri",
-      "identity_key": [
-        "benjamin willwerth",
-        "buvaysar gadamauri"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Benjamin Willwerth",
-          "Buvaysar Gadamauri"
         ],
         "require_unique_match": true
       },
@@ -675,51 +581,6 @@
       }
     },
     {
-      "match_id": "14c254e22105ed9060d8d2ffd7b55b6d95bf763826da1fdac76a134faec53800",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Greet Minnen",
-      "player2": "Maria Timofeeva",
-      "identity_key": [
-        "greet minnen",
-        "maria timofeeva"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Greet Minnen",
-          "Maria Timofeeva"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be",
       "tournament_name": "WTA Limoges 2026",
       "tournament_group": "WTA Limoges 2026",
@@ -737,51 +598,6 @@
         "player_names": [
           "Lisa Pigato",
           "Liv Boulard"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "bf03320a3ca089eb5ac7a1dcb448ddcb5a786fb40bfb7514921d79c76dcb8bc4",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Sara Sorribes Tormo",
-      "player2": "Elsa Jacquemot",
-      "identity_key": [
-        "elsa jacquemot",
-        "sara sorribes tormo"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Sara Sorribes Tormo",
-          "Elsa Jacquemot"
         ],
         "require_unique_match": true
       },
