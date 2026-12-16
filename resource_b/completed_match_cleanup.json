@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "4ed70013fd3f7a4b008df6d288d4689d7aa94b155db70412ae81d745bfc9570b",
-  "match_count": 18,
+  "master_sha256": "da4c7e2e85829fa12445be6156bbfe31aa7abf1fb5ccaa1967d6e90725ca2c0d",
+  "match_count": 17,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -21,8 +21,7 @@
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
         "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3",
-        "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5",
-        "a7fa021865a90ba7ee3aca7ccf1cac8ba6c62f3b80d05a8808b231238a3521e6"
+        "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5"
       ]
     },
     {
@@ -311,37 +310,6 @@
         "competitor_names": [
           "Loann Massard",
           "Giorgio Tabacco"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "a7fa021865a90ba7ee3aca7ccf1cac8ba6c62f3b80d05a8808b231238a3521e6",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "competitor_a": "Svyatoslav Gulin",
-      "competitor_b": "Peter Makk",
-      "identity_key": [
-        "peter makk",
-        "svyatoslav gulin"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Svyatoslav Gulin",
-          "Peter Makk"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
