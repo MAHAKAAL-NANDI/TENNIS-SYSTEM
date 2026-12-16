@@ -2,15 +2,13 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "0fafb6ab986a8657fdc5b6168587d1fda45996a057413e59b01c5710be517736",
-  "match_count": 13,
+  "master_sha256": "0d225d0220985c5685d21b934b9aac65d5d11153d62df7ac66500bb141f2ca89",
+  "match_count": 10,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "084776af9b1f602c32de7849b3f520f64ef3ea56b524a83d25856310b685e1e1",
-        "1e08719629259a6eab489bf14b11ef68aec75fd00ac503dff486e5c9930f8ff3",
-        "2337c3545c60b63b910296d34b1c1639b852e319291a687a4370336df462f2f4",
         "541d1167efb99348a3cc8e3a8a69766cd25817253422b604af9caff869fcc221",
         "a79c216d3a2d1fc72a14b5013d46df34f7fde25345371f597ac328c0ef95b2ae",
         "d419146a527af35db951c42a21d060fbff442cc76cefd4f270b025008fa3cf5d"
@@ -34,43 +32,11 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "00a72d1b92bfaf199bd2a4f7a40ab417dd98f733d2a3746a441046a47c0065a3",
         "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be"
       ]
     }
   ],
   "matches": [
-    {
-      "match_id": "2337c3545c60b63b910296d34b1c1639b852e319291a687a4370336df462f2f4",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Henrique Ortenblad Nogu",
-      "competitor_b": "Francisco Fontes D Amor",
-      "identity_key": [
-        "francisco fontes d amor",
-        "henrique ortenblad nogu"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Henrique Ortenblad Nogu",
-          "Francisco Fontes D Amor"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
     {
       "match_id": "084776af9b1f602c32de7849b3f520f64ef3ea56b524a83d25856310b685e1e1",
       "tournament_name": "Blumenau Challenger 2026",
@@ -151,37 +117,6 @@
         "competitor_names": [
           "Oriol Roca Batalla",
           "Nicolas Oliveira"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "1e08719629259a6eab489bf14b11ef68aec75fd00ac503dff486e5c9930f8ff3",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Thiago Cigarran",
-      "competitor_b": "Tsz Fu Wong",
-      "identity_key": [
-        "thiago cigarran",
-        "tsz fu wong"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Thiago Cigarran",
-          "Tsz Fu Wong"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -368,37 +303,6 @@
         "competitor_names": [
           "Preston Brown",
           "Luis Carlos Alvarez Val"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "00a72d1b92bfaf199bd2a4f7a40ab417dd98f733d2a3746a441046a47c0065a3",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Amandine Monnot",
-      "competitor_b": "Jessika Ponchet",
-      "identity_key": [
-        "amandine monnot",
-        "jessika ponchet"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Amandine Monnot",
-          "Jessika Ponchet"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
