@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "20161d12fd440d103aed897a74fcde6db41bc3b4801897d80cd0e915cbed3e1e",
-  "match_count": 24,
+  "master_sha256": "b2689c895f42995b2803b379d9115ed80789453f70608ff6c3886ed78eee7cbc",
+  "match_count": 22,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -24,9 +24,7 @@
         "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3",
         "329cf580b26ff139ec538b846937f4282d5797a5bd43cf54997f078bbda8992a",
         "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5",
-        "a7fa021865a90ba7ee3aca7ccf1cac8ba6c62f3b80d05a8808b231238a3521e6",
-        "ddaa810d81c250b1aab0f1e3317b44524c878bb6c2156efaa6244fdd9882711f",
-        "e16ce09e6dfe7aa3dd69b6bd88429d4889e7359cdad0bdb8486cb71c5cebf4bc"
+        "a7fa021865a90ba7ee3aca7ccf1cac8ba6c62f3b80d05a8808b231238a3521e6"
       ]
     },
     {
@@ -429,96 +427,6 @@
         "player_names": [
           "Gabriel Debru",
           "Matisse Bobichon"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "e16ce09e6dfe7aa3dd69b6bd88429d4889e7359cdad0bdb8486cb71c5cebf4bc",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Juan Cruz Martin Manzan",
-      "player2": "Andrea Colombo",
-      "identity_key": [
-        "andrea colombo",
-        "juan cruz martin manzan"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Juan Cruz Martin Manzan",
-          "Andrea Colombo"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "ddaa810d81c250b1aab0f1e3317b44524c878bb6c2156efaa6244fdd9882711f",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Leonardo Rossi",
-      "player2": "Antoine Ghibaudo",
-      "identity_key": [
-        "antoine ghibaudo",
-        "leonardo rossi"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Leonardo Rossi",
-          "Antoine Ghibaudo"
         ],
         "require_unique_match": true
       },

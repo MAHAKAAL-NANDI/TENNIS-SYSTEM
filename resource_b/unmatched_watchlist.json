@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-16T10:02:20.051987+00:00",
+  "updated_at_utc": "2026-12-16T10:48:57.730484+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -1405,6 +1405,32 @@
       ],
       "first_quarantined_utc": "2026-12-13T15:40:40.515078+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-13T15:40:40.515078+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Juan Cruz Martin Manzan",
+      "player2": "Andrea Colombo",
+      "identity_key": [
+        "andrea colombo",
+        "juan cruz martin manzan"
+      ],
+      "first_quarantined_utc": "2026-12-16T10:48:57.730484+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-16T10:48:57.730484+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Leonardo Rossi",
+      "player2": "Antoine Ghibaudo",
+      "identity_key": [
+        "antoine ghibaudo",
+        "leonardo rossi"
+      ],
+      "first_quarantined_utc": "2026-12-16T10:48:57.730484+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-16T10:48:57.730484+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
