@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "5225edea6df2b232476ee10ac5b26be334a99e7506093efa1ccc599ab74d3346",
-  "match_count": 20,
+  "master_sha256": "5e6d322f37ba78194ddd72b95da3b0facecfb3cfaf1e2390cc238a7f9a789a39",
+  "match_count": 17,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -21,8 +21,6 @@
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
         "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3",
-        "329cf580b26ff139ec538b846937f4282d5797a5bd43cf54997f078bbda8992a",
-        "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5",
         "a7fa021865a90ba7ee3aca7ccf1cac8ba6c62f3b80d05a8808b231238a3521e6"
       ]
     },
@@ -41,7 +39,6 @@
         "00a72d1b92bfaf199bd2a4f7a40ab417dd98f733d2a3746a441046a47c0065a3",
         "14c254e22105ed9060d8d2ffd7b55b6d95bf763826da1fdac76a134faec53800",
         "5038de5deadf1bba86b83460059d74b6740f9f35eee60205275d26435ad6c6be",
-        "9c3ae871622cdec159839f190e03f83ade0258bfcaa7a83e68c2d2ff49278fae",
         "bf03320a3ca089eb5ac7a1dcb448ddcb5a786fb40bfb7514921d79c76dcb8bc4"
       ]
     }
@@ -335,96 +332,6 @@
         "player_names": [
           "Tomas Martinez",
           "Franco Ribero"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Benjamin Willwerth",
-      "player2": "Buvaysar Gadamauri",
-      "identity_key": [
-        "benjamin willwerth",
-        "buvaysar gadamauri"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Benjamin Willwerth",
-          "Buvaysar Gadamauri"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "329cf580b26ff139ec538b846937f4282d5797a5bd43cf54997f078bbda8992a",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Gabriel Debru",
-      "player2": "Matisse Bobichon",
-      "identity_key": [
-        "gabriel debru",
-        "matisse bobichon"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Gabriel Debru",
-          "Matisse Bobichon"
         ],
         "require_unique_match": true
       },
@@ -875,51 +782,6 @@
         "player_names": [
           "Sara Sorribes Tormo",
           "Elsa Jacquemot"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "9c3ae871622cdec159839f190e03f83ade0258bfcaa7a83e68c2d2ff49278fae",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Shuai Zhang",
-      "player2": "Julia Avdeeva",
-      "identity_key": [
-        "julia avdeeva",
-        "shuai zhang"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Shuai Zhang",
-          "Julia Avdeeva"
         ],
         "require_unique_match": true
       },
