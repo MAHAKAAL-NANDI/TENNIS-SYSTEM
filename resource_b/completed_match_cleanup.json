@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "1b701edd58a97124903c7cca18231acf8337fecc415f60e5d38966de769f8ccb",
-  "match_count": 28,
+  "master_sha256": "4c56b238c04a292a1c26979398ae6f8aada1c97ef1d8274522ccfffc42e29673",
+  "match_count": 27,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -43,8 +43,7 @@
       "match_ids": [
         "080986adbbc2a6ef60ca6cd38a89c7a766d8a70107363385a8f2be547daa2764",
         "7f70e55c61dbfdeafed199ef25eecebb46a1c951da23849424868074dc49efe1",
-        "afddf7a63a2dd9b647ef5831c1991d281c7c913e96b428bbec8c8b1b5b016a10",
-        "d61edb139ccf130428e7a56bde7f304d55f68eb43b45593194019cc4ea89a8f5"
+        "afddf7a63a2dd9b647ef5831c1991d281c7c913e96b428bbec8c8b1b5b016a10"
       ]
     },
     {
@@ -636,37 +635,6 @@
         "competitor_names": [
           "James Kent Trotter",
           "Yaroslav Demin"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "d61edb139ccf130428e7a56bde7f304d55f68eb43b45593194019cc4ea89a8f5",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Robert Strombachs",
-      "competitor_b": "M Rifqi Fitriadi",
-      "identity_key": [
-        "m rifqi fitriadi",
-        "robert strombachs"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Robert Strombachs",
-          "M Rifqi Fitriadi"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
