@@ -2,22 +2,15 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "0d225d0220985c5685d21b934b9aac65d5d11153d62df7ac66500bb141f2ca89",
-  "match_count": 10,
+  "master_sha256": "4b2714dbade6b07655a6fcdf391ae92b02c73265337c2f83b2e02a1744eeae48",
+  "match_count": 8,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
-        "084776af9b1f602c32de7849b3f520f64ef3ea56b524a83d25856310b685e1e1",
         "541d1167efb99348a3cc8e3a8a69766cd25817253422b604af9caff869fcc221",
         "a79c216d3a2d1fc72a14b5013d46df34f7fde25345371f597ac328c0ef95b2ae",
         "d419146a527af35db951c42a21d060fbff442cc76cefd4f270b025008fa3cf5d"
-      ]
-    },
-    {
-      "tournament_name": "Guanzate Challenger 2026",
-      "match_ids": [
-        "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3"
       ]
     },
     {
@@ -37,37 +30,6 @@
     }
   ],
   "matches": [
-    {
-      "match_id": "084776af9b1f602c32de7849b3f520f64ef3ea56b524a83d25856310b685e1e1",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Joao Vitor Goncalves Ce",
-      "competitor_b": "Santiago De La Fuente",
-      "identity_key": [
-        "joao vitor goncalves ce",
-        "santiago de la fuente"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Joao Vitor Goncalves Ce",
-          "Santiago De La Fuente"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
     {
       "match_id": "d419146a527af35db951c42a21d060fbff442cc76cefd4f270b025008fa3cf5d",
       "tournament_name": "Blumenau Challenger 2026",
@@ -148,37 +110,6 @@
         "competitor_names": [
           "Tomas Martinez",
           "Franco Ribero"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "competitor_a": "Loann Massard",
-      "competitor_b": "Giorgio Tabacco",
-      "identity_key": [
-        "giorgio tabacco",
-        "loann massard"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Loann Massard",
-          "Giorgio Tabacco"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
