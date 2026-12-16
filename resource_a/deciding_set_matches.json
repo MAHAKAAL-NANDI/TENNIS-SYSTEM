@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "1b701edd58a97124903c7cca18231acf8337fecc415f60e5d38966de769f8ccb",
-  "match_count": 28,
+  "master_sha256": "f8fd091dada3b68c7e14967f1133bdee80b80647e395b490c007e9dafe5adaca",
+  "match_count": 29,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -24,6 +24,7 @@
         "1fdb5b8b3ab9e3f1fb9e58531c20e510f01f792206e1222fe920f039bd6054a3",
         "329cf580b26ff139ec538b846937f4282d5797a5bd43cf54997f078bbda8992a",
         "35c6b988a15767c7ba22b601fb5ff59e6cf1c82a6fd545414456c8ac33c162b5",
+        "4526325fb63d21fb13b6edc453b5d769b15a907c42107e7faff9045dcde3b4f6",
         "a7fa021865a90ba7ee3aca7ccf1cac8ba6c62f3b80d05a8808b231238a3521e6",
         "ddaa810d81c250b1aab0f1e3317b44524c878bb6c2156efaa6244fdd9882711f",
         "e16ce09e6dfe7aa3dd69b6bd88429d4889e7359cdad0bdb8486cb71c5cebf4bc"
@@ -663,6 +664,51 @@
         "player_names": [
           "Svyatoslav Gulin",
           "Peter Makk"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "4526325fb63d21fb13b6edc453b5d769b15a907c42107e7faff9045dcde3b4f6",
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_group": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Vadym Ursu",
+      "player2": "Antoine Ghibaudo",
+      "identity_key": [
+        "antoine ghibaudo",
+        "vadym ursu"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Guanzate Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Vadym Ursu",
+          "Antoine Ghibaudo"
         ],
         "require_unique_match": true
       },
