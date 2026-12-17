@@ -45,6 +45,21 @@ class SkyfairSnapshotTests(unittest.TestCase):
         self.assertFalse(is_deciding_set_started(completed))
         self.assertTrue(is_confirmed_finished(completed))
 
+    def test_live_deciding_set_already_underway_is_eligible_for_late_recovery(self):
+        progressed = parse_skyfair_lines([
+            "Billy Harris | Ognjen Milic | live | 1-1 | 6-4,3-6,2-2 | ATP Test"
+        ])[0]
+        between_sets = parse_skyfair_lines([
+            "Billy Harris | Ognjen Milic | live | 1-1 | 6-4,3-6 | ATP Test"
+        ])[0]
+        completed = parse_skyfair_lines([
+            "Billy Harris | Ognjen Milic | finished | 2-1 | 6-4,3-6,6-4 | ATP Test"
+        ])[0]
+        self.assertFalse(is_deciding_set_started(progressed))
+        self.assertTrue(is_deciding_set_in_progress(progressed))
+        self.assertFalse(is_deciding_set_in_progress(between_sets))
+        self.assertFalse(is_deciding_set_in_progress(completed))
+
     def test_best_of_five_next_gen_finals_never_triggers_bo3_deciding_alert(self):
         between = parse_skyfair_lines([
             "Federico Cina | Darwin Blanch | live | 1-1 | 4-2,2-4,0-0 | ATP Next Gen Finals 2026"
