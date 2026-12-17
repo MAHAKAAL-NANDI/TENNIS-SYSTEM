@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "94e9200eaa23ec99812139fda74f8a6e40e827bc388722398893df8432ca11c3",
-  "match_count": 23,
+  "master_sha256": "dd81f7ec3bde65b520b87d737457bb77e56688f99e5f1cf5cb8fc3268a57e1e4",
+  "match_count": 22,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -38,7 +38,6 @@
     {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
-        "a6347bd5bc09a6f81f2d091cc97974d91f7dd461c2ab308d70ede5f272baf6f3",
         "fb9659f0d710519e8630cdfc79239390c2bc24a3d0ceb1da54ed5aff5ecfa406"
       ]
     },
@@ -507,37 +506,6 @@
         "competitor_names": [
           "Valerio Aboian",
           "Sergio Luis Hernandez R"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "a6347bd5bc09a6f81f2d091cc97974d91f7dd461c2ab308d70ede5f272baf6f3",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Billy Harris",
-      "competitor_b": "Ognjen Milic",
-      "identity_key": [
-        "billy harris",
-        "ognjen milic"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Billy Harris",
-          "Ognjen Milic"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
