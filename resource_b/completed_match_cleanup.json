@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "f47c49137dd86a5807c6e2390a655d3ee0fc56b0496c00620f01a413ea76f2dc",
-  "match_count": 16,
+  "master_sha256": "e0d4fe38351f4f3b3724cf1efead1f4d011b20729f93ab1b9509d70fa84490b7",
+  "match_count": 15,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -35,7 +35,6 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "7bb39d80828f76002ad51753797767fa09a876b7b8744d8f47842b9095405eca",
         "ca454dd535086de5019fdb5614fcccebfd1231a62f1d791a6b68493c015eee4d",
         "dbb954c9e1439657ac9406eedf7b5551a1bc463bdb17f5f2ff1cabba330ffce6",
         "f8c1791fa218c8bfaae044c3a88e263f1310e90f0e3e249626ba6084e6d3ad61"
@@ -433,37 +432,6 @@
         "competitor_names": [
           "Alice Tubello",
           "Sara Sorribes Tormo"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "7bb39d80828f76002ad51753797767fa09a876b7b8744d8f47842b9095405eca",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Aneta Kucmova",
-      "competitor_b": "Jenny Lim",
-      "identity_key": [
-        "aneta kucmova",
-        "jenny lim"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Aneta Kucmova",
-          "Jenny Lim"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
