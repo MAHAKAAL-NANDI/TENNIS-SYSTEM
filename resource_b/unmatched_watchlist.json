@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-17T20:15:52.607614+00:00",
+  "updated_at_utc": "2026-12-17T20:53:36.284339+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -422,6 +422,19 @@
     {
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
+      "player1": "Lorenzo Joaquin Rodrigu",
+      "player2": "Alvaro Guillen Meza",
+      "identity_key": [
+        "alvaro guillen meza",
+        "lorenzo joaquin rodrigu"
+      ],
+      "first_quarantined_utc": "2026-12-17T20:53:36.284339+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-17T20:53:36.284339+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
       "player1": "Mateus Goncalves Dos Sa",
       "player2": "Luiz Felipe Oliveira Si",
       "identity_key": [
@@ -586,6 +599,19 @@
       ],
       "first_quarantined_utc": "2026-12-15T18:18:23.226328+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-15T18:18:23.226328+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Vladyslav Orlov",
+      "player2": "Nicolas Kicker",
+      "identity_key": [
+        "nicolas kicker",
+        "vladyslav orlov"
+      ],
+      "first_quarantined_utc": "2026-12-17T20:53:36.284339+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-17T20:53:36.284339+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -2133,6 +2159,19 @@
       ],
       "first_quarantined_utc": "2026-12-09T18:44:24.434025+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-09T18:44:24.434025+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Alex Hernandez",
+      "player2": "Juan Sebastian Osorio",
+      "identity_key": [
+        "alex hernandez",
+        "juan sebastian osorio"
+      ],
+      "first_quarantined_utc": "2026-12-17T20:53:36.284339+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-17T20:53:36.284339+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
