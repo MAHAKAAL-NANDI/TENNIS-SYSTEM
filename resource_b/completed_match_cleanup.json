@@ -2,12 +2,13 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "a579793838c363e2c95d5b7399a2bca07b30d9adf4a95abb677f8432211179f7",
-  "match_count": 19,
+  "master_sha256": "ddf5578e165961087ca16c8fcc88d774ac5df322c14e3323a8ad9ef2109c1912",
+  "match_count": 20,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
+        "6bd4f6a677b2253d5236a174892ebe16f80102c6120839e826d18f66379623db",
         "7618942488bbad5c755a56e08b61f6ea3dba3fe8f8e71288cd56195399e08190",
         "aac7ee3f98e3c4280c94d3a634379dde475fd52dcf66f6e92bfc92b55fec534f",
         "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae"
@@ -100,6 +101,37 @@
         "competitor_names": [
           "Oriol Roca Batalla",
           "Eduardo Ribeiro"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "6bd4f6a677b2253d5236a174892ebe16f80102c6120839e826d18f66379623db",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Pedro Boscardin Dias",
+      "competitor_b": "Nicolas Kicker",
+      "identity_key": [
+        "nicolas kicker",
+        "pedro boscardin dias"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Pedro Boscardin Dias",
+          "Nicolas Kicker"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
