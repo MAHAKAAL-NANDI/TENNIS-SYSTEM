@@ -1,7 +1,5 @@
 === Blumenau Challenger 2026 ===
-Francisco Fontes D Amor | Thiago Cigarran
 Franco Ribero | Eduardo Ribeiro
-Gonzalo Villanueva | Santiago De La Fuente
 Lorenzo Joaquin Rodrigu | Alvaro Guillen Meza
 Oriol Roca Batalla | Pedro Henrique Chabalgo
 Vladyslav Orlov | Nicolas Kicker
@@ -14,4 +12,3 @@ Valerio Aboian | Sergio Luis Hernandez R
 
 === WTA Limoges 2026 ===
 Alice Tubello | Sara Sorribes Tormo
-Ekaterina Alexandrova | Mia Ristic

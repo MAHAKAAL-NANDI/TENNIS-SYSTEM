@@ -2,18 +2,16 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "75af17a2755c2251fa4ee68ec0de3218361a0d7ff45c2a31f4b0e087b8110bf6",
-  "match_count": 12,
+  "master_sha256": "374eb817053e48d81d50682869136c5040e0117f250947454a46d0134fc24718",
+  "match_count": 9,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
-        "241817d665d81fb7a07f5891e54166455144bb773e8cbca51fc5da16e7559938",
         "7818a9f1b206574e400488f9085d8b7a5feb3df56ca372e6fcba2806899be675",
         "d3a5522ecccea1c5c1b762d84813271af9b028c80d59b26c25e012cf5826d7ad",
         "d4c3b013013e4056c3bcf57871e728d1b827c2e65040815088af467b139c4f84",
-        "e725f19023310d0f1e984946397f492500c3d63282a1e11ec1f90c60b3b02d28",
-        "eb50cb2779c0d3f6f40de093136adf0d5def5ffdf895a8027ec6414936a3c065"
+        "e725f19023310d0f1e984946397f492500c3d63282a1e11ec1f90c60b3b02d28"
       ]
     },
     {
@@ -28,57 +26,11 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "ca454dd535086de5019fdb5614fcccebfd1231a62f1d791a6b68493c015eee4d",
         "dbb954c9e1439657ac9406eedf7b5551a1bc463bdb17f5f2ff1cabba330ffce6"
       ]
     }
   ],
   "matches": [
-    {
-      "match_id": "eb50cb2779c0d3f6f40de093136adf0d5def5ffdf895a8027ec6414936a3c065",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Francisco Fontes D Amor",
-      "player2": "Thiago Cigarran",
-      "identity_key": [
-        "francisco fontes d amor",
-        "thiago cigarran"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Francisco Fontes D Amor",
-          "Thiago Cigarran"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
     {
       "match_id": "7818a9f1b206574e400488f9085d8b7a5feb3df56ca372e6fcba2806899be675",
       "tournament_name": "Blumenau Challenger 2026",
@@ -97,51 +49,6 @@
         "player_names": [
           "Franco Ribero",
           "Eduardo Ribeiro"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "241817d665d81fb7a07f5891e54166455144bb773e8cbca51fc5da16e7559938",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Gonzalo Villanueva",
-      "player2": "Santiago De La Fuente",
-      "identity_key": [
-        "gonzalo villanueva",
-        "santiago de la fuente"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Gonzalo Villanueva",
-          "Santiago De La Fuente"
         ],
         "require_unique_match": true
       },
@@ -502,51 +409,6 @@
         "player_names": [
           "Alice Tubello",
           "Sara Sorribes Tormo"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "ca454dd535086de5019fdb5614fcccebfd1231a62f1d791a6b68493c015eee4d",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Ekaterina Alexandrova",
-      "player2": "Mia Ristic",
-      "identity_key": [
-        "ekaterina alexandrova",
-        "mia ristic"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Ekaterina Alexandrova",
-          "Mia Ristic"
         ],
         "require_unique_match": true
       },
