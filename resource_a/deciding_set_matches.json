@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "374eb817053e48d81d50682869136c5040e0117f250947454a46d0134fc24718",
-  "match_count": 9,
+  "master_sha256": "89f455685738dc2ebef3961a39fe3c152fa0c0e71516efd2c8f0f1736b56ffa7",
+  "match_count": 8,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -17,7 +17,6 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
-        "6efb5bebf32fa4b0db4533cd8dd81d152e01727d74d5018b5883b5a15aaae5cd",
         "892ede563661e194293ebc72871645f9dbec96c6242fa4683c3ea9dd674fdca6",
         "8937cb2d01a07c62f6ea230b91b25dc0ce072e52d67b39e62b3f0a2c4f02f4cd",
         "8d1f9c155bec16f6e6a716ca892e1057194e814913385d705787363a52506f7e"
@@ -274,51 +273,6 @@
         "player_names": [
           "Alex Hernandez",
           "Juan Sebastian Osorio"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "6efb5bebf32fa4b0db4533cd8dd81d152e01727d74d5018b5883b5a15aaae5cd",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Brandon Perez",
-      "player2": "Mateus Alves",
-      "identity_key": [
-        "brandon perez",
-        "mateus alves"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Brandon Perez",
-          "Mateus Alves"
         ],
         "require_unique_match": true
       },
