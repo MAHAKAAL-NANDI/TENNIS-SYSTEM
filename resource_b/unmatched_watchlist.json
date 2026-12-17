@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-17T21:31:35.479452+00:00",
+  "updated_at_utc": "2026-12-17T22:06:27.488776+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -482,19 +482,6 @@
       ],
       "first_quarantined_utc": "2026-12-17T19:03:45.573562+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-17T19:03:45.573562+00:00",
-      "status": "feed_absent_not_confirmed_finished"
-    },
-    {
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Pedro Boscardin Dias",
-      "player2": "Gabriel Schenekenberg",
-      "identity_key": [
-        "gabriel schenekenberg",
-        "pedro boscardin dias"
-      ],
-      "first_quarantined_utc": "2026-12-16T22:08:32.665303+00:00",
-      "last_seen_in_retained_watchlist_utc": "2026-12-16T22:08:32.665303+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {

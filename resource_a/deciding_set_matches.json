@@ -2,13 +2,14 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "a579793838c363e2c95d5b7399a2bca07b30d9adf4a95abb677f8432211179f7",
-  "match_count": 19,
+  "master_sha256": "68739f929b97bbacfbdc533cd62403edd37fa38673a866f855c5e4a3a44e406e",
+  "match_count": 20,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "7618942488bbad5c755a56e08b61f6ea3dba3fe8f8e71288cd56195399e08190",
+        "a4bb73ad0a47003e81cd722af5ab0e1cabe4524181fced13c28c3d8a6b70acbe",
         "aac7ee3f98e3c4280c94d3a634379dde475fd52dcf66f6e92bfc92b55fec534f",
         "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae"
       ]
@@ -114,6 +115,51 @@
         "player_names": [
           "Oriol Roca Batalla",
           "Eduardo Ribeiro"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "a4bb73ad0a47003e81cd722af5ab0e1cabe4524181fced13c28c3d8a6b70acbe",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Pedro Boscardin Dias",
+      "player2": "Gabriel Schenekenberg",
+      "identity_key": [
+        "gabriel schenekenberg",
+        "pedro boscardin dias"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Pedro Boscardin Dias",
+          "Gabriel Schenekenberg"
         ],
         "require_unique_match": true
       },
