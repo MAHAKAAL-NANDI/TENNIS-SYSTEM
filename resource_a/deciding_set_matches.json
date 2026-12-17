@@ -2,7 +2,7 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "4a47780181f7df30ca8e332d12f46a30a88f920470d3dae48652691979822396",
+  "master_sha256": "dd582ca8b60229971c224c420d3d7e34ff5cea5e2d369cf274481daffc09f12f",
   "match_count": 20,
   "tournament_groups": [
     {
@@ -10,6 +10,7 @@
       "match_ids": [
         "7618942488bbad5c755a56e08b61f6ea3dba3fe8f8e71288cd56195399e08190",
         "d3a5522ecccea1c5c1b762d84813271af9b028c80d59b26c25e012cf5826d7ad",
+        "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae",
         "e725f19023310d0f1e984946397f492500c3d63282a1e11ec1f90c60b3b02d28"
       ]
     },
@@ -26,7 +27,6 @@
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "080888a1924933b55f27002626fae2fbd3b257a0f85af5b8a5b4bdc900d5d1ca",
-        "8937cb2d01a07c62f6ea230b91b25dc0ce072e52d67b39e62b3f0a2c4f02f4cd",
         "8d1f9c155bec16f6e6a716ca892e1057194e814913385d705787363a52506f7e",
         "f34d07975bfe48f897684b3f2ce99262d1c6a7f19aac1a195ed88c22e07b304a",
         "fb44886760a2d98d2b9a3606597f9238955a4378150d85a3ca7a44f078ff931f"
@@ -70,6 +70,51 @@
         "player_names": [
           "Lorenzo Joaquin Rodrigu",
           "Alvaro Guillen Meza"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Oriol Roca Batalla",
+      "player2": "Eduardo Ribeiro",
+      "identity_key": [
+        "eduardo ribeiro",
+        "oriol roca batalla"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Oriol Roca Batalla",
+          "Eduardo Ribeiro"
         ],
         "require_unique_match": true
       },
@@ -340,51 +385,6 @@
         "player_names": [
           "Svyatoslav Gulin",
           "Buvaysar Gadamauri"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "8937cb2d01a07c62f6ea230b91b25dc0ce072e52d67b39e62b3f0a2c4f02f4cd",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Adhithya Ganesan",
-      "player2": "Alan Magadan",
-      "identity_key": [
-        "adhithya ganesan",
-        "alan magadan"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Adhithya Ganesan",
-          "Alan Magadan"
         ],
         "require_unique_match": true
       },
