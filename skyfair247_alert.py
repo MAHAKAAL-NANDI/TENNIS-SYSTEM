@@ -404,7 +404,7 @@ def diagnose_live_feed(board):
     })
     for source in board:
         eligible = is_deciding_set_started(source)
-        late_recovery = False
+        late_recovery = is_deciding_set_in_progress(source) and not eligible
         _diagnostic_record({
             "event": "LIVE_FEED_MATCH",
             "event_id": source.source_event_id,
@@ -414,7 +414,7 @@ def diagnose_live_feed(board):
             "sets": source.sets,
             "raw_score": source.raw_score,
             "deciding_set_start": eligible,
-            "late_recovery_eligible": False,
+            "late_recovery_eligible": late_recovery,
         })
 
 
@@ -652,7 +652,8 @@ def scan_once(dry_run=False, volume_monitor=None):
             f"{len(delivery_failures)} Telegram delivery/edit operation(s) failed or had uncertain outcomes; "
             "see TELEGRAM_DELIVERY_FAILURE_SUMMARY above."
         )
-    return sum(1 for source in eligible if is_deciding_set_started(source))
+    # Count both opening alerts and explicitly labelled late-recovery alerts.
+    return len(eligible)
 
 
 def main():
