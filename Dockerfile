@@ -7,6 +7,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     VOLUME_UPDATE_SECONDS=120
 WORKDIR /app
 COPY . .
-RUN python -m py_compile skyfair247_source.py skyfair247_alert.py odds_api_tennis_volume.py tennis_betfair_volume.py match_identity.py \
- && python -m unittest -v test_skyfair247_source.py test_match_identity.py test_resource_a_matching.py test_alert_delivery.py test_full_feed_monitoring.py test_odds_api_tennis_volume.py
+# Keep image construction limited to syntax validation. The full test suite
+# is run separately in CI, not during Railway's production image build.
+RUN python -m py_compile skyfair247_source.py skyfair247_alert.py odds_api_tennis_volume.py tennis_betfair_volume.py match_identity.py
 CMD ["python", "skyfair247_alert.py"]
