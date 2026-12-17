@@ -23,7 +23,7 @@ class FullFeedMonitoringTests(unittest.TestCase):
             raw_payload={},
         )
 
-    def test_scan_alerts_only_at_exact_deciding_set_opening(self):
+    def test_scan_alerts_at_deciding_set_opening_and_recovers_late_detection(self):
         qualifying = self.match("event-qualifies", "(1) 0 - 0 (1)")
         progressed = self.match("event-progressed", "(1) 2 - 0 (1)")
         with tempfile.TemporaryDirectory() as folder:
@@ -34,15 +34,16 @@ class FullFeedMonitoringTests(unittest.TestCase):
                 patch("skyfair247_alert.diagnose_live_feed"),
                 patch("skyfair247_alert.telegram_send") as send,
             ):
-                self.assertEqual(scan_once(), 1)
-                self.assertEqual(send.call_count, 1)
+                self.assertEqual(scan_once(), 2)
+                self.assertEqual(send.call_count, 2)
                 messages = [call.args[0] for call in send.call_args_list]
                 self.assertIn("🎾 DECIDING SET STARTED", messages[0])
-                self.assertIn("Sets: 1-1\nLive score:", messages[0])
+                self.assertIn("🎾 DECIDING SET IN PROGRESS (LATE DETECTION)", messages[1])
+                self.assertIn("Sets: 1-1\\nLive score:", messages[0])
                 state = json.loads(state_path.read_text(encoding="utf-8"))
                 self.assertEqual(
                     set(state["deciding_set_alerted_event_ids"]),
-                    {"event-qualifies"},
+                    {"event-qualifies", "event-progressed"},
                 )
 
     def test_same_feed_event_is_not_sent_twice(self):
