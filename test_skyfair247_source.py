@@ -178,6 +178,7 @@ class SkyfairSnapshotTests(unittest.TestCase):
                "eventId":"123","isInPlay":1,"score":"(1) 1 - 0 (1)"}
         match = parse_live_rows([row])[0]
         self.assertFalse(is_deciding_set_started(match))
+        self.assertTrue(is_deciding_set_in_progress(match))
 
     def test_live_api_requires_terminal_set_count_for_cleanup(self):
         rows = [
