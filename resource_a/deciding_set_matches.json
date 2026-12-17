@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "e0d4fe38351f4f3b3724cf1efead1f4d011b20729f93ab1b9509d70fa84490b7",
-  "match_count": 15,
+  "master_sha256": "720a18b3c6b7d943dd4756ef4a855427b30285b3eab9192ab80a5244b8f433d9",
+  "match_count": 12,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -18,12 +18,6 @@
       ]
     },
     {
-      "tournament_name": "Guanzate Challenger 2026",
-      "match_ids": [
-        "ffd3877d5630ca641e7c73100a35211664e6c8d546502bde95f68568e9bed0af"
-      ]
-    },
-    {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "6efb5bebf32fa4b0db4533cd8dd81d152e01727d74d5018b5883b5a15aaae5cd",
@@ -35,9 +29,7 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "ca454dd535086de5019fdb5614fcccebfd1231a62f1d791a6b68493c015eee4d",
-        "dbb954c9e1439657ac9406eedf7b5551a1bc463bdb17f5f2ff1cabba330ffce6",
-        "f8c1791fa218c8bfaae044c3a88e263f1310e90f0e3e249626ba6084e6d3ad61"
+        "dbb954c9e1439657ac9406eedf7b5551a1bc463bdb17f5f2ff1cabba330ffce6"
       ]
     }
   ],
@@ -358,51 +350,6 @@
       }
     },
     {
-      "match_id": "ffd3877d5630ca641e7c73100a35211664e6c8d546502bde95f68568e9bed0af",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Stefano Travaglia",
-      "player2": "Oliver Bonding",
-      "identity_key": [
-        "oliver bonding",
-        "stefano travaglia"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Stefano Travaglia",
-          "Oliver Bonding"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "8937cb2d01a07c62f6ea230b91b25dc0ce072e52d67b39e62b3f0a2c4f02f4cd",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
@@ -600,96 +547,6 @@
         "player_names": [
           "Alice Tubello",
           "Sara Sorribes Tormo"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "ca454dd535086de5019fdb5614fcccebfd1231a62f1d791a6b68493c015eee4d",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Ekaterina Alexandrova",
-      "player2": "Mia Ristic",
-      "identity_key": [
-        "ekaterina alexandrova",
-        "mia ristic"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Ekaterina Alexandrova",
-          "Mia Ristic"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "f8c1791fa218c8bfaae044c3a88e263f1310e90f0e3e249626ba6084e6d3ad61",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Jessika Ponchet",
-      "player2": "Anna-Lena Friedsam",
-      "identity_key": [
-        "anna lena friedsam",
-        "jessika ponchet"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Jessika Ponchet",
-          "Anna-Lena Friedsam"
         ],
         "require_unique_match": true
       },
