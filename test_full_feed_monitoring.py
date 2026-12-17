@@ -39,7 +39,7 @@ class FullFeedMonitoringTests(unittest.TestCase):
                 messages = [call.args[0] for call in send.call_args_list]
                 self.assertIn("🎾 DECIDING SET STARTED", messages[0])
                 self.assertIn("🎾 DECIDING SET IN PROGRESS (LATE DETECTION)", messages[1])
-                self.assertIn("Sets: 1-1\\nLive score:", messages[0])
+                self.assertIn("Sets: 1-1\nLive score:", messages[0])
                 state = json.loads(state_path.read_text(encoding="utf-8"))
                 self.assertEqual(
                     set(state["deciding_set_alerted_event_ids"]),
