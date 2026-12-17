@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-17T09:21:17.853834+00:00",
+  "updated_at_utc": "2026-12-17T10:14:59.791522+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -1502,6 +1502,19 @@
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_key": "guanzate challenger 2026",
       "player1": "Juan Cruz Martin Manzan",
+      "player2": "Alec Deckers",
+      "identity_key": [
+        "alec deckers",
+        "juan cruz martin manzan"
+      ],
+      "first_quarantined_utc": "2026-12-17T10:14:59.791522+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-17T10:14:59.791522+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Juan Cruz Martin Manzan",
       "player2": "Andrea Colombo",
       "identity_key": [
         "andrea colombo",
@@ -1522,6 +1535,19 @@
       ],
       "first_quarantined_utc": "2026-12-16T10:48:57.730484+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-16T10:48:57.730484+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Leonardo Rossi",
+      "player2": "Daniel Rincon",
+      "identity_key": [
+        "daniel rincon",
+        "leonardo rossi"
+      ],
+      "first_quarantined_utc": "2026-12-17T10:14:59.791522+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-17T10:14:59.791522+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -1626,6 +1652,19 @@
       ],
       "first_quarantined_utc": "2026-12-16T12:13:26.207650+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-16T12:13:26.207650+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Stefano Travaglia",
+      "player2": "Oliver Bonding",
+      "identity_key": [
+        "oliver bonding",
+        "stefano travaglia"
+      ],
+      "first_quarantined_utc": "2026-12-17T10:14:59.791522+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-17T10:14:59.791522+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {

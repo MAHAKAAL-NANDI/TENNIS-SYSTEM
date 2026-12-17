@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "dd81f7ec3bde65b520b87d737457bb77e56688f99e5f1cf5cb8fc3268a57e1e4",
-  "match_count": 22,
+  "master_sha256": "c76518ce6ef82b3ff905c1970f298595eb10b323876d9e6a656d1de074d3287c",
+  "match_count": 19,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -20,10 +20,7 @@
     {
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
-        "7fe45bec1c36cf99746bc48b486627db440e9ba6712a68960d81bd08359fd421",
-        "8952cfc73c3fcae9406e287a9ef6fd7299c49c99cab6c160e3d31720c6d8c911",
-        "a3182a876076934025b98fd190abe674f14900b43fa623a36b53e7c392573ca3",
-        "ffd3877d5630ca641e7c73100a35211664e6c8d546502bde95f68568e9bed0af"
+        "8952cfc73c3fcae9406e287a9ef6fd7299c49c99cab6c160e3d31720c6d8c911"
       ]
     },
     {
@@ -387,141 +384,6 @@
         "player_names": [
           "Federico Iannaccone",
           "Alejo Sanchez Quilez"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "a3182a876076934025b98fd190abe674f14900b43fa623a36b53e7c392573ca3",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Juan Cruz Martin Manzan",
-      "player2": "Alec Deckers",
-      "identity_key": [
-        "alec deckers",
-        "juan cruz martin manzan"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Juan Cruz Martin Manzan",
-          "Alec Deckers"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "7fe45bec1c36cf99746bc48b486627db440e9ba6712a68960d81bd08359fd421",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Leonardo Rossi",
-      "player2": "Daniel Rincon",
-      "identity_key": [
-        "daniel rincon",
-        "leonardo rossi"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Leonardo Rossi",
-          "Daniel Rincon"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "ffd3877d5630ca641e7c73100a35211664e6c8d546502bde95f68568e9bed0af",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Stefano Travaglia",
-      "player2": "Oliver Bonding",
-      "identity_key": [
-        "oliver bonding",
-        "stefano travaglia"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Stefano Travaglia",
-          "Oliver Bonding"
         ],
         "require_unique_match": true
       },
