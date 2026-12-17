@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "c76518ce6ef82b3ff905c1970f298595eb10b323876d9e6a656d1de074d3287c",
-  "match_count": 19,
+  "master_sha256": "321203eb6fffd78949309c6f2be6818951ab40c7c2a3d1919746eceae393cafa",
+  "match_count": 18,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -20,7 +20,8 @@
     {
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
-        "8952cfc73c3fcae9406e287a9ef6fd7299c49c99cab6c160e3d31720c6d8c911"
+        "a3182a876076934025b98fd190abe674f14900b43fa623a36b53e7c392573ca3",
+        "ffd3877d5630ca641e7c73100a35211664e6c8d546502bde95f68568e9bed0af"
       ]
     },
     {
@@ -33,16 +34,9 @@
       ]
     },
     {
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "match_ids": [
-        "fb9659f0d710519e8630cdfc79239390c2bc24a3d0ceb1da54ed5aff5ecfa406"
-      ]
-    },
-    {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
         "7bb39d80828f76002ad51753797767fa09a876b7b8744d8f47842b9095405eca",
-        "af3d154ab4e744cfeba40131b189086ee4228438ecbe813d432571f94ec6ed25",
         "ca454dd535086de5019fdb5614fcccebfd1231a62f1d791a6b68493c015eee4d",
         "d8bbe3e38310520fc52d1cb2c4d49a839fa8815c4eb627f2295efd28c6920835",
         "dbb954c9e1439657ac9406eedf7b5551a1bc463bdb17f5f2ff1cabba330ffce6",
@@ -367,23 +361,68 @@
       }
     },
     {
-      "match_id": "8952cfc73c3fcae9406e287a9ef6fd7299c49c99cab6c160e3d31720c6d8c911",
+      "match_id": "a3182a876076934025b98fd190abe674f14900b43fa623a36b53e7c392573ca3",
       "tournament_name": "Guanzate Challenger 2026",
       "tournament_group": "Guanzate Challenger 2026",
       "tournament_key": "guanzate challenger 2026",
-      "player1": "Federico Iannaccone",
-      "player2": "Alejo Sanchez Quilez",
+      "player1": "Juan Cruz Martin Manzan",
+      "player2": "Alec Deckers",
       "identity_key": [
-        "alejo sanchez quilez",
-        "federico iannaccone"
+        "alec deckers",
+        "juan cruz martin manzan"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Guanzate Challenger 2026",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Federico Iannaccone",
-          "Alejo Sanchez Quilez"
+          "Juan Cruz Martin Manzan",
+          "Alec Deckers"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "ffd3877d5630ca641e7c73100a35211664e6c8d546502bde95f68568e9bed0af",
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_group": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Stefano Travaglia",
+      "player2": "Oliver Bonding",
+      "identity_key": [
+        "oliver bonding",
+        "stefano travaglia"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Guanzate Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Stefano Travaglia",
+          "Oliver Bonding"
         ],
         "require_unique_match": true
       },
@@ -592,51 +631,6 @@
       }
     },
     {
-      "match_id": "fb9659f0d710519e8630cdfc79239390c2bc24a3d0ceb1da54ed5aff5ecfa406",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Pawit Sornlaksup",
-      "player2": "Jie Cui",
-      "identity_key": [
-        "jie cui",
-        "pawit sornlaksup"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Pawit Sornlaksup",
-          "Jie Cui"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "dbb954c9e1439657ac9406eedf7b5551a1bc463bdb17f5f2ff1cabba330ffce6",
       "tournament_name": "WTA Limoges 2026",
       "tournament_group": "WTA Limoges 2026",
@@ -789,51 +783,6 @@
         "player_names": [
           "Jessika Ponchet",
           "Anna-Lena Friedsam"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "af3d154ab4e744cfeba40131b189086ee4228438ecbe813d432571f94ec6ed25",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Joanna Garland",
-      "player2": "Ekaterine Gorgodze",
-      "identity_key": [
-        "ekaterine gorgodze",
-        "joanna garland"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Joanna Garland",
-          "Ekaterine Gorgodze"
         ],
         "require_unique_match": true
       },
