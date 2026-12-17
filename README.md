@@ -16,9 +16,9 @@ Send one Telegram notification only when all of these conditions are met:
 
 - The match is best-of-three and the set score is exactly 1–1.
 - Skyfair247 confirms the match is live in set three.
-- The current third-set game score is exactly 0–0.
+- The third set has started. A 0–0 opening snapshot is labelled `DECIDING SET STARTED`; if the first observed live snapshot is later (for example 2–2), send one clearly labelled `DECIDING SET IN PROGRESS (LATE DETECTION)` alert instead.
 
-Do not alert for 1–1 between sets, a third set already underway (for example 1–0 or 4–0), a completed match, malformed/unknown scores, or any other set score. If the feed skips the opening 0–0 snapshot, the system deliberately does not send a late alert.
+Do not alert for 1–1 between sets, a completed match, malformed/unknown scores, or any other set score. Known best-of-five tournaments remain excluded.
 
 Alert identity is derived from the tournament and both player names. The event is recorded in persistent state after Telegram accepts the alert. If Telegram delivery outcome is ambiguous, the event is consumed rather than automatically resent, preventing duplicate alerts.
 
