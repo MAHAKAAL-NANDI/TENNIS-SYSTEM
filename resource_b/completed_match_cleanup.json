@@ -2,7 +2,7 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "07989a3610078f7603f681188a22a3ca85eb9eb5a1a6c4b581504094616c462d",
+  "master_sha256": "9809e7bb0c075824d9db34b08fea04c89dcd09bd49194ff56b0866af2463db2e",
   "match_count": 18,
   "tournament_groups": [
     {
@@ -35,8 +35,8 @@
     {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
-        "321915ff20bc5b0b9b9e1f7100f4639d353a1329816ae2b85a7f4a557d5fc3f6",
-        "bb76b25d246e9499d5ad688443f4c93b45cecbef22aaf1f7d70730ef8c7a79c7"
+        "2e1fcb9b5fba24be45dd17279e505aab7d08cf8aa92ab3128e11f27bec0be111",
+        "66e0f3be76abee14b1344f655ceb4768d621c93a0b1788ffbf7dbcd9fa89e6b8"
       ]
     },
     {
@@ -423,23 +423,23 @@
       }
     },
     {
-      "match_id": "bb76b25d246e9499d5ad688443f4c93b45cecbef22aaf1f7d70730ef8c7a79c7",
+      "match_id": "2e1fcb9b5fba24be45dd17279e505aab7d08cf8aa92ab3128e11f27bec0be111",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
       "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Hayato Matsuoka",
-      "competitor_b": "Hiroki Moriya",
+      "competitor_a": "Luca Castelnuovo",
+      "competitor_b": "Marat Sharipov",
       "identity_key": [
-        "hayato matsuoka",
-        "hiroki moriya"
+        "luca castelnuovo",
+        "marat sharipov"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Nonthaburi Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Hayato Matsuoka",
-          "Hiroki Moriya"
+          "Luca Castelnuovo",
+          "Marat Sharipov"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -454,23 +454,23 @@
       }
     },
     {
-      "match_id": "321915ff20bc5b0b9b9e1f7100f4639d353a1329816ae2b85a7f4a557d5fc3f6",
+      "match_id": "66e0f3be76abee14b1344f655ceb4768d621c93a0b1788ffbf7dbcd9fa89e6b8",
       "tournament_name": "Nonthaburi Challenger 2026",
       "tournament_group": "Nonthaburi Challenger 2026",
       "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Robert Strombachs",
-      "competitor_b": "James Kent Trotter",
+      "competitor_a": "Ognjen Milic",
+      "competitor_b": "Jie Cui",
       "identity_key": [
-        "james kent trotter",
-        "robert strombachs"
+        "jie cui",
+        "ognjen milic"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "Nonthaburi Challenger 2026",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Robert Strombachs",
-          "James Kent Trotter"
+          "Ognjen Milic",
+          "Jie Cui"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
