@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "f38d652c00a5b0feaf10e9fa730d1dd828b0771003f7d6b4c097460158bfea89",
-  "match_count": 9,
+  "master_sha256": "d401b8ad658c7d8e27f0976c16c61932f96bfbd9bfc432da525b0b12961bfe2f",
+  "match_count": 8,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -25,8 +25,7 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "71bc3603d776da3fd780794cfe090b8b51edd39bca6e1988f36b49ec05145450",
-        "d757978e12875b0afa32949ba73503a5b30499c191eba36b3292614912e8bf9c"
+        "71bc3603d776da3fd780794cfe090b8b51edd39bca6e1988f36b49ec05145450"
       ]
     }
   ],
@@ -266,37 +265,6 @@
         "competitor_names": [
           "Ekaterina Alexandrova",
           "Alice Tubello"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "d757978e12875b0afa32949ba73503a5b30499c191eba36b3292614912e8bf9c",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Shuai Zhang",
-      "competitor_b": "Jenny Lim",
-      "identity_key": [
-        "jenny lim",
-        "shuai zhang"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Shuai Zhang",
-          "Jenny Lim"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
