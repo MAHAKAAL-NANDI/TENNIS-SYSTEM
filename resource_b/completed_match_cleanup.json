@@ -2,14 +2,13 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "3b0473e1ba287da87759b2dfadfca95175ab6228c5a9d9bc8169b81df2cfcbef",
-  "match_count": 10,
+  "master_sha256": "f38d652c00a5b0feaf10e9fa730d1dd828b0771003f7d6b4c097460158bfea89",
+  "match_count": 9,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "6bd4f6a677b2253d5236a174892ebe16f80102c6120839e826d18f66379623db",
-        "7618942488bbad5c755a56e08b61f6ea3dba3fe8f8e71288cd56195399e08190",
         "aac7ee3f98e3c4280c94d3a634379dde475fd52dcf66f6e92bfc92b55fec534f",
         "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae"
       ]
@@ -112,37 +111,6 @@
         "competitor_names": [
           "Pedro Boscardin Dias",
           "Nicolas Kicker"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "7618942488bbad5c755a56e08b61f6ea3dba3fe8f8e71288cd56195399e08190",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Santiago De La Fuente",
-      "competitor_b": "Francisco Fontes D Amor",
-      "identity_key": [
-        "francisco fontes d amor",
-        "santiago de la fuente"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Santiago De La Fuente",
-          "Francisco Fontes D Amor"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
