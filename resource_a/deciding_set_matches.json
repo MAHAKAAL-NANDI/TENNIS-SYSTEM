@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "e1e51adcd6fa39d1d1bd2dbc95e3c6ae3c93147f7c01007585327fff54e53bdc",
-  "match_count": 15,
+  "master_sha256": "b5a0ce3af1301af0ad5ae3f975e8fbcb0250702df51d4e5eedb64d87e120c836",
+  "match_count": 14,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -28,12 +28,6 @@
         "f120d75fd20d7cb0a5917c23e885b34d83877ad52e919041efb0980e7069c7c2",
         "f34d07975bfe48f897684b3f2ce99262d1c6a7f19aac1a195ed88c22e07b304a",
         "fb44886760a2d98d2b9a3606597f9238955a4378150d85a3ca7a44f078ff931f"
-      ]
-    },
-    {
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "match_ids": [
-        "2e1fcb9b5fba24be45dd17279e505aab7d08cf8aa92ab3128e11f27bec0be111"
       ]
     },
     {
@@ -470,51 +464,6 @@
         "player_names": [
           "Sergio Luis Hernandez R",
           "Mateus Alves"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "2e1fcb9b5fba24be45dd17279e505aab7d08cf8aa92ab3128e11f27bec0be111",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Luca Castelnuovo",
-      "player2": "Marat Sharipov",
-      "identity_key": [
-        "luca castelnuovo",
-        "marat sharipov"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Luca Castelnuovo",
-          "Marat Sharipov"
         ],
         "require_unique_match": true
       },
