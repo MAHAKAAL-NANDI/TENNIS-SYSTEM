@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "b5a0ce3af1301af0ad5ae3f975e8fbcb0250702df51d4e5eedb64d87e120c836",
-  "match_count": 14,
+  "master_sha256": "da75d3240bbeefffa8b54c19043c9513c3d3abfef11850a59ff254156daf7e5c",
+  "match_count": 12,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -17,8 +17,7 @@
     {
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
-        "36a1af37992771c1968377abb091a9a598de93905ccb3fd9944fa44119b4f8e9",
-        "dcc5c540a688fc034b9cb65755200017c1986870bf80d7e543b6a2e5c7e667de"
+        "36a1af37992771c1968377abb091a9a598de93905ccb3fd9944fa44119b4f8e9"
       ]
     },
     {
@@ -33,7 +32,6 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "19deae2c67d1407f20e78ade4c9b7576f423701983fbbcc6e85fa0797812018f",
         "71bc3603d776da3fd780794cfe090b8b51edd39bca6e1988f36b49ec05145450",
         "7cdeba2132b22a59f46098e65448a33e7da0f3a6fa44fac9240c50b9f0239904",
         "d757978e12875b0afa32949ba73503a5b30499c191eba36b3292614912e8bf9c"
@@ -239,51 +237,6 @@
         "player_names": [
           "Stefano Travaglia",
           "Alejo Sanchez Quilez"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "dcc5c540a688fc034b9cb65755200017c1986870bf80d7e543b6a2e5c7e667de",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Svyatoslav Gulin",
-      "player2": "Buvaysar Gadamauri",
-      "identity_key": [
-        "buvaysar gadamauri",
-        "svyatoslav gulin"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Svyatoslav Gulin",
-          "Buvaysar Gadamauri"
         ],
         "require_unique_match": true
       },
@@ -554,51 +507,6 @@
         "player_names": [
           "Joanna Garland",
           "Jessika Ponchet"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "19deae2c67d1407f20e78ade4c9b7576f423701983fbbcc6e85fa0797812018f",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "player1": "Lisa Pigato",
-      "player2": "Greet Minnen",
-      "identity_key": [
-        "greet minnen",
-        "lisa pigato"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Lisa Pigato",
-          "Greet Minnen"
         ],
         "require_unique_match": true
       },
