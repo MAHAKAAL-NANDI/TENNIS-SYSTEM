@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "608885b3ac5ecd744af98e5a77a786b1e9b4d97d2050a3a469485c3dd6a4b720",
-  "match_count": 11,
+  "master_sha256": "3b0473e1ba287da87759b2dfadfca95175ab6228c5a9d9bc8169b81df2cfcbef",
+  "match_count": 10,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -12,12 +12,6 @@
         "7618942488bbad5c755a56e08b61f6ea3dba3fe8f8e71288cd56195399e08190",
         "aac7ee3f98e3c4280c94d3a634379dde475fd52dcf66f6e92bfc92b55fec534f",
         "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae"
-      ]
-    },
-    {
-      "tournament_name": "Guanzate Challenger 2026",
-      "match_ids": [
-        "36a1af37992771c1968377abb091a9a598de93905ccb3fd9944fa44119b4f8e9"
       ]
     },
     {
@@ -191,51 +185,6 @@
         "player_names": [
           "Santiago De La Fuente",
           "Francisco Fontes D Amor"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "36a1af37992771c1968377abb091a9a598de93905ccb3fd9944fa44119b4f8e9",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Stefano Travaglia",
-      "player2": "Alejo Sanchez Quilez",
-      "identity_key": [
-        "alejo sanchez quilez",
-        "stefano travaglia"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Stefano Travaglia",
-          "Alejo Sanchez Quilez"
         ],
         "require_unique_match": true
       },

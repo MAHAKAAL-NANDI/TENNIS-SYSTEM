@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-18T14:00:38.335116+00:00",
+  "updated_at_utc": "2026-12-18T14:42:16.178723+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -1769,6 +1769,19 @@
       ],
       "first_quarantined_utc": "2026-12-13T13:02:53.280764+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-13T13:02:53.280764+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Stefano Travaglia",
+      "player2": "Alejo Sanchez Quilez",
+      "identity_key": [
+        "alejo sanchez quilez",
+        "stefano travaglia"
+      ],
+      "first_quarantined_utc": "2026-12-18T14:42:16.178723+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-18T14:42:16.178723+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
