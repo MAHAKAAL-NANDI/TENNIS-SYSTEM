@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-18T18:37:55.895941+00:00",
+  "updated_at_utc": "2026-12-18T19:28:29.827835+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -183,6 +183,19 @@
       ],
       "first_quarantined_utc": "2026-12-10T15:41:41.383619+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-10T15:41:41.383619+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Alvaro Guillen Meza",
+      "player2": "Santiago Rodriguez Tave",
+      "identity_key": [
+        "alvaro guillen meza",
+        "santiago rodriguez tave"
+      ],
+      "first_quarantined_utc": "2026-12-18T19:28:29.827835+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-18T19:28:29.827835+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -462,19 +475,6 @@
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
       "player1": "Oriol Roca Batalla",
-      "player2": "Eduardo Ribeiro",
-      "identity_key": [
-        "eduardo ribeiro",
-        "oriol roca batalla"
-      ],
-      "first_quarantined_utc": "2026-12-18T18:37:55.895941+00:00",
-      "last_seen_in_retained_watchlist_utc": "2026-12-18T18:37:55.895941+00:00",
-      "status": "feed_absent_not_confirmed_finished"
-    },
-    {
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Oriol Roca Batalla",
       "player2": "Nicolas Oliveira",
       "identity_key": [
         "nicolas oliveira",
@@ -508,6 +508,19 @@
       ],
       "first_quarantined_utc": "2026-12-17T23:14:20.931451+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-17T23:14:20.931451+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Pedro Boscardin Dias",
+      "player2": "Nicolas Kicker",
+      "identity_key": [
+        "nicolas kicker",
+        "pedro boscardin dias"
+      ],
+      "first_quarantined_utc": "2026-12-18T19:28:29.827835+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-18T19:28:29.827835+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -2237,6 +2250,19 @@
       ],
       "first_quarantined_utc": "2026-12-09T18:44:24.434025+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-09T18:44:24.434025+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Alex Hernandez",
+      "player2": "Alan Magadan",
+      "identity_key": [
+        "alan magadan",
+        "alex hernandez"
+      ],
+      "first_quarantined_utc": "2026-12-18T19:28:29.827835+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-18T19:28:29.827835+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
