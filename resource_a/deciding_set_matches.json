@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "d3a07e74ff4d0757c720b25187e22a65484c4d7b4fc7ce54c46bd251aa1589a4",
-  "match_count": 17,
+  "master_sha256": "e1e51adcd6fa39d1d1bd2dbc95e3c6ae3c93147f7c01007585327fff54e53bdc",
+  "match_count": 15,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -17,9 +17,7 @@
     {
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
-        "27e53a6c8d00e4fb88be010ed29af118cd979e010f260f7a62ffcc786514bba9",
         "36a1af37992771c1968377abb091a9a598de93905ccb3fd9944fa44119b4f8e9",
-        "5ff318939ad9da8233ecfd2914620ae9f1d2c06406672ba8d19969895555b7b1",
         "dcc5c540a688fc034b9cb65755200017c1986870bf80d7e543b6a2e5c7e667de"
       ]
     },
@@ -202,96 +200,6 @@
         "player_names": [
           "Santiago De La Fuente",
           "Francisco Fontes D Amor"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "5ff318939ad9da8233ecfd2914620ae9f1d2c06406672ba8d19969895555b7b1",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Gabriel Debru",
-      "player2": "Alec Deckers",
-      "identity_key": [
-        "alec deckers",
-        "gabriel debru"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Gabriel Debru",
-          "Alec Deckers"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "27e53a6c8d00e4fb88be010ed29af118cd979e010f260f7a62ffcc786514bba9",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Giorgio Tabacco",
-      "player2": "Daniel Rincon",
-      "identity_key": [
-        "daniel rincon",
-        "giorgio tabacco"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Giorgio Tabacco",
-          "Daniel Rincon"
         ],
         "require_unique_match": true
       },
