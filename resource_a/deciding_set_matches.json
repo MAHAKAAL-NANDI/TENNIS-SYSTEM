@@ -2,14 +2,14 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "f0b17176516660d65a2c233ccbdf0201df183eec61af3a3e4cfbc5ee3e5878a6",
+  "master_sha256": "7d4e613404ea33f7df86f8139783623302866a7f7b401cfb856e7428abf36705",
   "match_count": 10,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
-        "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3",
-        "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae"
+        "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2",
+        "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3"
       ]
     },
     {
@@ -88,14 +88,14 @@
       }
     },
     {
-      "match_id": "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae",
+      "match_id": "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
       "player1": "Oriol Roca Batalla",
-      "player2": "Eduardo Ribeiro",
+      "player2": "Alvaro Guillen Meza",
       "identity_key": [
-        "eduardo ribeiro",
+        "alvaro guillen meza",
         "oriol roca batalla"
       ],
       "provider": "skyfair247",
@@ -104,7 +104,7 @@
         "require_tournament_match_when_provided": true,
         "player_names": [
           "Oriol Roca Batalla",
-          "Eduardo Ribeiro"
+          "Alvaro Guillen Meza"
         ],
         "require_unique_match": true
       },
