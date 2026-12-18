@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-18T17:58:57.335471+00:00",
+  "updated_at_utc": "2026-12-18T18:37:55.895941+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -456,6 +456,19 @@
       ],
       "first_quarantined_utc": "2026-12-16T18:42:11.240813+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-16T18:42:11.240813+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Oriol Roca Batalla",
+      "player2": "Eduardo Ribeiro",
+      "identity_key": [
+        "eduardo ribeiro",
+        "oriol roca batalla"
+      ],
+      "first_quarantined_utc": "2026-12-18T18:37:55.895941+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-18T18:37:55.895941+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -2315,6 +2328,19 @@
       ],
       "first_quarantined_utc": "2026-12-17T18:17:32.775601+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-17T18:17:32.775601+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Bruno Fernandez",
+      "player2": "Luciano Emanuel Ambrogi",
+      "identity_key": [
+        "bruno fernandez",
+        "luciano emanuel ambrogi"
+      ],
+      "first_quarantined_utc": "2026-12-18T18:37:55.895941+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-18T18:37:55.895941+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
