@@ -2,7 +2,7 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "64311e6b34127bf20c840458e7ef0e6951703036f5ff39b37ca2f0ff446a39db",
+  "master_sha256": "7838b97b252f488673f8c5252788c389a6c0e43b13f221f1acdfcf760d900dc7",
   "match_count": 10,
   "tournament_groups": [
     {
@@ -23,7 +23,7 @@
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "080888a1924933b55f27002626fae2fbd3b257a0f85af5b8a5b4bdc900d5d1ca",
-        "f34d07975bfe48f897684b3f2ce99262d1c6a7f19aac1a195ed88c22e07b304a"
+        "1e58f5407063af0a8ad4b2ff42613d0339710d64cedf68a12a2b002441ece382"
       ]
     },
     {
@@ -268,23 +268,23 @@
       }
     },
     {
-      "match_id": "f34d07975bfe48f897684b3f2ce99262d1c6a7f19aac1a195ed88c22e07b304a",
+      "match_id": "1e58f5407063af0a8ad4b2ff42613d0339710d64cedf68a12a2b002441ece382",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
-      "player1": "Sergio Luis Hernandez R",
-      "player2": "Mateus Alves",
+      "player1": "Mateus Alves",
+      "player2": "Alex Hernandez",
       "identity_key": [
-        "mateus alves",
-        "sergio luis hernandez r"
+        "alex hernandez",
+        "mateus alves"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "La Paz Challenger 2026",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Sergio Luis Hernandez R",
-          "Mateus Alves"
+          "Mateus Alves",
+          "Alex Hernandez"
         ],
         "require_unique_match": true
       },
