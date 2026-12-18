@@ -2,7 +2,7 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "7838b97b252f488673f8c5252788c389a6c0e43b13f221f1acdfcf760d900dc7",
+  "master_sha256": "f0b17176516660d65a2c233ccbdf0201df183eec61af3a3e4cfbc5ee3e5878a6",
   "match_count": 10,
   "tournament_groups": [
     {
@@ -22,8 +22,8 @@
     {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
-        "080888a1924933b55f27002626fae2fbd3b257a0f85af5b8a5b4bdc900d5d1ca",
-        "1e58f5407063af0a8ad4b2ff42613d0339710d64cedf68a12a2b002441ece382"
+        "1e58f5407063af0a8ad4b2ff42613d0339710d64cedf68a12a2b002441ece382",
+        "eef1254d16a2c982d8591e908c6f46ee7159f8145d182bcab59df7a62c70f996"
       ]
     },
     {
@@ -223,15 +223,15 @@
       }
     },
     {
-      "match_id": "080888a1924933b55f27002626fae2fbd3b257a0f85af5b8a5b4bdc900d5d1ca",
+      "match_id": "eef1254d16a2c982d8591e908c6f46ee7159f8145d182bcab59df7a62c70f996",
       "tournament_name": "La Paz Challenger 2026",
       "tournament_group": "La Paz Challenger 2026",
       "tournament_key": "la paz challenger 2026",
       "player1": "Juan Pablo Ficovich",
-      "player2": "Luis Carlos Alvarez Val",
+      "player2": "Bruno Fernandez",
       "identity_key": [
-        "juan pablo ficovich",
-        "luis carlos alvarez val"
+        "bruno fernandez",
+        "juan pablo ficovich"
       ],
       "provider": "skyfair247",
       "lookup": {
@@ -239,7 +239,7 @@
         "require_tournament_match_when_provided": true,
         "player_names": [
           "Juan Pablo Ficovich",
-          "Luis Carlos Alvarez Val"
+          "Bruno Fernandez"
         ],
         "require_unique_match": true
       },
