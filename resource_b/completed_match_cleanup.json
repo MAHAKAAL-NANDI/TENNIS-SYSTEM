@@ -2,12 +2,13 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "bdc7eaeb1b0f5a2a4854e3ed3c8b9f60db4578c279e1af7ee213ac5055a55828",
-  "match_count": 9,
+  "master_sha256": "64311e6b34127bf20c840458e7ef0e6951703036f5ff39b37ca2f0ff446a39db",
+  "match_count": 10,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
+        "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3",
         "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae"
       ]
     },
@@ -41,6 +42,37 @@
     }
   ],
   "matches": [
+    {
+      "match_id": "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3",
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_group": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "competitor_a": "Nicolas Kicker",
+      "competitor_b": "Santiago De La Fuente",
+      "identity_key": [
+        "nicolas kicker",
+        "santiago de la fuente"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Blumenau Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Nicolas Kicker",
+          "Santiago De La Fuente"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
     {
       "match_id": "dd144a73f1f6115ba8d48169656f287edceef4b61b69beb7eca88edb1ef1acae",
       "tournament_name": "Blumenau Challenger 2026",
