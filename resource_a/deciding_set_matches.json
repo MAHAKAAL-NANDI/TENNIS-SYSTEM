@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "9809e7bb0c075824d9db34b08fea04c89dcd09bd49194ff56b0866af2463db2e",
-  "match_count": 18,
+  "master_sha256": "d3a07e74ff4d0757c720b25187e22a65484c4d7b4fc7ce54c46bd251aa1589a4",
+  "match_count": 17,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -35,8 +35,7 @@
     {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
-        "2e1fcb9b5fba24be45dd17279e505aab7d08cf8aa92ab3128e11f27bec0be111",
-        "66e0f3be76abee14b1344f655ceb4768d621c93a0b1788ffbf7dbcd9fa89e6b8"
+        "2e1fcb9b5fba24be45dd17279e505aab7d08cf8aa92ab3128e11f27bec0be111"
       ]
     },
     {
@@ -608,51 +607,6 @@
         "player_names": [
           "Luca Castelnuovo",
           "Marat Sharipov"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "66e0f3be76abee14b1344f655ceb4768d621c93a0b1788ffbf7dbcd9fa89e6b8",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Ognjen Milic",
-      "player2": "Jie Cui",
-      "identity_key": [
-        "jie cui",
-        "ognjen milic"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Ognjen Milic",
-          "Jie Cui"
         ],
         "require_unique_match": true
       },
