@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "ddf5578e165961087ca16c8fcc88d774ac5df322c14e3323a8ad9ef2109c1912",
-  "match_count": 20,
+  "master_sha256": "07989a3610078f7603f681188a22a3ca85eb9eb5a1a6c4b581504094616c462d",
+  "match_count": 18,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -35,9 +35,7 @@
     {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
-        "2e1fcb9b5fba24be45dd17279e505aab7d08cf8aa92ab3128e11f27bec0be111",
         "321915ff20bc5b0b9b9e1f7100f4639d353a1329816ae2b85a7f4a557d5fc3f6",
-        "66e0f3be76abee14b1344f655ceb4768d621c93a0b1788ffbf7dbcd9fa89e6b8",
         "bb76b25d246e9499d5ad688443f4c93b45cecbef22aaf1f7d70730ef8c7a79c7"
       ]
     },
@@ -442,68 +440,6 @@
         "competitor_names": [
           "Hayato Matsuoka",
           "Hiroki Moriya"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "2e1fcb9b5fba24be45dd17279e505aab7d08cf8aa92ab3128e11f27bec0be111",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Luca Castelnuovo",
-      "competitor_b": "Marat Sharipov",
-      "identity_key": [
-        "luca castelnuovo",
-        "marat sharipov"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Luca Castelnuovo",
-          "Marat Sharipov"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "66e0f3be76abee14b1344f655ceb4768d621c93a0b1788ffbf7dbcd9fa89e6b8",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Ognjen Milic",
-      "competitor_b": "Jie Cui",
-      "identity_key": [
-        "jie cui",
-        "ognjen milic"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Ognjen Milic",
-          "Jie Cui"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
