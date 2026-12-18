@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "da75d3240bbeefffa8b54c19043c9513c3d3abfef11850a59ff254156daf7e5c",
-  "match_count": 12,
+  "master_sha256": "608885b3ac5ecd744af98e5a77a786b1e9b4d97d2050a3a469485c3dd6a4b720",
+  "match_count": 11,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -33,7 +33,6 @@
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
         "71bc3603d776da3fd780794cfe090b8b51edd39bca6e1988f36b49ec05145450",
-        "7cdeba2132b22a59f46098e65448a33e7da0f3a6fa44fac9240c50b9f0239904",
         "d757978e12875b0afa32949ba73503a5b30499c191eba36b3292614912e8bf9c"
       ]
     }
@@ -336,37 +335,6 @@
         "competitor_names": [
           "Ekaterina Alexandrova",
           "Alice Tubello"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "7cdeba2132b22a59f46098e65448a33e7da0f3a6fa44fac9240c50b9f0239904",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Joanna Garland",
-      "competitor_b": "Jessika Ponchet",
-      "identity_key": [
-        "jessika ponchet",
-        "joanna garland"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Joanna Garland",
-          "Jessika Ponchet"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
