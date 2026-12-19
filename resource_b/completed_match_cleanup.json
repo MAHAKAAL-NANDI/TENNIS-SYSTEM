@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "bf87b2de58be591db7c5b3069f499fead3efc63608e9c652ee7ab2af14a7eed2",
-  "match_count": 5,
+  "master_sha256": "440fa5aa05abcdb8dd25e774d9c250db2f98a6d99ea9bccb4a06f55f66673a65",
+  "match_count": 4,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -27,12 +27,6 @@
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
         "3801512f2b1f6969651429212cb1a145b569155a393aab1cabcb15f8bfb61300"
-      ]
-    },
-    {
-      "tournament_name": "WTA Limoges 2026",
-      "match_ids": [
-        "a646e10c283817b9e684efee8f967b9f78718e422fb029d956959023c71e2d00"
       ]
     }
   ],
@@ -148,37 +142,6 @@
         "competitor_names": [
           "Hiroki Moriya",
           "Marat Sharipov"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "a646e10c283817b9e684efee8f967b9f78718e422fb029d956959023c71e2d00",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Joanna Garland",
-      "competitor_b": "Greet Minnen",
-      "identity_key": [
-        "greet minnen",
-        "joanna garland"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Joanna Garland",
-          "Greet Minnen"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
