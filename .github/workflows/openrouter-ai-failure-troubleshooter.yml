@@ -54,3 +54,37 @@ jobs:
           FAILED_SHA: ${{ github.event.workflow_run.head_sha }}
           OPENROUTER_MODEL: openrouter/auto
         run: python .github/scripts/openrouter_ci_troubleshooter.py < /tmp/failure.log
+      - name: Prepare isolated repair pull request
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BASE_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          FAILED_SHA: ${{ github.event.workflow_run.head_sha }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          if [ ! -f /tmp/openrouter-repair.patch ]; then
+            echo "No safe patch proposed; no repository changes made."
+            exit 0
+          fi
+          git clone "https://x-access-token:$GH_TOKEN@github.com/$REPO.git" /tmp/repair-repo
+          cd /tmp/repair-repo
+          git checkout "$FAILED_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git apply --check /tmp/openrouter-repair.patch
+          git apply /tmp/openrouter-repair.patch
+          git diff --check
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Patch produced no changes; stopping."
+            exit 0
+          fi
+          BRANCH="openrouter/repair-$RUN_ID"
+          git checkout -b "$BRANCH"
+          git add .
+          git commit -m "Propose AI-assisted CI repair for run $RUN_ID"
+          git push origin "$BRANCH"
+          gh pr create --repo "$REPO" --head "$BRANCH" --base "$BASE_BRANCH" \
+            --title "AI-assisted CI repair for failed run $RUN_ID" \
+            --body "Automated bounded repair proposal from OpenRouter for [failed workflow run]($RUN_URL). This PR is isolated; review the diff and ensure CI passes before merging. AI proposals are untrusted and must be reviewed."
