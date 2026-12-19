@@ -1,0 +1,14 @@
+name: OpenRouter Controlled Failure Test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intentional_failure:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Emit controlled test marker and fail intentionally
+        run: |
+          echo "OPENROUTER_CONTROLLED_FAILURE_TEST: intentional failure for OpenRouter integration validation"
+          echo "This is a safe test; no application files are changed."
+          exit 1
