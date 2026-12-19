@@ -2,20 +2,14 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "90da0f062b1aaae66a84cacf84d7142c82133405b9292e136537d0eadabd3523",
-  "match_count": 7,
+  "master_sha256": "dc20be0011d32c790d9b4b77253ea473c8d7989b866121ec04b85e7892af7351",
+  "match_count": 6,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2",
         "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3"
-      ]
-    },
-    {
-      "tournament_name": "Guanzate Challenger 2026",
-      "match_ids": [
-        "c78ccaedeaed58aac7ab72c844ba9b8634c4f7a38b8631d5936d4403dd6d8519"
       ]
     },
     {
@@ -97,51 +91,6 @@
         "player_names": [
           "Oriol Roca Batalla",
           "Alvaro Guillen Meza"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "c78ccaedeaed58aac7ab72c844ba9b8634c4f7a38b8631d5936d4403dd6d8519",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Stefano Travaglia",
-      "player2": "Svyatoslav Gulin",
-      "identity_key": [
-        "stefano travaglia",
-        "svyatoslav gulin"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Stefano Travaglia",
-          "Svyatoslav Gulin"
         ],
         "require_unique_match": true
       },
