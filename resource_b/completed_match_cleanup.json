@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "9bec88eb942c53a1f4ce8be089ae321099c2b3bc4f1e6ab211186130d3e44bbe",
-  "match_count": 9,
+  "master_sha256": "043983c863d15ee5ebf44f4a2e412ef99272ae1f101216d3439c62bd1d682fd1",
+  "match_count": 8,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -24,12 +24,6 @@
       "match_ids": [
         "1e58f5407063af0a8ad4b2ff42613d0339710d64cedf68a12a2b002441ece382",
         "eef1254d16a2c982d8591e908c6f46ee7159f8145d182bcab59df7a62c70f996"
-      ]
-    },
-    {
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "match_ids": [
-        "8e0105dfa72344dde2d27a07398758ca215471dafdb0e6e9252ce2eed0352d8e"
       ]
     },
     {
@@ -214,37 +208,6 @@
         "competitor_names": [
           "Mateus Alves",
           "Alex Hernandez"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "8e0105dfa72344dde2d27a07398758ca215471dafdb0e6e9252ce2eed0352d8e",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "competitor_a": "Marat Sharipov",
-      "competitor_b": "James Kent Trotter",
-      "identity_key": [
-        "james kent trotter",
-        "marat sharipov"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Marat Sharipov",
-          "James Kent Trotter"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
