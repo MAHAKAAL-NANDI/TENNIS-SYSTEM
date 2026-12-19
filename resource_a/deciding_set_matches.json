@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "7d4e613404ea33f7df86f8139783623302866a7f7b401cfb856e7428abf36705",
-  "match_count": 10,
+  "master_sha256": "9bec88eb942c53a1f4ce8be089ae321099c2b3bc4f1e6ab211186130d3e44bbe",
+  "match_count": 9,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -29,8 +29,7 @@
     {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
-        "8e0105dfa72344dde2d27a07398758ca215471dafdb0e6e9252ce2eed0352d8e",
-        "f500c1910f07394bd8b9eba0702f187712525578cd14ade6cde8ee538c70bada"
+        "8e0105dfa72344dde2d27a07398758ca215471dafdb0e6e9252ce2eed0352d8e"
       ]
     },
     {
@@ -330,51 +329,6 @@
         "player_names": [
           "Marat Sharipov",
           "James Kent Trotter"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "f500c1910f07394bd8b9eba0702f187712525578cd14ade6cde8ee538c70bada",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Ognjen Milic",
-      "player2": "Hiroki Moriya",
-      "identity_key": [
-        "hiroki moriya",
-        "ognjen milic"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Ognjen Milic",
-          "Hiroki Moriya"
         ],
         "require_unique_match": true
       },
