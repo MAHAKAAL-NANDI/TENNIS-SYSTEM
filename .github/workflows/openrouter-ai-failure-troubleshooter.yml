@@ -71,6 +71,12 @@ jobs:
     steps:
       - name: Checkout troubleshooter scripts
         uses: actions/checkout@v4
+      - name: Checkout failed source revision for diagnosis
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          path: failed-source
+          token: ${{ secrets.GITHUB_TOKEN }}
       - name: Download failed run logs
         env:
           GH_TOKEN: ${{ github.token }}
@@ -101,6 +107,7 @@ jobs:
           FAILED_BRANCH: ${{ github.event.workflow_run.head_branch }}
           FAILED_SHA: ${{ github.event.workflow_run.head_sha }}
           OPENROUTER_MODEL: openrouter/auto
+          REPO_SOURCE_DIR: failed-source
         run: python .github/scripts/openrouter_ci_troubleshooter.py < /tmp/failure.log
       - name: Prepare isolated repair pull request
         if: success()
@@ -135,4 +142,16 @@ jobs:
           git push origin "$BRANCH"
           gh pr create --repo "$REPO" --head "$BRANCH" --base "$BASE_BRANCH" \
             --title "AI-assisted CI repair for failed run $RUN_ID" \
-            --body "Automated bounded repair proposal from OpenRouter for [failed workflow run]($RUN_URL). This PR is isolated; review the diff and ensure CI passes before merging. AI proposals are untrusted and must be reviewed."
+            --body "Automated bounded repair proposal from OpenRouter for [failed workflow run]($RUN_URL). The PR is isolated. GitHub Actions checks must pass before automatic squash merge." 
+          echo "Waiting for PR checks; refusing to merge if no checks are reported."
+          for attempt in $(seq 1 60); do
+            CHECK_COUNT=$(gh pr checks "$BRANCH" --repo "$REPO" --json name --jq 'length' 2>/dev/null || echo 0)
+            if [ "${CHECK_COUNT:-0}" -gt 0 ]; then break; fi
+            sleep 15
+          done
+          if [ "${CHECK_COUNT:-0}" -le 0 ]; then
+            echo "No CI checks appeared; leaving repair PR open and unmerged."
+            exit 0
+          fi
+          gh pr checks "$BRANCH" --repo "$REPO" --watch --fail-fast
+          gh pr merge "$BRANCH" --repo "$REPO" --auto --squash --delete-branch
