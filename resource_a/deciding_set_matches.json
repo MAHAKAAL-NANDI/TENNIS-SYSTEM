@@ -2,7 +2,7 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "440fa5aa05abcdb8dd25e774d9c250db2f98a6d99ea9bccb4a06f55f66673a65",
+  "master_sha256": "1c88b3193d513df7f109e528d83b51e031150ef6a54d5d3af2ec1a5086513fd2",
   "match_count": 4,
   "tournament_groups": [
     {
@@ -18,15 +18,15 @@
       ]
     },
     {
-      "tournament_name": "La Paz Challenger 2026",
-      "match_ids": [
-        "eef1254d16a2c982d8591e908c6f46ee7159f8145d182bcab59df7a62c70f996"
-      ]
-    },
-    {
       "tournament_name": "Nonthaburi Challenger 2026",
       "match_ids": [
         "3801512f2b1f6969651429212cb1a145b569155a393aab1cabcb15f8bfb61300"
+      ]
+    },
+    {
+      "tournament_name": "WTA Limoges 2026",
+      "match_ids": [
+        "cc4d630baa6f0b6c2268fd98c7bf168230107e2e2e4ff5a51ebb9c20250e7a3f"
       ]
     }
   ],
@@ -122,23 +122,23 @@
       }
     },
     {
-      "match_id": "eef1254d16a2c982d8591e908c6f46ee7159f8145d182bcab59df7a62c70f996",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "player1": "Juan Pablo Ficovich",
-      "player2": "Bruno Fernandez",
+      "match_id": "3801512f2b1f6969651429212cb1a145b569155a393aab1cabcb15f8bfb61300",
+      "tournament_name": "Nonthaburi Challenger 2026",
+      "tournament_group": "Nonthaburi Challenger 2026",
+      "tournament_key": "nonthaburi challenger 2026",
+      "player1": "Hiroki Moriya",
+      "player2": "Marat Sharipov",
       "identity_key": [
-        "bruno fernandez",
-        "juan pablo ficovich"
+        "hiroki moriya",
+        "marat sharipov"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
+        "tournament_name": "Nonthaburi Challenger 2026",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Juan Pablo Ficovich",
-          "Bruno Fernandez"
+          "Hiroki Moriya",
+          "Marat Sharipov"
         ],
         "require_unique_match": true
       },
@@ -167,23 +167,23 @@
       }
     },
     {
-      "match_id": "3801512f2b1f6969651429212cb1a145b569155a393aab1cabcb15f8bfb61300",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Hiroki Moriya",
-      "player2": "Marat Sharipov",
+      "match_id": "cc4d630baa6f0b6c2268fd98c7bf168230107e2e2e4ff5a51ebb9c20250e7a3f",
+      "tournament_name": "WTA Limoges 2026",
+      "tournament_group": "WTA Limoges 2026",
+      "tournament_key": "wta limoges 2026",
+      "player1": "Ekaterina Alexandrova",
+      "player2": "Joanna Garland",
       "identity_key": [
-        "hiroki moriya",
-        "marat sharipov"
+        "ekaterina alexandrova",
+        "joanna garland"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
+        "tournament_name": "WTA Limoges 2026",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Hiroki Moriya",
-          "Marat Sharipov"
+          "Ekaterina Alexandrova",
+          "Joanna Garland"
         ],
         "require_unique_match": true
       },

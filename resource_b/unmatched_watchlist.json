@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-19T19:29:12.482297+00:00",
+  "updated_at_utc": "2026-12-19T19:57:22.873075+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -2575,6 +2575,19 @@
       ],
       "first_quarantined_utc": "2026-12-08T17:54:54.193855+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-08T17:54:54.193855+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "player1": "Juan Pablo Ficovich",
+      "player2": "Bruno Fernandez",
+      "identity_key": [
+        "bruno fernandez",
+        "juan pablo ficovich"
+      ],
+      "first_quarantined_utc": "2026-12-19T19:57:22.873075+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-19T19:57:22.873075+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
