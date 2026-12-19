@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "dc20be0011d32c790d9b4b77253ea473c8d7989b866121ec04b85e7892af7351",
-  "match_count": 6,
+  "master_sha256": "ccef05a96be6bfc7d9a7011cf7b4809d892ab8251997515bfea552fcdeb5c764",
+  "match_count": 5,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -22,7 +22,6 @@
     {
       "tournament_name": "WTA Limoges 2026",
       "match_ids": [
-        "21f52fcbe18fad44e5e0d9b0ddc75668542f9e49551b0fc83db61fd06d5a1b2a",
         "a646e10c283817b9e684efee8f967b9f78718e422fb029d956959023c71e2d00"
       ]
     }
@@ -139,37 +138,6 @@
         "competitor_names": [
           "Mateus Alves",
           "Alex Hernandez"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "21f52fcbe18fad44e5e0d9b0ddc75668542f9e49551b0fc83db61fd06d5a1b2a",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Ekaterina Alexandrova",
-      "competitor_b": "Shuai Zhang",
-      "identity_key": [
-        "ekaterina alexandrova",
-        "shuai zhang"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Ekaterina Alexandrova",
-          "Shuai Zhang"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
