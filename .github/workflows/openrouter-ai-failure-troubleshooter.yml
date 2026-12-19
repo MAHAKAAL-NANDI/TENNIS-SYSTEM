@@ -11,7 +11,6 @@ on:
       - "Submitted batch count regression"
       - "Daily Watchlist Integrity Audit"
       - "OpenRouter Controlled Failure Test"
-    branches: [main]
     types: [completed]
   workflow_dispatch:
 permissions:
@@ -154,4 +153,4 @@ jobs:
             exit 0
           fi
           gh pr checks "$BRANCH" --repo "$REPO" --watch --fail-fast
-          gh pr merge "$BRANCH" --repo "$REPO" --auto --squash --delete-branch
+          gh pr merge "$BRANCH" --repo "$REPO" --squash --delete-branch
