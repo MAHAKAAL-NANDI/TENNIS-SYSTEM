@@ -68,6 +68,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Require automation token that can trigger CI
+        env:
+          GH_AUTOMATION_TOKEN: ${{ secrets.GH_AUTOMATION_TOKEN }}
+        run: |
+          if [ -z "$GH_AUTOMATION_TOKEN" ]; then
+            echo "::error::Add the GH_AUTOMATION_TOKEN repository secret. GITHUB_TOKEN cannot reliably trigger CI for pushed repair branches."
+            exit 1
+          fi
       - name: Checkout troubleshooter scripts
         uses: actions/checkout@v4
       - name: Checkout failed source revision for diagnosis
@@ -75,10 +83,10 @@ jobs:
         with:
           ref: ${{ github.event.workflow_run.head_sha }}
           path: failed-source
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_AUTOMATION_TOKEN }}
       - name: Download failed run logs
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.GH_AUTOMATION_TOKEN }}
           RUN_ID: ${{ github.event.workflow_run.id }}
           REPO: ${{ github.repository }}
         run: |
@@ -111,7 +119,7 @@ jobs:
       - name: Prepare isolated repair pull request
         if: success()
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.GH_AUTOMATION_TOKEN }}
           REPO: ${{ github.repository }}
           BASE_BRANCH: ${{ github.event.workflow_run.head_branch }}
           FAILED_SHA: ${{ github.event.workflow_run.head_sha }}
