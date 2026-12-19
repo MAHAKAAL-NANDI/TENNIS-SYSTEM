@@ -1,17 +1,16 @@
 name: OpenRouter AI Failure Troubleshooter
 on:
   workflow_run:
+    branches: [main]
     types: [completed]
 permissions:
   actions: read
-  contents: read
-  pull-requests: read
 concurrency:
   group: openrouter-triage-${{ github.event.workflow_run.id }}
   cancel-in-progress: false
 jobs:
   analyze:
-    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.name != 'OpenRouter AI Failure Troubleshooter'
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.event != 'pull_request' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.name != 'OpenRouter AI Failure Troubleshooter'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -21,10 +20,10 @@ jobs:
           RUN_ID: ${{ github.event.workflow_run.id }}
           REPO: ${{ github.repository }}
         run: |
-          curl --fail --silent --show-error -L \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/$REPO/actions/runs/$RUN_ID/logs" \
+          curl --fail --silent --show-error -L \\
+            -H "Authorization: Bearer $GH_TOKEN" \\
+            -H "Accept: application/vnd.github+json" \\
+            "https://api.github.com/repos/$REPO/actions/runs/$RUN_ID/logs" \\
             -o /tmp/logs.zip
           python - <<'PY'
           import zipfile
@@ -32,8 +31,8 @@ jobs:
               parts=[]
               for name in z.namelist():
                   if name.endswith('.txt'):
-                      parts.append('\n===== '+name+' =====\n'+z.read(name).decode('utf-8','replace'))
-              text='\n'.join(parts)[-24000:]
+                      parts.append('\\n===== '+name+' =====\\n'+z.read(name).decode('utf-8','replace'))
+              text='\\n'.join(parts)[-24000:]
           open('/tmp/failure.log','w',encoding='utf-8').write(text)
           PY
       - name: Analyze with OpenRouter
