@@ -2,13 +2,13 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "f4e3a26a6a93870459438125e29f62329005df9a8d7249303911a466f94fb522",
+  "master_sha256": "f51361cda4db94efda9b1aa62d878dc06bfc2ff1c249447b2e73017c59b37d80",
   "match_count": 5,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
-        "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2"
+        "6e9c9f0bf6e0e66a91d55001d2e191c3391edebe565c602cb4ea5a641d948638"
       ]
     },
     {
@@ -38,14 +38,14 @@
   ],
   "matches": [
     {
-      "match_id": "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2",
+      "match_id": "6e9c9f0bf6e0e66a91d55001d2e191c3391edebe565c602cb4ea5a641d948638",
       "tournament_name": "Blumenau Challenger 2026",
       "tournament_group": "Blumenau Challenger 2026",
       "tournament_key": "blumenau challenger 2026",
       "competitor_a": "Oriol Roca Batalla",
-      "competitor_b": "Alvaro Guillen Meza",
+      "competitor_b": "Nicolas Kicker",
       "identity_key": [
-        "alvaro guillen meza",
+        "nicolas kicker",
         "oriol roca batalla"
       ],
       "provider": "skyfair247",
@@ -54,7 +54,7 @@
         "require_tournament_match_when_provided": true,
         "competitor_names": [
           "Oriol Roca Batalla",
-          "Alvaro Guillen Meza"
+          "Nicolas Kicker"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
