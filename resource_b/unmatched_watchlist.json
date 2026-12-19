@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-19T13:34:50.044063+00:00",
+  "updated_at_utc": "2026-12-19T14:12:47.210015+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -469,6 +469,32 @@
       ],
       "first_quarantined_utc": "2026-12-16T18:42:11.240813+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-16T18:42:11.240813+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Nicolas Kicker",
+      "player2": "Santiago De La Fuente",
+      "identity_key": [
+        "nicolas kicker",
+        "santiago de la fuente"
+      ],
+      "first_quarantined_utc": "2026-12-19T14:12:47.210015+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-19T14:12:47.210015+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Blumenau Challenger 2026",
+      "tournament_key": "blumenau challenger 2026",
+      "player1": "Oriol Roca Batalla",
+      "player2": "Alvaro Guillen Meza",
+      "identity_key": [
+        "alvaro guillen meza",
+        "oriol roca batalla"
+      ],
+      "first_quarantined_utc": "2026-12-19T14:12:47.210015+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-19T14:12:47.210015+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -1652,6 +1678,19 @@
       ],
       "first_quarantined_utc": "2026-12-18T11:19:22.608069+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-18T11:19:22.608069+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "player1": "Giorgio Tabacco",
+      "player2": "Gabriel Debru",
+      "identity_key": [
+        "gabriel debru",
+        "giorgio tabacco"
+      ],
+      "first_quarantined_utc": "2026-12-19T14:12:47.210015+00:00",
+      "last_seen_in_retained_watchlist_utc": "2026-12-19T14:12:47.210015+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {

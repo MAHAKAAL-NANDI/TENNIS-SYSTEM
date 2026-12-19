@@ -2,20 +2,12 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "043983c863d15ee5ebf44f4a2e412ef99272ae1f101216d3439c62bd1d682fd1",
-  "match_count": 8,
+  "master_sha256": "c43d7291fa8f0925e162c8b3226f9330294d1d37038519de7530d9c7caf15b51",
+  "match_count": 5,
   "tournament_groups": [
-    {
-      "tournament_name": "Blumenau Challenger 2026",
-      "match_ids": [
-        "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2",
-        "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3"
-      ]
-    },
     {
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
-        "46b17367eb360e3e14ac3b7ac183d1c342b92702a71aff34240f529e4d015850",
         "c78ccaedeaed58aac7ab72c844ba9b8634c4f7a38b8631d5936d4403dd6d8519"
       ]
     },
@@ -35,141 +27,6 @@
     }
   ],
   "matches": [
-    {
-      "match_id": "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Nicolas Kicker",
-      "player2": "Santiago De La Fuente",
-      "identity_key": [
-        "nicolas kicker",
-        "santiago de la fuente"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Nicolas Kicker",
-          "Santiago De La Fuente"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Oriol Roca Batalla",
-      "player2": "Alvaro Guillen Meza",
-      "identity_key": [
-        "alvaro guillen meza",
-        "oriol roca batalla"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Oriol Roca Batalla",
-          "Alvaro Guillen Meza"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "46b17367eb360e3e14ac3b7ac183d1c342b92702a71aff34240f529e4d015850",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "player1": "Giorgio Tabacco",
-      "player2": "Gabriel Debru",
-      "identity_key": [
-        "gabriel debru",
-        "giorgio tabacco"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Giorgio Tabacco",
-          "Gabriel Debru"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
     {
       "match_id": "c78ccaedeaed58aac7ab72c844ba9b8634c4f7a38b8631d5936d4403dd6d8519",
       "tournament_name": "Guanzate Challenger 2026",
