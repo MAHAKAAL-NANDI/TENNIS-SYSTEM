@@ -2,14 +2,13 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "ccef05a96be6bfc7d9a7011cf7b4809d892ab8251997515bfea552fcdeb5c764",
-  "match_count": 5,
+  "master_sha256": "02405735722495c9f652deb1b99fe8c56c4874856ed1801455dfbf0f0ffdac4f",
+  "match_count": 4,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
-        "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2",
-        "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3"
+        "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2"
       ]
     },
     {
@@ -27,51 +26,6 @@
     }
   ],
   "matches": [
-    {
-      "match_id": "d398ae850d5c5c59a024b5456d5f097fc18d56456ae22ee2af5afe8e73e1e8c3",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "player1": "Nicolas Kicker",
-      "player2": "Santiago De La Fuente",
-      "identity_key": [
-        "nicolas kicker",
-        "santiago de la fuente"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Nicolas Kicker",
-          "Santiago De La Fuente"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
     {
       "match_id": "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2",
       "tournament_name": "Blumenau Challenger 2026",
