@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "1c88b3193d513df7f109e528d83b51e031150ef6a54d5d3af2ec1a5086513fd2",
-  "match_count": 4,
+  "master_sha256": "f4e3a26a6a93870459438125e29f62329005df9a8d7249303911a466f94fb522",
+  "match_count": 5,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -15,6 +15,12 @@
       "tournament_name": "Guanzate Challenger 2026",
       "match_ids": [
         "5b8f0756ae7ff95935ba890e550b2caa6bf0e418ca3f7e474d5e559609d1a093"
+      ]
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "match_ids": [
+        "fe7128208cbf465e84cd01b076af8146dd96fd56905858f33d4dbdd8dc3056b0"
       ]
     },
     {
@@ -80,6 +86,37 @@
         "competitor_names": [
           "Svyatoslav Gulin",
           "Giorgio Tabacco"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "fe7128208cbf465e84cd01b076af8146dd96fd56905858f33d4dbdd8dc3056b0",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Mateus Alves",
+      "competitor_b": "Juan Pablo Ficovich",
+      "identity_key": [
+        "juan pablo ficovich",
+        "mateus alves"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Mateus Alves",
+          "Juan Pablo Ficovich"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
