@@ -2,13 +2,31 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "53d2cbdf31ea6689b90026792ec84630dbe9b9cf6982c56a7494d78b38179dc1",
-  "match_count": 2,
+  "master_sha256": "bf87b2de58be591db7c5b3069f499fead3efc63608e9c652ee7ab2af14a7eed2",
+  "match_count": 5,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "214abe8dc096b761a24e7a0f7496b7405f8dda31970ac7074752a4ac0cf30fc2"
+      ]
+    },
+    {
+      "tournament_name": "Guanzate Challenger 2026",
+      "match_ids": [
+        "5b8f0756ae7ff95935ba890e550b2caa6bf0e418ca3f7e474d5e559609d1a093"
+      ]
+    },
+    {
+      "tournament_name": "La Paz Challenger 2026",
+      "match_ids": [
+        "eef1254d16a2c982d8591e908c6f46ee7159f8145d182bcab59df7a62c70f996"
+      ]
+    },
+    {
+      "tournament_name": "Nonthaburi Challenger 2026",
+      "match_ids": [
+        "3801512f2b1f6969651429212cb1a145b569155a393aab1cabcb15f8bfb61300"
       ]
     },
     {
@@ -37,6 +55,99 @@
         "competitor_names": [
           "Oriol Roca Batalla",
           "Alvaro Guillen Meza"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "5b8f0756ae7ff95935ba890e550b2caa6bf0e418ca3f7e474d5e559609d1a093",
+      "tournament_name": "Guanzate Challenger 2026",
+      "tournament_group": "Guanzate Challenger 2026",
+      "tournament_key": "guanzate challenger 2026",
+      "competitor_a": "Svyatoslav Gulin",
+      "competitor_b": "Giorgio Tabacco",
+      "identity_key": [
+        "giorgio tabacco",
+        "svyatoslav gulin"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Guanzate Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Svyatoslav Gulin",
+          "Giorgio Tabacco"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "eef1254d16a2c982d8591e908c6f46ee7159f8145d182bcab59df7a62c70f996",
+      "tournament_name": "La Paz Challenger 2026",
+      "tournament_group": "La Paz Challenger 2026",
+      "tournament_key": "la paz challenger 2026",
+      "competitor_a": "Juan Pablo Ficovich",
+      "competitor_b": "Bruno Fernandez",
+      "identity_key": [
+        "bruno fernandez",
+        "juan pablo ficovich"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "La Paz Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Juan Pablo Ficovich",
+          "Bruno Fernandez"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "3801512f2b1f6969651429212cb1a145b569155a393aab1cabcb15f8bfb61300",
+      "tournament_name": "Nonthaburi Challenger 2026",
+      "tournament_group": "Nonthaburi Challenger 2026",
+      "tournament_key": "nonthaburi challenger 2026",
+      "competitor_a": "Hiroki Moriya",
+      "competitor_b": "Marat Sharipov",
+      "identity_key": [
+        "hiroki moriya",
+        "marat sharipov"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "Nonthaburi Challenger 2026",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Hiroki Moriya",
+          "Marat Sharipov"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
