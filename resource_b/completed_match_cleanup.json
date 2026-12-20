@@ -2,60 +2,17 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "a8796cb5281e59cbbd251588e5bac0751f18f1f4fd59f84f57cc306fc052e28e",
-  "match_count": 3,
+  "master_sha256": "997dd424644eeadad092793104ea04060839387518e3ee70e2fb90c227c98a45",
+  "match_count": 1,
   "tournament_groups": [
-    {
-      "tournament_name": "Blumenau Challenger 2026",
-      "match_ids": [
-        "6e9c9f0bf6e0e66a91d55001d2e191c3391edebe565c602cb4ea5a641d948638"
-      ]
-    },
     {
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "fe7128208cbf465e84cd01b076af8146dd96fd56905858f33d4dbdd8dc3056b0"
       ]
-    },
-    {
-      "tournament_name": "WTA Limoges 2026",
-      "match_ids": [
-        "cc4d630baa6f0b6c2268fd98c7bf168230107e2e2e4ff5a51ebb9c20250e7a3f"
-      ]
     }
   ],
   "matches": [
-    {
-      "match_id": "6e9c9f0bf6e0e66a91d55001d2e191c3391edebe565c602cb4ea5a641d948638",
-      "tournament_name": "Blumenau Challenger 2026",
-      "tournament_group": "Blumenau Challenger 2026",
-      "tournament_key": "blumenau challenger 2026",
-      "competitor_a": "Oriol Roca Batalla",
-      "competitor_b": "Nicolas Kicker",
-      "identity_key": [
-        "nicolas kicker",
-        "oriol roca batalla"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Blumenau Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Oriol Roca Batalla",
-          "Nicolas Kicker"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
     {
       "match_id": "fe7128208cbf465e84cd01b076af8146dd96fd56905858f33d4dbdd8dc3056b0",
       "tournament_name": "La Paz Challenger 2026",
@@ -74,37 +31,6 @@
         "competitor_names": [
           "Mateus Alves",
           "Juan Pablo Ficovich"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "cc4d630baa6f0b6c2268fd98c7bf168230107e2e2e4ff5a51ebb9c20250e7a3f",
-      "tournament_name": "WTA Limoges 2026",
-      "tournament_group": "WTA Limoges 2026",
-      "tournament_key": "wta limoges 2026",
-      "competitor_a": "Ekaterina Alexandrova",
-      "competitor_b": "Joanna Garland",
-      "identity_key": [
-        "ekaterina alexandrova",
-        "joanna garland"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Limoges 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Ekaterina Alexandrova",
-          "Joanna Garland"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
