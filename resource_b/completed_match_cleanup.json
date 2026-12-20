@@ -2,19 +2,13 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "b3dc26a18f0fbf994baa614744670e9632fd5c0d31f60dc43c878b87b6938fde",
-  "match_count": 4,
+  "master_sha256": "a8796cb5281e59cbbd251588e5bac0751f18f1f4fd59f84f57cc306fc052e28e",
+  "match_count": 3,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
       "match_ids": [
         "6e9c9f0bf6e0e66a91d55001d2e191c3391edebe565c602cb4ea5a641d948638"
-      ]
-    },
-    {
-      "tournament_name": "Guanzate Challenger 2026",
-      "match_ids": [
-        "5b8f0756ae7ff95935ba890e550b2caa6bf0e418ca3f7e474d5e559609d1a093"
       ]
     },
     {
@@ -49,37 +43,6 @@
         "competitor_names": [
           "Oriol Roca Batalla",
           "Nicolas Kicker"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "5b8f0756ae7ff95935ba890e550b2caa6bf0e418ca3f7e474d5e559609d1a093",
-      "tournament_name": "Guanzate Challenger 2026",
-      "tournament_group": "Guanzate Challenger 2026",
-      "tournament_key": "guanzate challenger 2026",
-      "competitor_a": "Svyatoslav Gulin",
-      "competitor_b": "Giorgio Tabacco",
-      "identity_key": [
-        "giorgio tabacco",
-        "svyatoslav gulin"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Guanzate Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Svyatoslav Gulin",
-          "Giorgio Tabacco"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
