@@ -2,8 +2,8 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "f51361cda4db94efda9b1aa62d878dc06bfc2ff1c249447b2e73017c59b37d80",
-  "match_count": 5,
+  "master_sha256": "b3dc26a18f0fbf994baa614744670e9632fd5c0d31f60dc43c878b87b6938fde",
+  "match_count": 4,
   "tournament_groups": [
     {
       "tournament_name": "Blumenau Challenger 2026",
@@ -21,12 +21,6 @@
       "tournament_name": "La Paz Challenger 2026",
       "match_ids": [
         "fe7128208cbf465e84cd01b076af8146dd96fd56905858f33d4dbdd8dc3056b0"
-      ]
-    },
-    {
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "match_ids": [
-        "3801512f2b1f6969651429212cb1a145b569155a393aab1cabcb15f8bfb61300"
       ]
     },
     {
@@ -145,51 +139,6 @@
         "player_names": [
           "Mateus Alves",
           "Juan Pablo Ficovich"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "3801512f2b1f6969651429212cb1a145b569155a393aab1cabcb15f8bfb61300",
-      "tournament_name": "Nonthaburi Challenger 2026",
-      "tournament_group": "Nonthaburi Challenger 2026",
-      "tournament_key": "nonthaburi challenger 2026",
-      "player1": "Hiroki Moriya",
-      "player2": "Marat Sharipov",
-      "identity_key": [
-        "hiroki moriya",
-        "marat sharipov"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "Nonthaburi Challenger 2026",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Hiroki Moriya",
-          "Marat Sharipov"
         ],
         "require_unique_match": true
       },
