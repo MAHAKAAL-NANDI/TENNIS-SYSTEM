@@ -275,21 +275,34 @@ class SkyfairSnapshotTests(unittest.TestCase):
         import json
         records = [json.loads(line.split(" ", 1)[1]) for line in diagnostics]
         self.assertEqual(len(records), 2)
-        self.assertEqual(records[0]["outcome"], "SKIPPED_IDENTITY")
-        self.assertEqual(records[0]["reason"], "MISSING_TOURNAMENT")
+        self.assertEqual(records[0]["outcome"], "IDENTITY_ACCEPTED")
+        self.assertIsNone(records[0]["reason"])
+        self.assertEqual(records[0]["identity_fallback"], "EXACT_UNIQUE_PLAYER_PAIR_AND_EVENT_ID")
         self.assertEqual(records[0]["player1"], "Nicolas Jarry")
         self.assertEqual(records[0]["player2"], "Ignacio Monzon")
         self.assertEqual(records[1]["outcome"], "IDENTITY_ACCEPTED")
-        self.assertEqual(len(matches), 1)
+        self.assertEqual(len(matches), 2)
 
-    def test_missing_tournament_accepted_only_for_unique_live_pair_with_event_id(self):
-        row = {"runnerName1":"Jacopo Berrettini","runnerName2":"Pavel Lagutin", "eventId":"lagutin-live","isInPlay":1,"score":"(1) 0 - 1 (1)"}
+    def test_missing_tournament_accepted_for_unique_pair_and_event_id_but_not_alerted(self):
+        row = {"runnerName1":"Jacopo Berrettini","runnerName2":"Pavel Lagutin",
+               "eventId":"lagutin-live","isInPlay":1,"score":"(1) 0 - 1 (1)"}
         output = io.StringIO()
         with patch("sys.stdout", output):
             matches = parse_live_rows([row])
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0].tournament_name, "")
-        self.assertIn("EXACT_UNIQUE_PLAYER_PAIR_EVENT_ID_AND_LIVE_STATUS", output.getvalue())
+        self.assertIn("EXACT_UNIQUE_PLAYER_PAIR_AND_EVENT_ID", output.getvalue())
+        self.assertFalse(is_deciding_set_started(matches[0]))
+        self.assertFalse(is_deciding_set_in_progress(matches[0]))
+
+    def test_missing_tournament_upcoming_event_is_counted_without_becoming_live(self):
+        row = {"runnerName1":"Dmitry Popko","runnerName2":"Cagan Tufekci",
+               "eventId":"upcoming-1","CompetionId":"1234","isInPlay":False}
+        matches = parse_live_rows([row])
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0].status, "active")
+        self.assertIsNone(matches[0].sets)
+        self.assertFalse(is_deciding_set_started(matches[0]))
 
     def test_missing_tournament_duplicate_player_pair_remains_rejected(self):
         rows = [

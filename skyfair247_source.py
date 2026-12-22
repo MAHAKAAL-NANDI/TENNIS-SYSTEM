@@ -145,10 +145,12 @@ def parse_live_rows(rows):
             "LIVE", "IN_PLAY", "INPLAY", "SET_1", "SET_2", "SET_3",
             "DECIDING", "DECIDING_SET"
         })
-        missing_tournament_live = source_is_live or confirmed_live_status
+        # eventId + a unique, valid player pair is sufficient to retain a
+        # feed row even when Skyfair omits CompetionName. This is event
+        # identity only; it does NOT establish tournament format or live state.
         missing_tournament_is_safe = bool(
             not tournament and source_event_id and exact_pair
-            and pair_counts.get(exact_pair) == 1 and missing_tournament_live
+            and pair_counts.get(exact_pair) == 1
         )
         identity_problem = (
             "MISSING_PLAYER_1" if not p1 else
@@ -186,7 +188,7 @@ def parse_live_rows(rows):
             "raw_keys": sorted(str(key) for key in row.keys()),
             "outcome": "SKIPPED_IDENTITY" if identity_problem else "IDENTITY_ACCEPTED",
             "reason": identity_problem,
-            "identity_fallback": "EXACT_UNIQUE_PLAYER_PAIR_EVENT_ID_AND_LIVE_STATUS" if missing_tournament_is_safe else None,
+            "identity_fallback": "EXACT_UNIQUE_PLAYER_PAIR_AND_EVENT_ID" if missing_tournament_is_safe else None,
         }
         print("SKYFAIR_RAW_ROW_DIAG", json.dumps(diag, ensure_ascii=False, sort_keys=True, default=str))
         if identity_problem:
@@ -347,6 +349,10 @@ def is_deciding_set_started(match):
     must be exactly 0-0; later scores such as 1-0 or 4-0 are deliberately
     rejected so a missed opening snapshot cannot create a late alert.
     """
+    # Missing tournament identity is acceptable for feed visibility, but
+    # never for an alert: without the competition we cannot verify BO3 format.
+    if not str(match.tournament_name or "").strip():
+        return False
     if is_best_of_five_tournament(match.tournament_name):
         return False
     if match.sets != (1, 1) or match.status not in {"live", "deciding_set"}:
@@ -364,6 +370,9 @@ def is_deciding_set_started(match):
 
 def is_deciding_set_in_progress(match):
     """True for a live third set after 0-0, used only for labelled recovery."""
+    # Unknown competition identity must never qualify for a BO3 recovery alert.
+    if not str(match.tournament_name or "").strip():
+        return False
     if is_best_of_five_tournament(match.tournament_name):
         return False
     if match.sets != (1, 1) or match.status not in {"live", "deciding_set"}:
