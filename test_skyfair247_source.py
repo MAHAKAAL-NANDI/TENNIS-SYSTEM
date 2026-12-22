@@ -281,7 +281,7 @@ class SkyfairSnapshotTests(unittest.TestCase):
         self.assertEqual(records[0]["player1"], "Nicolas Jarry")
         self.assertEqual(records[0]["player2"], "Ignacio Monzon")
         self.assertEqual(records[1]["outcome"], "IDENTITY_ACCEPTED")
-        self.assertEqual(len(matches), 1)
+        self.assertEqual(len(matches), 2)
 
     def test_missing_tournament_accepted_for_unique_pair_and_event_id_but_not_alerted(self):
         row = {"runnerName1":"Jacopo Berrettini","runnerName2":"Pavel Lagutin",
