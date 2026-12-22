@@ -275,8 +275,9 @@ class SkyfairSnapshotTests(unittest.TestCase):
         import json
         records = [json.loads(line.split(" ", 1)[1]) for line in diagnostics]
         self.assertEqual(len(records), 2)
-        self.assertEqual(records[0]["outcome"], "SKIPPED_IDENTITY")
-        self.assertEqual(records[0]["reason"], "MISSING_TOURNAMENT")
+        self.assertEqual(records[0]["outcome"], "IDENTITY_ACCEPTED")
+        self.assertIsNone(records[0]["reason"])
+        self.assertEqual(records[0]["identity_fallback"], "EXACT_UNIQUE_PLAYER_PAIR_AND_EVENT_ID")
         self.assertEqual(records[0]["player1"], "Nicolas Jarry")
         self.assertEqual(records[0]["player2"], "Ignacio Monzon")
         self.assertEqual(records[1]["outcome"], "IDENTITY_ACCEPTED")
