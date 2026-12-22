@@ -145,7 +145,6 @@ def parse_live_rows(rows):
             "LIVE", "IN_PLAY", "INPLAY", "SET_1", "SET_2", "SET_3",
             "DECIDING", "DECIDING_SET"
         })
-        missing_tournament_live = source_is_live or confirmed_live_status
         # eventId + a unique, valid player pair is sufficient to retain a
         # feed row even when Skyfair omits CompetionName. This is event
         # identity only; it does NOT establish tournament format or live state.
@@ -371,6 +370,9 @@ def is_deciding_set_started(match):
 
 def is_deciding_set_in_progress(match):
     """True for a live third set after 0-0, used only for labelled recovery."""
+    # Unknown competition identity must never qualify for a BO3 recovery alert.
+    if not str(match.tournament_name or "").strip():
+        return False
     if is_best_of_five_tournament(match.tournament_name):
         return False
     if match.sets != (1, 1) or match.status not in {"live", "deciding_set"}:
