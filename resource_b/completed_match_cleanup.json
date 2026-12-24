@@ -2,35 +2,67 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "997dd424644eeadad092793104ea04060839387518e3ee70e2fb90c227c98a45",
-  "match_count": 1,
+  "master_sha256": "a0c134f27f9041b918d9a4384b3408fff1c1dd28f5b0a485023972f68b640dc9",
+  "match_count": 2,
   "tournament_groups": [
     {
-      "tournament_name": "La Paz Challenger 2026",
+      "tournament_name": "The Six",
       "match_ids": [
-        "fe7128208cbf465e84cd01b076af8146dd96fd56905858f33d4dbdd8dc3056b0"
+        "38af7346a2d123ddbde879066da4be8690eca5c7464954894973999c9afa812b",
+        "89b9aa09af02a25c6846630f97a4a3aa90b21db596eb0b8a4554c2988a44a139"
       ]
     }
   ],
   "matches": [
     {
-      "match_id": "fe7128208cbf465e84cd01b076af8146dd96fd56905858f33d4dbdd8dc3056b0",
-      "tournament_name": "La Paz Challenger 2026",
-      "tournament_group": "La Paz Challenger 2026",
-      "tournament_key": "la paz challenger 2026",
-      "competitor_a": "Mateus Alves",
-      "competitor_b": "Juan Pablo Ficovich",
+      "match_id": "89b9aa09af02a25c6846630f97a4a3aa90b21db596eb0b8a4554c2988a44a139",
+      "tournament_name": "The Six",
+      "tournament_group": "The Six",
+      "tournament_key": "the six",
+      "competitor_a": "Aryna Sabalenka",
+      "competitor_b": "Naomi Osaka",
       "identity_key": [
-        "juan pablo ficovich",
-        "mateus alves"
+        "aryna sabalenka",
+        "naomi osaka"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "La Paz Challenger 2026",
+        "tournament_name": "The Six",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Mateus Alves",
-          "Juan Pablo Ficovich"
+          "Aryna Sabalenka",
+          "Naomi Osaka"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "38af7346a2d123ddbde879066da4be8690eca5c7464954894973999c9afa812b",
+      "tournament_name": "The Six",
+      "tournament_group": "The Six",
+      "tournament_key": "the six",
+      "competitor_a": "Iga Swiatek",
+      "competitor_b": "Jasmine Paolini",
+      "identity_key": [
+        "iga swiatek",
+        "jasmine paolini"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "The Six",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Iga Swiatek",
+          "Jasmine Paolini"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
