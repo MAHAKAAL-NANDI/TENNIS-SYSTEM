@@ -2,35 +2,81 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "5804ba47fc27320bebe85eb7f5202a656ddc737de014344e4abcdc4ee205b188",
-  "match_count": 1,
+  "master_sha256": "4a4cfbaf4527ecad63c4f2ade11830a2eea1e0e453569e9c048e57765e940abd",
+  "match_count": 2,
   "tournament_groups": [
     {
       "tournament_name": "The Six",
       "match_ids": [
-        "38af7346a2d123ddbde879066da4be8690eca5c7464954894973999c9afa812b"
+        "0a1efab7e8d57919e786cd170504bdc4a58ada05b2d238dc6e4c3898e64e93a0",
+        "2a8d3b287ddb811e116878e33e99afced854e15b4e7244fff08c29013d58fa53"
       ]
     }
   ],
   "matches": [
     {
-      "match_id": "38af7346a2d123ddbde879066da4be8690eca5c7464954894973999c9afa812b",
+      "match_id": "2a8d3b287ddb811e116878e33e99afced854e15b4e7244fff08c29013d58fa53",
       "tournament_name": "The Six",
       "tournament_group": "The Six",
       "tournament_key": "the six",
-      "player1": "Iga Swiatek",
-      "player2": "Jasmine Paolini",
+      "player1": "Elena Rybakina",
+      "player2": "Aryna Sabalenka",
       "identity_key": [
-        "iga swiatek",
-        "jasmine paolini"
+        "aryna sabalenka",
+        "elena rybakina"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "The Six",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Iga Swiatek",
-          "Jasmine Paolini"
+          "Elena Rybakina",
+          "Aryna Sabalenka"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "0a1efab7e8d57919e786cd170504bdc4a58ada05b2d238dc6e4c3898e64e93a0",
+      "tournament_name": "The Six",
+      "tournament_group": "The Six",
+      "tournament_key": "the six",
+      "player1": "Mirra Andreeva",
+      "player2": "Iga Swiatek",
+      "identity_key": [
+        "iga swiatek",
+        "mirra andreeva"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "The Six",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Mirra Andreeva",
+          "Iga Swiatek"
         ],
         "require_unique_match": true
       },
