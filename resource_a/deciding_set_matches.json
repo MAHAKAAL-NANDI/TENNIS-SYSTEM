@@ -2,63 +2,17 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "a0c134f27f9041b918d9a4384b3408fff1c1dd28f5b0a485023972f68b640dc9",
-  "match_count": 2,
+  "master_sha256": "5804ba47fc27320bebe85eb7f5202a656ddc737de014344e4abcdc4ee205b188",
+  "match_count": 1,
   "tournament_groups": [
     {
       "tournament_name": "The Six",
       "match_ids": [
-        "38af7346a2d123ddbde879066da4be8690eca5c7464954894973999c9afa812b",
-        "89b9aa09af02a25c6846630f97a4a3aa90b21db596eb0b8a4554c2988a44a139"
+        "38af7346a2d123ddbde879066da4be8690eca5c7464954894973999c9afa812b"
       ]
     }
   ],
   "matches": [
-    {
-      "match_id": "89b9aa09af02a25c6846630f97a4a3aa90b21db596eb0b8a4554c2988a44a139",
-      "tournament_name": "The Six",
-      "tournament_group": "The Six",
-      "tournament_key": "the six",
-      "player1": "Aryna Sabalenka",
-      "player2": "Naomi Osaka",
-      "identity_key": [
-        "aryna sabalenka",
-        "naomi osaka"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "The Six",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Aryna Sabalenka",
-          "Naomi Osaka"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
     {
       "match_id": "38af7346a2d123ddbde879066da4be8690eca5c7464954894973999c9afa812b",
       "tournament_name": "The Six",
