@@ -2,63 +2,17 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "4a4cfbaf4527ecad63c4f2ade11830a2eea1e0e453569e9c048e57765e940abd",
-  "match_count": 2,
+  "master_sha256": "f9a1e749c5cfea19e3db522195a8c9df78dc1291180d7e954c763be3c143998a",
+  "match_count": 1,
   "tournament_groups": [
     {
       "tournament_name": "The Six",
       "match_ids": [
-        "0a1efab7e8d57919e786cd170504bdc4a58ada05b2d238dc6e4c3898e64e93a0",
-        "2a8d3b287ddb811e116878e33e99afced854e15b4e7244fff08c29013d58fa53"
+        "0a1efab7e8d57919e786cd170504bdc4a58ada05b2d238dc6e4c3898e64e93a0"
       ]
     }
   ],
   "matches": [
-    {
-      "match_id": "2a8d3b287ddb811e116878e33e99afced854e15b4e7244fff08c29013d58fa53",
-      "tournament_name": "The Six",
-      "tournament_group": "The Six",
-      "tournament_key": "the six",
-      "player1": "Elena Rybakina",
-      "player2": "Aryna Sabalenka",
-      "identity_key": [
-        "aryna sabalenka",
-        "elena rybakina"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "The Six",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Elena Rybakina",
-          "Aryna Sabalenka"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
     {
       "match_id": "0a1efab7e8d57919e786cd170504bdc4a58ada05b2d238dc6e4c3898e64e93a0",
       "tournament_name": "The Six",
