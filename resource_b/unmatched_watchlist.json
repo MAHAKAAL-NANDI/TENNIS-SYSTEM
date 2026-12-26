@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2026-12-26T21:46:38.416697+00:00",
+  "updated_at_utc": "2026-12-26T22:15:48.384711+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "ATP Next Gen Finals 2026",
@@ -5825,19 +5825,6 @@
       ],
       "first_quarantined_utc": "2026-12-04T22:17:11.536043+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-04T22:17:11.536043+00:00",
-      "status": "feed_absent_not_confirmed_finished"
-    },
-    {
-      "tournament_name": "The Six",
-      "tournament_key": "the six",
-      "player1": "Aryna Sabalenka",
-      "player2": "Mirra Andreeva",
-      "identity_key": [
-        "aryna sabalenka",
-        "mirra andreeva"
-      ],
-      "first_quarantined_utc": "2026-12-26T21:46:38.416697+00:00",
-      "last_seen_in_retained_watchlist_utc": "2026-12-26T21:46:38.416697+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
