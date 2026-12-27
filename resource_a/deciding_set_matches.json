@@ -2,20 +2,14 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "5e9ad5e8824f4b21a9111286e4a43dc3fe3a16c6aa22acc11cff2dc01c247bdd",
-  "match_count": 3,
+  "master_sha256": "1c21e3d3de73803655744d1d7104aac99448c69d07504bb9a746c468863feb00",
+  "match_count": 2,
   "tournament_groups": [
     {
       "tournament_name": "6 Kings Slam Exhibition",
       "match_ids": [
         "0b9d61d170b64b751d510c8f55dc6d7dfef25b15b92335c3a345db9753e791f7",
         "253d944991e5521c5b76232697e32c93afcf1d495e3eaa84fdc9a297ac608201"
-      ]
-    },
-    {
-      "tournament_name": "The Six",
-      "match_ids": [
-        "715cd8c3b86ab0406c8c8becc44c1523183bd12f39586b0b1c4634df98f318f7"
       ]
     }
   ],
@@ -83,51 +77,6 @@
         "player_names": [
           "Daniil Medvedev",
           "Lorenzo Musetti"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "715cd8c3b86ab0406c8c8becc44c1523183bd12f39586b0b1c4634df98f318f7",
-      "tournament_name": "The Six",
-      "tournament_group": "The Six",
-      "tournament_key": "the six",
-      "player1": "Aryna Sabalenka",
-      "player2": "Mirra Andreeva",
-      "identity_key": [
-        "aryna sabalenka",
-        "mirra andreeva"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "The Six",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Aryna Sabalenka",
-          "Mirra Andreeva"
         ],
         "require_unique_match": true
       },
