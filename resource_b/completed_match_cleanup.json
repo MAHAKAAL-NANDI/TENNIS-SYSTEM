@@ -2,14 +2,13 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "1c21e3d3de73803655744d1d7104aac99448c69d07504bb9a746c468863feb00",
-  "match_count": 2,
+  "master_sha256": "b307c79cbdb0648c2a2c632342919770a7593d61db241e29a4c04724f1b9f1b6",
+  "match_count": 1,
   "tournament_groups": [
     {
       "tournament_name": "6 Kings Slam Exhibition",
       "match_ids": [
-        "0b9d61d170b64b751d510c8f55dc6d7dfef25b15b92335c3a345db9753e791f7",
-        "253d944991e5521c5b76232697e32c93afcf1d495e3eaa84fdc9a297ac608201"
+        "0b9d61d170b64b751d510c8f55dc6d7dfef25b15b92335c3a345db9753e791f7"
       ]
     }
   ],
@@ -32,37 +31,6 @@
         "competitor_names": [
           "Alexander Zverev",
           "Casper Ruud"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "253d944991e5521c5b76232697e32c93afcf1d495e3eaa84fdc9a297ac608201",
-      "tournament_name": "6 Kings Slam Exhibition",
-      "tournament_group": "6 Kings Slam Exhibition",
-      "tournament_key": "6 kings slam exhibition",
-      "competitor_a": "Daniil Medvedev",
-      "competitor_b": "Lorenzo Musetti",
-      "identity_key": [
-        "daniil medvedev",
-        "lorenzo musetti"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "6 Kings Slam Exhibition",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Daniil Medvedev",
-          "Lorenzo Musetti"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
