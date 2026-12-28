@@ -2,35 +2,35 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "b307c79cbdb0648c2a2c632342919770a7593d61db241e29a4c04724f1b9f1b6",
+  "master_sha256": "61b4fd6ba57ac0cbd7a1392832c1b922de153b326de78ad1f873ac0bb2aa210f",
   "match_count": 1,
   "tournament_groups": [
     {
       "tournament_name": "6 Kings Slam Exhibition",
       "match_ids": [
-        "0b9d61d170b64b751d510c8f55dc6d7dfef25b15b92335c3a345db9753e791f7"
+        "f68baad41bf0de78d6b2bc2599463b9aafba84e67ca28e39bc563392dba53468"
       ]
     }
   ],
   "matches": [
     {
-      "match_id": "0b9d61d170b64b751d510c8f55dc6d7dfef25b15b92335c3a345db9753e791f7",
+      "match_id": "f68baad41bf0de78d6b2bc2599463b9aafba84e67ca28e39bc563392dba53468",
       "tournament_name": "6 Kings Slam Exhibition",
       "tournament_group": "6 Kings Slam Exhibition",
       "tournament_key": "6 kings slam exhibition",
-      "player1": "Alexander Zverev",
-      "player2": "Casper Ruud",
+      "player1": "Carlos Alcaraz",
+      "player2": "Alexander Zverev",
       "identity_key": [
         "alexander zverev",
-        "casper ruud"
+        "carlos alcaraz"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "6 Kings Slam Exhibition",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Alexander Zverev",
-          "Casper Ruud"
+          "Carlos Alcaraz",
+          "Alexander Zverev"
         ],
         "require_unique_match": true
       },
