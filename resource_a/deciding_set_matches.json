@@ -2,27 +2,27 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "b0f5ad4f1a9c3b7ad9236ac660e588381aac7b5d3874c753549c938772132d61",
+  "master_sha256": "61b4fd6ba57ac0cbd7a1392832c1b922de153b326de78ad1f873ac0bb2aa210f",
   "match_count": 1,
   "tournament_groups": [
     {
       "tournament_name": "6 Kings Slam Exhibition",
       "match_ids": [
-        "550ccd6bd3eba84473dc8f5c627d670f7505c29658b9f6c9d16c5b2fac407e56"
+        "f68baad41bf0de78d6b2bc2599463b9aafba84e67ca28e39bc563392dba53468"
       ]
     }
   ],
   "matches": [
     {
-      "match_id": "550ccd6bd3eba84473dc8f5c627d670f7505c29658b9f6c9d16c5b2fac407e56",
+      "match_id": "f68baad41bf0de78d6b2bc2599463b9aafba84e67ca28e39bc563392dba53468",
       "tournament_name": "6 Kings Slam Exhibition",
       "tournament_group": "6 Kings Slam Exhibition",
       "tournament_key": "6 kings slam exhibition",
       "player1": "Carlos Alcaraz",
-      "player2": "Lorenzo Musetti",
+      "player2": "Alexander Zverev",
       "identity_key": [
-        "carlos alcaraz",
-        "lorenzo musetti"
+        "alexander zverev",
+        "carlos alcaraz"
       ],
       "provider": "skyfair247",
       "lookup": {
@@ -30,7 +30,7 @@
         "require_tournament_match_when_provided": true,
         "player_names": [
           "Carlos Alcaraz",
-          "Lorenzo Musetti"
+          "Alexander Zverev"
         ],
         "require_unique_match": true
       },
