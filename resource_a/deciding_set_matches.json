@@ -2,35 +2,173 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "61b4fd6ba57ac0cbd7a1392832c1b922de153b326de78ad1f873ac0bb2aa210f",
-  "match_count": 1,
+  "master_sha256": "eab4ad9fe6109be91e2c0c8149c6f6f21dc661237858db1e73b91f1802e90760",
+  "match_count": 4,
   "tournament_groups": [
     {
-      "tournament_name": "6 Kings Slam Exhibition",
+      "tournament_name": "United Cup",
       "match_ids": [
-        "f68baad41bf0de78d6b2bc2599463b9aafba84e67ca28e39bc563392dba53468"
+        "17df33168bab390a2ea450a9c4adc3827c8e5265a184b5d0a48497d3de2ad56a",
+        "7b2eb457b60796d5d5a74e38dc3726872f2821d05252b67c1ad662129a60d4f4",
+        "c86c1f910e3b06f2b0535e35d0a11b15496f7827d1b0f51a7fd121b5300b4c7e",
+        "f7b5efa11e68ba747d93451255141c5df54ea32f3866d2046a359478b7690f40"
       ]
     }
   ],
   "matches": [
     {
-      "match_id": "f68baad41bf0de78d6b2bc2599463b9aafba84e67ca28e39bc563392dba53468",
-      "tournament_name": "6 Kings Slam Exhibition",
-      "tournament_group": "6 Kings Slam Exhibition",
-      "tournament_key": "6 kings slam exhibition",
-      "player1": "Carlos Alcaraz",
-      "player2": "Alexander Zverev",
+      "match_id": "7b2eb457b60796d5d5a74e38dc3726872f2821d05252b67c1ad662129a60d4f4",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Dino Prizmic",
+      "player2": "Aleksandr Shevchenko",
       "identity_key": [
-        "alexander zverev",
-        "carlos alcaraz"
+        "aleksandr shevchenko",
+        "dino prizmic"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "6 Kings Slam Exhibition",
+        "tournament_name": "United Cup",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Carlos Alcaraz",
-          "Alexander Zverev"
+          "Dino Prizmic",
+          "Aleksandr Shevchenko"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "f7b5efa11e68ba747d93451255141c5df54ea32f3866d2046a359478b7690f40",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Donna Vekic",
+      "player2": "Yulia Putintseva",
+      "identity_key": [
+        "donna vekic",
+        "yulia putintseva"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Donna Vekic",
+          "Yulia Putintseva"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "17df33168bab390a2ea450a9c4adc3827c8e5265a184b5d0a48497d3de2ad56a",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Hubert Hurkacz",
+      "player2": "Jerome Kym",
+      "identity_key": [
+        "hubert hurkacz",
+        "jerome kym"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Hubert Hurkacz",
+          "Jerome Kym"
+        ],
+        "require_unique_match": true
+      },
+      "alert_rule": {
+        "event": "bo3_final_winner",
+        "terminal_set_scores": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one_set_each_is_not_final": true,
+        "send_once_per_event": true
+      }
+    },
+    {
+      "match_id": "c86c1f910e3b06f2b0535e35d0a11b15496f7827d1b0f51a7fd121b5300b4c7e",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Maja Chwalinska",
+      "player2": "Belinda Bencic",
+      "identity_key": [
+        "belinda bencic",
+        "maja chwalinska"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "player_names": [
+          "Maja Chwalinska",
+          "Belinda Bencic"
         ],
         "require_unique_match": true
       },
