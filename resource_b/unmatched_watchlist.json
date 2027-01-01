@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2027-01-01T07:00:17.700589+00:00",
+  "updated_at_utc": "2027-01-01T21:50:49.689384+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "6 Kings Slam Exhibition",
@@ -6751,6 +6751,32 @@
       "status": "feed_absent_not_confirmed_finished"
     },
     {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Hubert Hurkacz",
+      "player2": "Jerome Kym",
+      "identity_key": [
+        "hubert hurkacz",
+        "jerome kym"
+      ],
+      "first_quarantined_utc": "2027-01-01T21:50:49.689384+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T21:50:49.689384+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Maja Chwalinska",
+      "player2": "Belinda Bencic",
+      "identity_key": [
+        "belinda bencic",
+        "maja chwalinska"
+      ],
+      "first_quarantined_utc": "2027-01-01T21:50:49.689384+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T21:50:49.689384+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
       "tournament_name": "WTA Angers 2026",
       "tournament_key": "open in arte angers loire",
       "player1": "Aliona Falei",
@@ -6956,6 +6982,19 @@
       ],
       "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
       "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Maria Timofeeva",
+      "player2": "Teodora Kostovic",
+      "identity_key": [
+        "maria timofeeva",
+        "teodora kostovic"
+      ],
+      "first_quarantined_utc": "2027-01-01T21:50:49.689384+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T21:50:49.689384+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {

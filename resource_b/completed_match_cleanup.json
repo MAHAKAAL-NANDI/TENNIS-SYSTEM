@@ -2,42 +2,86 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "023d9107136600b5f674902473d66349ea42f37a1116cc4b0dede6c1fbebb5e5",
-  "match_count": 3,
+  "master_sha256": "a16c36943d7ed74e2cbd505350a8de960eaae829e003c8c6ffab6c5dfd89f9ae",
+  "match_count": 37,
   "tournament_groups": [
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "match_ids": [
+        "26793f7daa2de3d353e05d6f0c02e00b6e6e03901366d4590b3b5a085041acda",
+        "2f051d5ea04f24024f184ff5be9ef465caa77c726c4f40385d65c17adfd3b1fe",
+        "34622aabac5a99a889a4f2e05135462102e71bf209c103683e4bd38fd9ff88d6",
+        "442858a14f46dc742dccfba9097d99b889886c0d94d06b2a5218e48723c57241",
+        "8e09b815bc624fef199cce0a217690a77ee4f91b6a8d708d2e853a640f6afc9b",
+        "9cc216d74d7a94a5930556ce7ee696d9e488c1f6d62bbd17a950188c2d92f828",
+        "a59627fd247f87fc445911be2aed7310b95f0a09ee8d7d32feaba74ccceb0438",
+        "bfcaeea282312852c082c121b6653969f880f4065c10662406667f00889a5293",
+        "c3d6cac1b9c205c36d1bc25614f69ecb430703b9882db027b465ddb11e5b770c",
+        "e315b8beff798c4c5f893fd74e8a0a2daf183a5ad3a5b62c47655d116f1ac021",
+        "e765a83229a801ab3153efd4854c2e0392e980215673522ec059d643a92417b3",
+        "edc1d0a9f9f9fa2e14fec2046c15f65040859abdcee7a7ec6fcd1426df8d858d"
+      ]
+    },
     {
       "tournament_name": "United Cup",
       "match_ids": [
-        "17df33168bab390a2ea450a9c4adc3827c8e5265a184b5d0a48497d3de2ad56a",
-        "c86c1f910e3b06f2b0535e35d0a11b15496f7827d1b0f51a7fd121b5300b4c7e"
+        "2144887e12aa908f76e1a30e83e905efe5a769c00fb3afc83b1795ac513d05ce",
+        "2ed9ded7a62acce05f22d1bb223ebd52ffa528c65e552cba02a11845cdac96d8",
+        "347e533a855296ef33a0a55a0d0d73116b77edc9fecdd9308e3eb3e4b95508e2",
+        "cb98e56072a0e2b850cb98b4614f3482f32099c7c6967f2b0d98241ed6d57a9e",
+        "da29df0620cbf27026a2e68e3fa19a83dbc0425b7cbd7ff9ea7f430cf05d20cf",
+        "f02d01278dcfbeca47d9b484ced6bba9dabc9ef617d30470658d088843d311b5",
+        "f44e546fd208c14af30a82a246dede03c79e43dd072c2234472237d027924dce",
+        "fe625241bd1009ef0c91ba36d5dbda4a934042dcfb8380c1bb8d54a6aaed0bbc"
+      ]
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "match_ids": [
+        "128ad0291f49e91cafcd2ce9fc3efae7cf24c9e70403bc22c8108e29f313b084",
+        "1b4659d14335f1d8c4b58e2905550435c5c3d157566a66bc180ea22a7f59ef6f",
+        "1e914a668912f9ddd1dd514d13bd7436fb73bf1899c9b67f8eb6f19557ddd542",
+        "3adaeb2d1edb14d2cc33d4601956343c67b85eb986ad0d8f3b5e2fccd90d2564",
+        "3c6e13f0345ad175278791ab3d4878adc52d8d724d0d83663549cd0b73883ba9",
+        "84fdac1d4be9c1567fc100c569c8292ab0e4cf273f53b6bf559286f57a234c3a",
+        "9958d4dfb57b9ba6b471e34102ba6fdd5b51a57fc394c8a41c4e82fdfab0bbec",
+        "ab7c2cb05582438f1f4ada67f52276d26d14f07548add117a97a049b6dc348c3",
+        "b917d896ff71e68b797a5e5ea97ec4a001fff29d5456975d1aa62da8cd516f0b",
+        "bf9302e845be82c65d60172fc7971e71cd575be5574f949cad9ad4154618fec5",
+        "ee5e11c71674ed17703b972059f79d95fca612254961f8c708d34235dccb5dfe",
+        "fef0059a94e47d5db5cd67515dccc493894ef7f21924adc3923d35b93844a324"
       ]
     },
     {
       "tournament_name": "WTA Brisbane 2027",
       "match_ids": [
-        "9fc7dc0b158a3566ce76b5686639a4cc99aa9afbc1b1652db945251b1f102f1a"
+        "06ed17899527d4cb1e3b38465cf4a8cb86bcc6fc2ef0ac2a3aab88aec44e821b",
+        "5d0aa5f9140ebdbf098943215f93e44f1a2317cbccd4a7f88decd44e81bcf544",
+        "6fbce6adf9e99f08d62e9e35db9c7cfc08ea986422440d50a88548fbc8d2d194",
+        "8fc142b2d7a8a4d5e9e28fdd1a1e33261d0dae840f3619bd6c4f9c147cd53996",
+        "c162f97dcfe83ef96c1594389c421997eb7c6a2598d45619e46e632c3e9826b6"
       ]
     }
   ],
   "matches": [
     {
-      "match_id": "17df33168bab390a2ea450a9c4adc3827c8e5265a184b5d0a48497d3de2ad56a",
-      "tournament_name": "United Cup",
-      "tournament_group": "United Cup",
-      "tournament_key": "united cup",
-      "competitor_a": "Hubert Hurkacz",
-      "competitor_b": "Jerome Kym",
+      "match_id": "26793f7daa2de3d353e05d6f0c02e00b6e6e03901366d4590b3b5a085041acda",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Aidan Mayo",
+      "competitor_b": "Benjamin Bonzi",
       "identity_key": [
-        "hubert hurkacz",
-        "jerome kym"
+        "aidan mayo",
+        "benjamin bonzi"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "United Cup",
+        "tournament_name": "ATP Brisbane 2027",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Hubert Hurkacz",
-          "Jerome Kym"
+          "Aidan Mayo",
+          "Benjamin Bonzi"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -52,23 +96,23 @@
       }
     },
     {
-      "match_id": "c86c1f910e3b06f2b0535e35d0a11b15496f7827d1b0f51a7fd121b5300b4c7e",
-      "tournament_name": "United Cup",
-      "tournament_group": "United Cup",
-      "tournament_key": "united cup",
-      "competitor_a": "Maja Chwalinska",
-      "competitor_b": "Belinda Bencic",
+      "match_id": "442858a14f46dc742dccfba9097d99b889886c0d94d06b2a5218e48723c57241",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Borna Gojo",
+      "competitor_b": "Otto Virtanen",
       "identity_key": [
-        "belinda bencic",
-        "maja chwalinska"
+        "borna gojo",
+        "otto virtanen"
       ],
       "provider": "skyfair247",
       "lookup": {
-        "tournament_name": "United Cup",
+        "tournament_name": "ATP Brisbane 2027",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Maja Chwalinska",
-          "Belinda Bencic"
+          "Borna Gojo",
+          "Otto Virtanen"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
@@ -83,23 +127,1077 @@
       }
     },
     {
-      "match_id": "9fc7dc0b158a3566ce76b5686639a4cc99aa9afbc1b1652db945251b1f102f1a",
+      "match_id": "8e09b815bc624fef199cce0a217690a77ee4f91b6a8d708d2e853a640f6afc9b",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Cruz Hewitt",
+      "competitor_b": "Yunchaokete Bu",
+      "identity_key": [
+        "cruz hewitt",
+        "yunchaokete bu"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Cruz Hewitt",
+          "Yunchaokete Bu"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "c3d6cac1b9c205c36d1bc25614f69ecb430703b9882db027b465ddb11e5b770c",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Dane Sweeny",
+      "competitor_b": "Lloyd Harris",
+      "identity_key": [
+        "dane sweeny",
+        "lloyd harris"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Dane Sweeny",
+          "Lloyd Harris"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "e315b8beff798c4c5f893fd74e8a0a2daf183a5ad3a5b62c47655d116f1ac021",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Ethan Quinn",
+      "competitor_b": "Casey Hoole",
+      "identity_key": [
+        "casey hoole",
+        "ethan quinn"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Ethan Quinn",
+          "Casey Hoole"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "edc1d0a9f9f9fa2e14fec2046c15f65040859abdcee7a7ec6fcd1426df8d858d",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Jacob Fearnley",
+      "competitor_b": "Alexandre Muller",
+      "identity_key": [
+        "alexandre muller",
+        "jacob fearnley"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Jacob Fearnley",
+          "Alexandre Muller"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "34622aabac5a99a889a4f2e05135462102e71bf209c103683e4bd38fd9ff88d6",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Marco Trungelliti",
+      "competitor_b": "Max Purcell",
+      "identity_key": [
+        "marco trungelliti",
+        "max purcell"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Marco Trungelliti",
+          "Max Purcell"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "9cc216d74d7a94a5930556ce7ee696d9e488c1f6d62bbd17a950188c2d92f828",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Sho Shimabukuro",
+      "competitor_b": "Nishesh Basavareddy",
+      "identity_key": [
+        "nishesh basavareddy",
+        "sho shimabukuro"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Sho Shimabukuro",
+          "Nishesh Basavareddy"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "a59627fd247f87fc445911be2aed7310b95f0a09ee8d7d32feaba74ccceb0438",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Soonwoo Kwon",
+      "competitor_b": "Henrique Rocha",
+      "identity_key": [
+        "henrique rocha",
+        "soonwoo kwon"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Soonwoo Kwon",
+          "Henrique Rocha"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "bfcaeea282312852c082c121b6653969f880f4065c10662406667f00889a5293",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Titouan Droguet",
+      "competitor_b": "Philip Sekulic",
+      "identity_key": [
+        "philip sekulic",
+        "titouan droguet"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Titouan Droguet",
+          "Philip Sekulic"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "2f051d5ea04f24024f184ff5be9ef465caa77c726c4f40385d65c17adfd3b1fe",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Toby Samuel",
+      "competitor_b": "Stefano Travaglia",
+      "identity_key": [
+        "stefano travaglia",
+        "toby samuel"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Toby Samuel",
+          "Stefano Travaglia"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "e765a83229a801ab3153efd4854c2e0392e980215673522ec059d643a92417b3",
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_group": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "competitor_a": "Zachary Svajda",
+      "competitor_b": "Grigor Dimitrov",
+      "identity_key": [
+        "grigor dimitrov",
+        "zachary svajda"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "ATP Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Zachary Svajda",
+          "Grigor Dimitrov"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "fe625241bd1009ef0c91ba36d5dbda4a934042dcfb8380c1bb8d54a6aaed0bbc",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "competitor_a": "Arthur Fils",
+      "competitor_b": "Arthur Fery",
+      "identity_key": [
+        "arthur fery",
+        "arthur fils"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Arthur Fils",
+          "Arthur Fery"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "2ed9ded7a62acce05f22d1bb223ebd52ffa528c65e552cba02a11845cdac96d8",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "competitor_a": "Ben Shelton",
+      "competitor_b": "Aleksandr Shevchenko",
+      "identity_key": [
+        "aleksandr shevchenko",
+        "ben shelton"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Ben Shelton",
+          "Aleksandr Shevchenko"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "347e533a855296ef33a0a55a0d0d73116b77edc9fecdd9308e3eb3e4b95508e2",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "competitor_a": "Coco Gauff",
+      "competitor_b": "Yulia Putintseva",
+      "identity_key": [
+        "coco gauff",
+        "yulia putintseva"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Coco Gauff",
+          "Yulia Putintseva"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "da29df0620cbf27026a2e68e3fa19a83dbc0425b7cbd7ff9ea7f430cf05d20cf",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "competitor_a": "Diane Parry",
+      "competitor_b": "Emma Raducanu",
+      "identity_key": [
+        "diane parry",
+        "emma raducanu"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Diane Parry",
+          "Emma Raducanu"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "cb98e56072a0e2b850cb98b4614f3482f32099c7c6967f2b0d98241ed6d57a9e",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "competitor_a": "Elisabetta Cocciaretto",
+      "competitor_b": "Clara Tauson",
+      "identity_key": [
+        "clara tauson",
+        "elisabetta cocciaretto"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Elisabetta Cocciaretto",
+          "Clara Tauson"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "f44e546fd208c14af30a82a246dede03c79e43dd072c2234472237d027924dce",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "competitor_a": "Flavio Cobolli",
+      "competitor_b": "Holger Rune",
+      "identity_key": [
+        "flavio cobolli",
+        "holger rune"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Flavio Cobolli",
+          "Holger Rune"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "2144887e12aa908f76e1a30e83e905efe5a769c00fb3afc83b1795ac513d05ce",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "competitor_a": "Jiri Lehecka",
+      "competitor_b": "Stefanos Tsitsipas",
+      "identity_key": [
+        "jiri lehecka",
+        "stefanos tsitsipas"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Jiri Lehecka",
+          "Stefanos Tsitsipas"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "f02d01278dcfbeca47d9b484ced6bba9dabc9ef617d30470658d088843d311b5",
+      "tournament_name": "United Cup",
+      "tournament_group": "United Cup",
+      "tournament_key": "united cup",
+      "competitor_a": "Laura Samson",
+      "competitor_b": "Maria Sakkari",
+      "identity_key": [
+        "laura samson",
+        "maria sakkari"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "United Cup",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Laura Samson",
+          "Maria Sakkari"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "bf9302e845be82c65d60172fc7971e71cd575be5574f949cad9ad4154618fec5",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Aishi Das",
+      "competitor_b": "Gabriela Knutson",
+      "identity_key": [
+        "aishi das",
+        "gabriela knutson"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Aishi Das",
+          "Gabriela Knutson"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "3c6e13f0345ad175278791ab3d4878adc52d8d724d0d83663549cd0b73883ba9",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Anna-Lena Friedsam",
+      "competitor_b": "Anna Siskova",
+      "identity_key": [
+        "anna lena friedsam",
+        "anna siskova"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Anna-Lena Friedsam",
+          "Anna Siskova"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "9958d4dfb57b9ba6b471e34102ba6fdd5b51a57fc394c8a41c4e82fdfab0bbec",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Caroline Dolehide",
+      "competitor_b": "Ayla Aksu Kahraman",
+      "identity_key": [
+        "ayla aksu kahraman",
+        "caroline dolehide"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Caroline Dolehide",
+          "Ayla Aksu Kahraman"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "84fdac1d4be9c1567fc100c569c8292ab0e4cf273f53b6bf559286f57a234c3a",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Elizabeth Mandlik",
+      "competitor_b": "Veronika Erjavec",
+      "identity_key": [
+        "elizabeth mandlik",
+        "veronika erjavec"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Elizabeth Mandlik",
+          "Veronika Erjavec"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "b917d896ff71e68b797a5e5ea97ec4a001fff29d5456975d1aa62da8cd516f0b",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Guiomar Maristany   Zuleta",
+      "competitor_b": "Elyse Tse",
+      "identity_key": [
+        "elyse tse",
+        "guiomar maristany zuleta"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Guiomar Maristany   Zuleta",
+          "Elyse Tse"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "128ad0291f49e91cafcd2ce9fc3efae7cf24c9e70403bc22c8108e29f313b084",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Irene Burillo",
+      "competitor_b": "Mai Hontama",
+      "identity_key": [
+        "irene burillo",
+        "mai hontama"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Irene Burillo",
+          "Mai Hontama"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "1e914a668912f9ddd1dd514d13bd7436fb73bf1899c9b67f8eb6f19557ddd542",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Julia Grabher",
+      "competitor_b": "Yeonwoo Ku",
+      "identity_key": [
+        "julia grabher",
+        "yeonwoo ku"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Julia Grabher",
+          "Yeonwoo Ku"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "ee5e11c71674ed17703b972059f79d95fca612254961f8c708d34235dccb5dfe",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Justina Mikulskyte",
+      "competitor_b": "Emiliana Arango",
+      "identity_key": [
+        "emiliana arango",
+        "justina mikulskyte"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Justina Mikulskyte",
+          "Emiliana Arango"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "1b4659d14335f1d8c4b58e2905550435c5c3d157566a66bc180ea22a7f59ef6f",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Lisa Pigato",
+      "competitor_b": "Sara Sorribes Tormo",
+      "identity_key": [
+        "lisa pigato",
+        "sara sorribes tormo"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Lisa Pigato",
+          "Sara Sorribes Tormo"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "fef0059a94e47d5db5cd67515dccc493894ef7f21924adc3923d35b93844a324",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Mary Stoiana",
+      "competitor_b": "Ekaterine Gorgodze",
+      "identity_key": [
+        "ekaterine gorgodze",
+        "mary stoiana"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Mary Stoiana",
+          "Ekaterine Gorgodze"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "ab7c2cb05582438f1f4ada67f52276d26d14f07548add117a97a049b6dc348c3",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Oksana Selekhmeteva",
+      "competitor_b": "Monique Barry",
+      "identity_key": [
+        "monique barry",
+        "oksana selekhmeteva"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Oksana Selekhmeteva",
+          "Monique Barry"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "3adaeb2d1edb14d2cc33d4601956343c67b85eb986ad0d8f3b5e2fccd90d2564",
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_group": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "competitor_a": "Robin Montgomery",
+      "competitor_b": "Nadia Podoroska",
+      "identity_key": [
+        "nadia podoroska",
+        "robin montgomery"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Auckland 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Robin Montgomery",
+          "Nadia Podoroska"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "5d0aa5f9140ebdbf098943215f93e44f1a2317cbccd4a7f88decd44e81bcf544",
       "tournament_name": "WTA Brisbane 2027",
       "tournament_group": "WTA Brisbane 2027",
       "tournament_key": "wta brisbane 2027",
-      "competitor_a": "Maria Timofeeva",
-      "competitor_b": "Teodora Kostovic",
+      "competitor_a": "Aliaksandra Sasnovich",
+      "competitor_b": "Lizette Cabrera",
       "identity_key": [
-        "maria timofeeva",
-        "teodora kostovic"
+        "aliaksandra sasnovich",
+        "lizette cabrera"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "WTA Brisbane 2027",
         "require_tournament_match_when_provided": true,
         "competitor_names": [
-          "Maria Timofeeva",
-          "Teodora Kostovic"
+          "Aliaksandra Sasnovich",
+          "Lizette Cabrera"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "8fc142b2d7a8a4d5e9e28fdd1a1e33261d0dae840f3619bd6c4f9c147cd53996",
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_group": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "competitor_a": "Irina-Camelia Begu-Criv",
+      "competitor_b": "Kayla Day",
+      "identity_key": [
+        "irina camelia begu criv",
+        "kayla day"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Irina-Camelia Begu-Criv",
+          "Kayla Day"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "06ed17899527d4cb1e3b38465cf4a8cb86bcc6fc2ef0ac2a3aab88aec44e821b",
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_group": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "competitor_a": "Olivia Gadecki",
+      "competitor_b": "Noma Noha Akugue",
+      "identity_key": [
+        "noma noha akugue",
+        "olivia gadecki"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Olivia Gadecki",
+          "Noma Noha Akugue"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "c162f97dcfe83ef96c1594389c421997eb7c6a2598d45619e46e632c3e9826b6",
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_group": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "competitor_a": "Rebecca Sramkova",
+      "competitor_b": "Lucia Bronzetti",
+      "identity_key": [
+        "lucia bronzetti",
+        "rebecca sramkova"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Rebecca Sramkova",
+          "Lucia Bronzetti"
+        ],
+        "require_unique_match": true,
+        "verify_full_names_on_results_board": true
+      },
+      "removal_rule": {
+        "explicit_winner_record_required": true,
+        "winner_must_match_player_pair": true,
+        "source": "resource_a_final_results",
+        "source_publishes_tournament_name": true,
+        "source_publishes_final_score": true,
+        "ambiguous_or_missing_matches_must_be_kept": true
+      }
+    },
+    {
+      "match_id": "6fbce6adf9e99f08d62e9e35db9c7cfc08ea986422440d50a88548fbc8d2d194",
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_group": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "competitor_a": "Shuai Zhang",
+      "competitor_b": "Elizara Yaneva",
+      "identity_key": [
+        "elizara yaneva",
+        "shuai zhang"
+      ],
+      "provider": "skyfair247",
+      "lookup": {
+        "tournament_name": "WTA Brisbane 2027",
+        "require_tournament_match_when_provided": true,
+        "competitor_names": [
+          "Shuai Zhang",
+          "Elizara Yaneva"
         ],
         "require_unique_match": true,
         "verify_full_names_on_results_board": true
