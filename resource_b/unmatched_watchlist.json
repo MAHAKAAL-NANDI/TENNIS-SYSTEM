@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2027-01-01T00:15:39.673699+00:00",
+  "updated_at_utc": "2027-01-01T07:00:17.700589+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "6 Kings Slam Exhibition",
@@ -6725,6 +6725,32 @@
       "status": "feed_absent_not_confirmed_finished"
     },
     {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Dino Prizmic",
+      "player2": "Aleksandr Shevchenko",
+      "identity_key": [
+        "aleksandr shevchenko",
+        "dino prizmic"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Donna Vekic",
+      "player2": "Yulia Putintseva",
+      "identity_key": [
+        "donna vekic",
+        "yulia putintseva"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
       "tournament_name": "WTA Angers 2026",
       "tournament_key": "open in arte angers loire",
       "player1": "Aliona Falei",
@@ -6865,6 +6891,136 @@
       ],
       "first_quarantined_utc": "2026-12-04T23:09:00.905540+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-04T23:09:00.905540+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Aliaksandra Sasnovich",
+      "player2": "Maddison Inglis",
+      "identity_key": [
+        "aliaksandra sasnovich",
+        "maddison inglis"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Anastasia Zakharova",
+      "player2": "Irina-Camelia Begu-Criv",
+      "identity_key": [
+        "anastasia zakharova",
+        "irina camelia begu criv"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Anastasiia Sobolieva",
+      "player2": "Noma Noha Akugue",
+      "identity_key": [
+        "anastasiia sobolieva",
+        "noma noha akugue"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Jil Teichmann",
+      "player2": "Katarzyna Kawa",
+      "identity_key": [
+        "jil teichmann",
+        "katarzyna kawa"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Jodie Burrage",
+      "player2": "Kayla Day",
+      "identity_key": [
+        "jodie burrage",
+        "kayla day"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Mia Wan",
+      "player2": "Elizara Yaneva",
+      "identity_key": [
+        "elizara yaneva",
+        "mia wan"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Oleksandra Oliynykova",
+      "player2": "Olivia Gadecki",
+      "identity_key": [
+        "oleksandra oliynykova",
+        "olivia gadecki"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Polina Kudermetova",
+      "player2": "Rebecca Sramkova",
+      "identity_key": [
+        "polina kudermetova",
+        "rebecca sramkova"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Shuai Zhang",
+      "player2": "Storm Hunter",
+      "identity_key": [
+        "shuai zhang",
+        "storm hunter"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Tahlia Kokkinis",
+      "player2": "Lucia Bronzetti",
+      "identity_key": [
+        "lucia bronzetti",
+        "tahlia kokkinis"
+      ],
+      "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
