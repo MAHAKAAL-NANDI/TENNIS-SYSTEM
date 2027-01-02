@@ -2,17 +2,9 @@
   "schema_version": 2,
   "resource": "completed_match_cleanup",
   "provider": "skyfair247",
-  "master_sha256": "e3890b1872a9e2571293ad590785f56b8ed0ee6774ff63d27316e5fff146d83b",
-  "match_count": 4,
+  "master_sha256": "37f986af9f54acc43d91ea19926d29396e2c58c6c7cfcf5e0e86a52f2816be88",
+  "match_count": 1,
   "tournament_groups": [
-    {
-      "tournament_name": "United Cup",
-      "match_ids": [
-        "2144887e12aa908f76e1a30e83e905efe5a769c00fb3afc83b1795ac513d05ce",
-        "2ed9ded7a62acce05f22d1bb223ebd52ffa528c65e552cba02a11845cdac96d8",
-        "347e533a855296ef33a0a55a0d0d73116b77edc9fecdd9308e3eb3e4b95508e2"
-      ]
-    },
     {
       "tournament_name": "WTA Auckland 2027",
       "match_ids": [
@@ -21,99 +13,6 @@
     }
   ],
   "matches": [
-    {
-      "match_id": "2ed9ded7a62acce05f22d1bb223ebd52ffa528c65e552cba02a11845cdac96d8",
-      "tournament_name": "United Cup",
-      "tournament_group": "United Cup",
-      "tournament_key": "united cup",
-      "competitor_a": "Ben Shelton",
-      "competitor_b": "Aleksandr Shevchenko",
-      "identity_key": [
-        "aleksandr shevchenko",
-        "ben shelton"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "United Cup",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Ben Shelton",
-          "Aleksandr Shevchenko"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "347e533a855296ef33a0a55a0d0d73116b77edc9fecdd9308e3eb3e4b95508e2",
-      "tournament_name": "United Cup",
-      "tournament_group": "United Cup",
-      "tournament_key": "united cup",
-      "competitor_a": "Coco Gauff",
-      "competitor_b": "Yulia Putintseva",
-      "identity_key": [
-        "coco gauff",
-        "yulia putintseva"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "United Cup",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Coco Gauff",
-          "Yulia Putintseva"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
-    {
-      "match_id": "2144887e12aa908f76e1a30e83e905efe5a769c00fb3afc83b1795ac513d05ce",
-      "tournament_name": "United Cup",
-      "tournament_group": "United Cup",
-      "tournament_key": "united cup",
-      "competitor_a": "Jiri Lehecka",
-      "competitor_b": "Stefanos Tsitsipas",
-      "identity_key": [
-        "jiri lehecka",
-        "stefanos tsitsipas"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "United Cup",
-        "require_tournament_match_when_provided": true,
-        "competitor_names": [
-          "Jiri Lehecka",
-          "Stefanos Tsitsipas"
-        ],
-        "require_unique_match": true,
-        "verify_full_names_on_results_board": true
-      },
-      "removal_rule": {
-        "explicit_winner_record_required": true,
-        "winner_must_match_player_pair": true,
-        "source": "resource_a_final_results",
-        "source_publishes_tournament_name": true,
-        "source_publishes_final_score": true,
-        "ambiguous_or_missing_matches_must_be_kept": true
-      }
-    },
     {
       "match_id": "ee5e11c71674ed17703b972059f79d95fca612254961f8c708d34235dccb5dfe",
       "tournament_name": "WTA Auckland 2027",
