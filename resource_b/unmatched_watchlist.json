@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2027-01-01T21:50:49.689384+00:00",
+  "updated_at_utc": "2027-01-02T02:28:44.363190+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "6 Kings Slam Exhibition",
@@ -53,6 +53,32 @@
       ],
       "first_quarantined_utc": "2026-12-27T20:53:23.893406+00:00",
       "last_seen_in_retained_watchlist_utc": "2026-12-27T20:53:23.893406+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Soonwoo Kwon",
+      "player2": "Henrique Rocha",
+      "identity_key": [
+        "henrique rocha",
+        "soonwoo kwon"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Toby Samuel",
+      "player2": "Stefano Travaglia",
+      "identity_key": [
+        "stefano travaglia",
+        "toby samuel"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -6727,6 +6753,32 @@
     {
       "tournament_name": "United Cup",
       "tournament_key": "united cup",
+      "player1": "Arthur Fils",
+      "player2": "Arthur Fery",
+      "identity_key": [
+        "arthur fery",
+        "arthur fils"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Diane Parry",
+      "player2": "Emma Raducanu",
+      "identity_key": [
+        "diane parry",
+        "emma raducanu"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
       "player1": "Dino Prizmic",
       "player2": "Aleksandr Shevchenko",
       "identity_key": [
@@ -6748,6 +6800,19 @@
       ],
       "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
       "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Flavio Cobolli",
+      "player2": "Holger Rune",
+      "identity_key": [
+        "flavio cobolli",
+        "holger rune"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -6920,6 +6985,123 @@
       "status": "feed_absent_not_confirmed_finished"
     },
     {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Aishi Das",
+      "player2": "Gabriela Knutson",
+      "identity_key": [
+        "aishi das",
+        "gabriela knutson"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Anna-Lena Friedsam",
+      "player2": "Anna Siskova",
+      "identity_key": [
+        "anna lena friedsam",
+        "anna siskova"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Elizabeth Mandlik",
+      "player2": "Veronika Erjavec",
+      "identity_key": [
+        "elizabeth mandlik",
+        "veronika erjavec"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Guiomar Maristany   Zuleta",
+      "player2": "Elyse Tse",
+      "identity_key": [
+        "elyse tse",
+        "guiomar maristany zuleta"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Irene Burillo",
+      "player2": "Mai Hontama",
+      "identity_key": [
+        "irene burillo",
+        "mai hontama"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Julia Grabher",
+      "player2": "Yeonwoo Ku",
+      "identity_key": [
+        "julia grabher",
+        "yeonwoo ku"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Mary Stoiana",
+      "player2": "Ekaterine Gorgodze",
+      "identity_key": [
+        "ekaterine gorgodze",
+        "mary stoiana"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Oksana Selekhmeteva",
+      "player2": "Monique Barry",
+      "identity_key": [
+        "monique barry",
+        "oksana selekhmeteva"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Aliaksandra Sasnovich",
+      "player2": "Lizette Cabrera",
+      "identity_key": [
+        "aliaksandra sasnovich",
+        "lizette cabrera"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
       "tournament_name": "WTA Brisbane 2027",
       "tournament_key": "wta brisbane 2027",
       "player1": "Aliaksandra Sasnovich",
@@ -7021,6 +7203,19 @@
       ],
       "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
       "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Olivia Gadecki",
+      "player2": "Noma Noha Akugue",
+      "identity_key": [
+        "noma noha akugue",
+        "olivia gadecki"
+      ],
+      "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {

@@ -2,19 +2,17 @@
   "schema_version": 2,
   "resource": "deciding_set_alerts",
   "provider": "skyfair247",
-  "master_sha256": "a16c36943d7ed74e2cbd505350a8de960eaae829e003c8c6ffab6c5dfd89f9ae",
-  "match_count": 37,
+  "master_sha256": "6017c938c6ebd402cf3437bbbec8a2ee468df27419d1ff211833821e77d989aa",
+  "match_count": 24,
   "tournament_groups": [
     {
       "tournament_name": "ATP Brisbane 2027",
       "match_ids": [
         "26793f7daa2de3d353e05d6f0c02e00b6e6e03901366d4590b3b5a085041acda",
-        "2f051d5ea04f24024f184ff5be9ef465caa77c726c4f40385d65c17adfd3b1fe",
         "34622aabac5a99a889a4f2e05135462102e71bf209c103683e4bd38fd9ff88d6",
         "442858a14f46dc742dccfba9097d99b889886c0d94d06b2a5218e48723c57241",
         "8e09b815bc624fef199cce0a217690a77ee4f91b6a8d708d2e853a640f6afc9b",
         "9cc216d74d7a94a5930556ce7ee696d9e488c1f6d62bbd17a950188c2d92f828",
-        "a59627fd247f87fc445911be2aed7310b95f0a09ee8d7d32feaba74ccceb0438",
         "bfcaeea282312852c082c121b6653969f880f4065c10662406667f00889a5293",
         "c3d6cac1b9c205c36d1bc25614f69ecb430703b9882db027b465ddb11e5b770c",
         "e315b8beff798c4c5f893fd74e8a0a2daf183a5ad3a5b62c47655d116f1ac021",
@@ -28,38 +26,27 @@
         "2144887e12aa908f76e1a30e83e905efe5a769c00fb3afc83b1795ac513d05ce",
         "2ed9ded7a62acce05f22d1bb223ebd52ffa528c65e552cba02a11845cdac96d8",
         "347e533a855296ef33a0a55a0d0d73116b77edc9fecdd9308e3eb3e4b95508e2",
+        "c4d9a01ba78ee8feb1c442da64bcc1461d96776dbfa802e8a4ec9c6c18b36d22",
         "cb98e56072a0e2b850cb98b4614f3482f32099c7c6967f2b0d98241ed6d57a9e",
-        "da29df0620cbf27026a2e68e3fa19a83dbc0425b7cbd7ff9ea7f430cf05d20cf",
-        "f02d01278dcfbeca47d9b484ced6bba9dabc9ef617d30470658d088843d311b5",
-        "f44e546fd208c14af30a82a246dede03c79e43dd072c2234472237d027924dce",
-        "fe625241bd1009ef0c91ba36d5dbda4a934042dcfb8380c1bb8d54a6aaed0bbc"
+        "f02d01278dcfbeca47d9b484ced6bba9dabc9ef617d30470658d088843d311b5"
       ]
     },
     {
       "tournament_name": "WTA Auckland 2027",
       "match_ids": [
-        "128ad0291f49e91cafcd2ce9fc3efae7cf24c9e70403bc22c8108e29f313b084",
         "1b4659d14335f1d8c4b58e2905550435c5c3d157566a66bc180ea22a7f59ef6f",
-        "1e914a668912f9ddd1dd514d13bd7436fb73bf1899c9b67f8eb6f19557ddd542",
         "3adaeb2d1edb14d2cc33d4601956343c67b85eb986ad0d8f3b5e2fccd90d2564",
-        "3c6e13f0345ad175278791ab3d4878adc52d8d724d0d83663549cd0b73883ba9",
-        "84fdac1d4be9c1567fc100c569c8292ab0e4cf273f53b6bf559286f57a234c3a",
         "9958d4dfb57b9ba6b471e34102ba6fdd5b51a57fc394c8a41c4e82fdfab0bbec",
-        "ab7c2cb05582438f1f4ada67f52276d26d14f07548add117a97a049b6dc348c3",
-        "b917d896ff71e68b797a5e5ea97ec4a001fff29d5456975d1aa62da8cd516f0b",
-        "bf9302e845be82c65d60172fc7971e71cd575be5574f949cad9ad4154618fec5",
-        "ee5e11c71674ed17703b972059f79d95fca612254961f8c708d34235dccb5dfe",
-        "fef0059a94e47d5db5cd67515dccc493894ef7f21924adc3923d35b93844a324"
+        "ee5e11c71674ed17703b972059f79d95fca612254961f8c708d34235dccb5dfe"
       ]
     },
     {
       "tournament_name": "WTA Brisbane 2027",
       "match_ids": [
-        "06ed17899527d4cb1e3b38465cf4a8cb86bcc6fc2ef0ac2a3aab88aec44e821b",
-        "5d0aa5f9140ebdbf098943215f93e44f1a2317cbccd4a7f88decd44e81bcf544",
         "6fbce6adf9e99f08d62e9e35db9c7cfc08ea986422440d50a88548fbc8d2d194",
         "8fc142b2d7a8a4d5e9e28fdd1a1e33261d0dae840f3619bd6c4f9c147cd53996",
-        "c162f97dcfe83ef96c1594389c421997eb7c6a2598d45619e46e632c3e9826b6"
+        "c162f97dcfe83ef96c1594389c421997eb7c6a2598d45619e46e632c3e9826b6",
+        "e5d9df7410c2afe4315501649cdbf0c43b971cb75ecc752b76b0538eeadadc27"
       ]
     }
   ],
@@ -425,51 +412,6 @@
       }
     },
     {
-      "match_id": "a59627fd247f87fc445911be2aed7310b95f0a09ee8d7d32feaba74ccceb0438",
-      "tournament_name": "ATP Brisbane 2027",
-      "tournament_group": "ATP Brisbane 2027",
-      "tournament_key": "atp brisbane 2027",
-      "player1": "Soonwoo Kwon",
-      "player2": "Henrique Rocha",
-      "identity_key": [
-        "henrique rocha",
-        "soonwoo kwon"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "ATP Brisbane 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Soonwoo Kwon",
-          "Henrique Rocha"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "bfcaeea282312852c082c121b6653969f880f4065c10662406667f00889a5293",
       "tournament_name": "ATP Brisbane 2027",
       "tournament_group": "ATP Brisbane 2027",
@@ -515,51 +457,6 @@
       }
     },
     {
-      "match_id": "2f051d5ea04f24024f184ff5be9ef465caa77c726c4f40385d65c17adfd3b1fe",
-      "tournament_name": "ATP Brisbane 2027",
-      "tournament_group": "ATP Brisbane 2027",
-      "tournament_key": "atp brisbane 2027",
-      "player1": "Toby Samuel",
-      "player2": "Stefano Travaglia",
-      "identity_key": [
-        "stefano travaglia",
-        "toby samuel"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "ATP Brisbane 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Toby Samuel",
-          "Stefano Travaglia"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "e765a83229a801ab3153efd4854c2e0392e980215673522ec059d643a92417b3",
       "tournament_name": "ATP Brisbane 2027",
       "tournament_group": "ATP Brisbane 2027",
@@ -577,51 +474,6 @@
         "player_names": [
           "Zachary Svajda",
           "Grigor Dimitrov"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "fe625241bd1009ef0c91ba36d5dbda4a934042dcfb8380c1bb8d54a6aaed0bbc",
-      "tournament_name": "United Cup",
-      "tournament_group": "United Cup",
-      "tournament_key": "united cup",
-      "player1": "Arthur Fils",
-      "player2": "Arthur Fery",
-      "identity_key": [
-        "arthur fery",
-        "arthur fils"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "United Cup",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Arthur Fils",
-          "Arthur Fery"
         ],
         "require_unique_match": true
       },
@@ -740,51 +592,6 @@
       }
     },
     {
-      "match_id": "da29df0620cbf27026a2e68e3fa19a83dbc0425b7cbd7ff9ea7f430cf05d20cf",
-      "tournament_name": "United Cup",
-      "tournament_group": "United Cup",
-      "tournament_key": "united cup",
-      "player1": "Diane Parry",
-      "player2": "Emma Raducanu",
-      "identity_key": [
-        "diane parry",
-        "emma raducanu"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "United Cup",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Diane Parry",
-          "Emma Raducanu"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "cb98e56072a0e2b850cb98b4614f3482f32099c7c6967f2b0d98241ed6d57a9e",
       "tournament_name": "United Cup",
       "tournament_group": "United Cup",
@@ -830,23 +637,23 @@
       }
     },
     {
-      "match_id": "f44e546fd208c14af30a82a246dede03c79e43dd072c2234472237d027924dce",
+      "match_id": "c4d9a01ba78ee8feb1c442da64bcc1461d96776dbfa802e8a4ec9c6c18b36d22",
       "tournament_name": "United Cup",
       "tournament_group": "United Cup",
       "tournament_key": "united cup",
-      "player1": "Flavio Cobolli",
-      "player2": "Holger Rune",
+      "player1": "Geoffrey Blancaneaux",
+      "player2": "Arthur Fery",
       "identity_key": [
-        "flavio cobolli",
-        "holger rune"
+        "arthur fery",
+        "geoffrey blancaneaux"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "United Cup",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Flavio Cobolli",
-          "Holger Rune"
+          "Geoffrey Blancaneaux",
+          "Arthur Fery"
         ],
         "require_unique_match": true
       },
@@ -965,96 +772,6 @@
       }
     },
     {
-      "match_id": "bf9302e845be82c65d60172fc7971e71cd575be5574f949cad9ad4154618fec5",
-      "tournament_name": "WTA Auckland 2027",
-      "tournament_group": "WTA Auckland 2027",
-      "tournament_key": "wta auckland 2027",
-      "player1": "Aishi Das",
-      "player2": "Gabriela Knutson",
-      "identity_key": [
-        "aishi das",
-        "gabriela knutson"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Auckland 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Aishi Das",
-          "Gabriela Knutson"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "3c6e13f0345ad175278791ab3d4878adc52d8d724d0d83663549cd0b73883ba9",
-      "tournament_name": "WTA Auckland 2027",
-      "tournament_group": "WTA Auckland 2027",
-      "tournament_key": "wta auckland 2027",
-      "player1": "Anna-Lena Friedsam",
-      "player2": "Anna Siskova",
-      "identity_key": [
-        "anna lena friedsam",
-        "anna siskova"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Auckland 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Anna-Lena Friedsam",
-          "Anna Siskova"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "9958d4dfb57b9ba6b471e34102ba6fdd5b51a57fc394c8a41c4e82fdfab0bbec",
       "tournament_name": "WTA Auckland 2027",
       "tournament_group": "WTA Auckland 2027",
@@ -1072,186 +789,6 @@
         "player_names": [
           "Caroline Dolehide",
           "Ayla Aksu Kahraman"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "84fdac1d4be9c1567fc100c569c8292ab0e4cf273f53b6bf559286f57a234c3a",
-      "tournament_name": "WTA Auckland 2027",
-      "tournament_group": "WTA Auckland 2027",
-      "tournament_key": "wta auckland 2027",
-      "player1": "Elizabeth Mandlik",
-      "player2": "Veronika Erjavec",
-      "identity_key": [
-        "elizabeth mandlik",
-        "veronika erjavec"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Auckland 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Elizabeth Mandlik",
-          "Veronika Erjavec"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "b917d896ff71e68b797a5e5ea97ec4a001fff29d5456975d1aa62da8cd516f0b",
-      "tournament_name": "WTA Auckland 2027",
-      "tournament_group": "WTA Auckland 2027",
-      "tournament_key": "wta auckland 2027",
-      "player1": "Guiomar Maristany   Zuleta",
-      "player2": "Elyse Tse",
-      "identity_key": [
-        "elyse tse",
-        "guiomar maristany zuleta"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Auckland 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Guiomar Maristany   Zuleta",
-          "Elyse Tse"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "128ad0291f49e91cafcd2ce9fc3efae7cf24c9e70403bc22c8108e29f313b084",
-      "tournament_name": "WTA Auckland 2027",
-      "tournament_group": "WTA Auckland 2027",
-      "tournament_key": "wta auckland 2027",
-      "player1": "Irene Burillo",
-      "player2": "Mai Hontama",
-      "identity_key": [
-        "irene burillo",
-        "mai hontama"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Auckland 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Irene Burillo",
-          "Mai Hontama"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "1e914a668912f9ddd1dd514d13bd7436fb73bf1899c9b67f8eb6f19557ddd542",
-      "tournament_name": "WTA Auckland 2027",
-      "tournament_group": "WTA Auckland 2027",
-      "tournament_key": "wta auckland 2027",
-      "player1": "Julia Grabher",
-      "player2": "Yeonwoo Ku",
-      "identity_key": [
-        "julia grabher",
-        "yeonwoo ku"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Auckland 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Julia Grabher",
-          "Yeonwoo Ku"
         ],
         "require_unique_match": true
       },
@@ -1370,96 +907,6 @@
       }
     },
     {
-      "match_id": "fef0059a94e47d5db5cd67515dccc493894ef7f21924adc3923d35b93844a324",
-      "tournament_name": "WTA Auckland 2027",
-      "tournament_group": "WTA Auckland 2027",
-      "tournament_key": "wta auckland 2027",
-      "player1": "Mary Stoiana",
-      "player2": "Ekaterine Gorgodze",
-      "identity_key": [
-        "ekaterine gorgodze",
-        "mary stoiana"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Auckland 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Mary Stoiana",
-          "Ekaterine Gorgodze"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "ab7c2cb05582438f1f4ada67f52276d26d14f07548add117a97a049b6dc348c3",
-      "tournament_name": "WTA Auckland 2027",
-      "tournament_group": "WTA Auckland 2027",
-      "tournament_key": "wta auckland 2027",
-      "player1": "Oksana Selekhmeteva",
-      "player2": "Monique Barry",
-      "identity_key": [
-        "monique barry",
-        "oksana selekhmeteva"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Auckland 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Oksana Selekhmeteva",
-          "Monique Barry"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
       "match_id": "3adaeb2d1edb14d2cc33d4601956343c67b85eb986ad0d8f3b5e2fccd90d2564",
       "tournament_name": "WTA Auckland 2027",
       "tournament_group": "WTA Auckland 2027",
@@ -1477,51 +924,6 @@
         "player_names": [
           "Robin Montgomery",
           "Nadia Podoroska"
-        ],
-        "require_unique_match": true
-      },
-      "alert_rule": {
-        "event": "bo3_final_winner",
-        "terminal_set_scores": [
-          [
-            2,
-            0
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            1,
-            2
-          ]
-        ],
-        "one_set_each_is_not_final": true,
-        "send_once_per_event": true
-      }
-    },
-    {
-      "match_id": "5d0aa5f9140ebdbf098943215f93e44f1a2317cbccd4a7f88decd44e81bcf544",
-      "tournament_name": "WTA Brisbane 2027",
-      "tournament_group": "WTA Brisbane 2027",
-      "tournament_key": "wta brisbane 2027",
-      "player1": "Aliaksandra Sasnovich",
-      "player2": "Lizette Cabrera",
-      "identity_key": [
-        "aliaksandra sasnovich",
-        "lizette cabrera"
-      ],
-      "provider": "skyfair247",
-      "lookup": {
-        "tournament_name": "WTA Brisbane 2027",
-        "require_tournament_match_when_provided": true,
-        "player_names": [
-          "Aliaksandra Sasnovich",
-          "Lizette Cabrera"
         ],
         "require_unique_match": true
       },
@@ -1595,23 +997,23 @@
       }
     },
     {
-      "match_id": "06ed17899527d4cb1e3b38465cf4a8cb86bcc6fc2ef0ac2a3aab88aec44e821b",
+      "match_id": "e5d9df7410c2afe4315501649cdbf0c43b971cb75ecc752b76b0538eeadadc27",
       "tournament_name": "WTA Brisbane 2027",
       "tournament_group": "WTA Brisbane 2027",
       "tournament_key": "wta brisbane 2027",
-      "player1": "Olivia Gadecki",
-      "player2": "Noma Noha Akugue",
+      "player1": "Maria Timofeeva",
+      "player2": "Jil Teichmann",
       "identity_key": [
-        "noma noha akugue",
-        "olivia gadecki"
+        "jil teichmann",
+        "maria timofeeva"
       ],
       "provider": "skyfair247",
       "lookup": {
         "tournament_name": "WTA Brisbane 2027",
         "require_tournament_match_when_provided": true,
         "player_names": [
-          "Olivia Gadecki",
-          "Noma Noha Akugue"
+          "Maria Timofeeva",
+          "Jil Teichmann"
         ],
         "require_unique_match": true
       },
