@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "skyfair247",
-  "updated_at_utc": "2027-01-02T02:28:44.363190+00:00",
+  "updated_at_utc": "2027-01-02T09:29:01.014378+00:00",
   "unmatched_matches": [
     {
       "tournament_name": "6 Kings Slam Exhibition",
@@ -58,6 +58,110 @@
     {
       "tournament_name": "ATP Brisbane 2027",
       "tournament_key": "atp brisbane 2027",
+      "player1": "Aidan Mayo",
+      "player2": "Benjamin Bonzi",
+      "identity_key": [
+        "aidan mayo",
+        "benjamin bonzi"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Borna Gojo",
+      "player2": "Otto Virtanen",
+      "identity_key": [
+        "borna gojo",
+        "otto virtanen"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Cruz Hewitt",
+      "player2": "Yunchaokete Bu",
+      "identity_key": [
+        "cruz hewitt",
+        "yunchaokete bu"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Dane Sweeny",
+      "player2": "Lloyd Harris",
+      "identity_key": [
+        "dane sweeny",
+        "lloyd harris"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Ethan Quinn",
+      "player2": "Casey Hoole",
+      "identity_key": [
+        "casey hoole",
+        "ethan quinn"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Jacob Fearnley",
+      "player2": "Alexandre Muller",
+      "identity_key": [
+        "alexandre muller",
+        "jacob fearnley"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Marco Trungelliti",
+      "player2": "Max Purcell",
+      "identity_key": [
+        "marco trungelliti",
+        "max purcell"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Sho Shimabukuro",
+      "player2": "Nishesh Basavareddy",
+      "identity_key": [
+        "nishesh basavareddy",
+        "sho shimabukuro"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
       "player1": "Soonwoo Kwon",
       "player2": "Henrique Rocha",
       "identity_key": [
@@ -71,6 +175,19 @@
     {
       "tournament_name": "ATP Brisbane 2027",
       "tournament_key": "atp brisbane 2027",
+      "player1": "Titouan Droguet",
+      "player2": "Philip Sekulic",
+      "identity_key": [
+        "philip sekulic",
+        "titouan droguet"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
       "player1": "Toby Samuel",
       "player2": "Stefano Travaglia",
       "identity_key": [
@@ -79,6 +196,19 @@
       ],
       "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
       "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "ATP Brisbane 2027",
+      "tournament_key": "atp brisbane 2027",
+      "player1": "Zachary Svajda",
+      "player2": "Grigor Dimitrov",
+      "identity_key": [
+        "grigor dimitrov",
+        "zachary svajda"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -6805,6 +6935,19 @@
     {
       "tournament_name": "United Cup",
       "tournament_key": "united cup",
+      "player1": "Elisabetta Cocciaretto",
+      "player2": "Clara Tauson",
+      "identity_key": [
+        "clara tauson",
+        "elisabetta cocciaretto"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
       "player1": "Flavio Cobolli",
       "player2": "Holger Rune",
       "identity_key": [
@@ -6818,6 +6961,19 @@
     {
       "tournament_name": "United Cup",
       "tournament_key": "united cup",
+      "player1": "Geoffrey Blancaneaux",
+      "player2": "Arthur Fery",
+      "identity_key": [
+        "arthur fery",
+        "geoffrey blancaneaux"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
       "player1": "Hubert Hurkacz",
       "player2": "Jerome Kym",
       "identity_key": [
@@ -6826,6 +6982,19 @@
       ],
       "first_quarantined_utc": "2027-01-01T21:50:49.689384+00:00",
       "last_seen_in_retained_watchlist_utc": "2027-01-01T21:50:49.689384+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "United Cup",
+      "tournament_key": "united cup",
+      "player1": "Laura Samson",
+      "player2": "Maria Sakkari",
+      "identity_key": [
+        "laura samson",
+        "maria sakkari"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -7013,6 +7182,19 @@
     {
       "tournament_name": "WTA Auckland 2027",
       "tournament_key": "wta auckland 2027",
+      "player1": "Caroline Dolehide",
+      "player2": "Ayla Aksu Kahraman",
+      "identity_key": [
+        "ayla aksu kahraman",
+        "caroline dolehide"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
       "player1": "Elizabeth Mandlik",
       "player2": "Veronika Erjavec",
       "identity_key": [
@@ -7065,6 +7247,19 @@
     {
       "tournament_name": "WTA Auckland 2027",
       "tournament_key": "wta auckland 2027",
+      "player1": "Lisa Pigato",
+      "player2": "Sara Sorribes Tormo",
+      "identity_key": [
+        "lisa pigato",
+        "sara sorribes tormo"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
       "player1": "Mary Stoiana",
       "player2": "Ekaterine Gorgodze",
       "identity_key": [
@@ -7086,6 +7281,19 @@
       ],
       "first_quarantined_utc": "2027-01-02T02:28:44.363190+00:00",
       "last_seen_in_retained_watchlist_utc": "2027-01-02T02:28:44.363190+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Auckland 2027",
+      "tournament_key": "wta auckland 2027",
+      "player1": "Robin Montgomery",
+      "player2": "Nadia Podoroska",
+      "identity_key": [
+        "nadia podoroska",
+        "robin montgomery"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -7143,6 +7351,19 @@
     {
       "tournament_name": "WTA Brisbane 2027",
       "tournament_key": "wta brisbane 2027",
+      "player1": "Irina-Camelia Begu-Criv",
+      "player2": "Kayla Day",
+      "identity_key": [
+        "irina camelia begu criv",
+        "kayla day"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
       "player1": "Jil Teichmann",
       "player2": "Katarzyna Kawa",
       "identity_key": [
@@ -7164,6 +7385,19 @@
       ],
       "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
       "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Maria Timofeeva",
+      "player2": "Jil Teichmann",
+      "identity_key": [
+        "jil teichmann",
+        "maria timofeeva"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
@@ -7229,6 +7463,32 @@
       ],
       "first_quarantined_utc": "2027-01-01T07:00:17.700589+00:00",
       "last_seen_in_retained_watchlist_utc": "2027-01-01T07:00:17.700589+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Rebecca Sramkova",
+      "player2": "Lucia Bronzetti",
+      "identity_key": [
+        "lucia bronzetti",
+        "rebecca sramkova"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
+      "status": "feed_absent_not_confirmed_finished"
+    },
+    {
+      "tournament_name": "WTA Brisbane 2027",
+      "tournament_key": "wta brisbane 2027",
+      "player1": "Shuai Zhang",
+      "player2": "Elizara Yaneva",
+      "identity_key": [
+        "elizara yaneva",
+        "shuai zhang"
+      ],
+      "first_quarantined_utc": "2027-01-02T09:29:01.014378+00:00",
+      "last_seen_in_retained_watchlist_utc": "2027-01-02T09:29:01.014378+00:00",
       "status": "feed_absent_not_confirmed_finished"
     },
     {
